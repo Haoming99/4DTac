@@ -188,7 +188,7 @@
     <div class="stats" style="margin-top:26px">
       <div class="stat"><div class="num">82.8<small>%</small></div><div class="lbl">UniVTAC with flex-&pi;<br>(78.8% without 4DTac)</div></div>
       <div class="stat"><div class="num">97.4<small>%</small></div><div class="lbl">UniVTAC with Code-as-Policies<br>(64.0% without)</div></div>
-      <div class="stat"><div class="num">98.7 / 92.3</div><div class="lbl">LIBERO / LIBERO-Plus<br>success (%)</div></div>
+      <div class="stat"><div class="num">99.1 / 95.5</div><div class="lbl">LIBERO / LIBERO-Plus with Phoenix-MWA<br>(98.7 / 92.3 with flex-&pi;)</div></div>
       <div class="stat"><div class="num">73.3<small>%</small></div><div class="lbl">Real UR5, zero-shot from a digital twin (63.3% without)</div></div>
     </div>
   </div>
@@ -298,6 +298,21 @@
       </table>
     </div>
     <p class="note">The full table, including N0-TWAM and the paired statistics, is in the paper.</p>
+
+    <h3 style="margin-top:34px">LIBERO and LIBERO-Plus</h3>
+    <p>Success rate (%). LIBERO is the average over the four suites. LIBERO-Plus covers all 10,030 perturbed tasks, and every model is trained only on LIBERO.</p>
+    <div class="tbl-wrap">
+      <table>
+        <thead><tr><th>Method</th><th>LIBERO</th><th>LIBERO-Plus</th></tr></thead>
+        <tbody>
+          <tr><td>flex-&pi;</td><td>98.5</td><td>88.6</td></tr>
+          <tr class="ours"><td>flex-&pi; + 4DTac (ours)</td><td>98.7</td><td>92.3</td></tr>
+          <tr><td>Phoenix-MWA, released checkpoint (our run)</td><td>&ndash;</td><td>94.5</td></tr>
+          <tr class="ours"><td>Phoenix-MWA + 4DTac (ours)</td><td>99.1</td><td>95.5</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">The per-suite and per-perturbation results, the baselines, and the paired comparison on Phoenix-MWA are in the paper.</p>
   </div>
 </section>
 
