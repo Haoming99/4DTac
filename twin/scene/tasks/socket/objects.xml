@@ -1,0 +1,856 @@
+<mujocoinclude>
+  <body name="socket_strip" pos="0 -0.44958 -0.187443923" quat="1 0 0 0">
+    <body name="socket_top_0" pos="-0.028 -0.0235 0.04" quat="1 0 0 0">
+      <site name="socket_top_0_entry" size="0.001" group="5" />
+      <geom name="socket_top_0_guide_0_0_visual" type="box" pos="-0.0077 0 -0.00925" size="0.00035 0.0048 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_top_0_guide_0_0_collision" type="box" pos="-0.0077 0 -0.00925" size="0.00035 0.0048 0.00925" class="scene_collision" />
+      <geom name="socket_top_0_guide_0_1_visual" type="box" pos="-0.005 0 -0.00925" size="0.00035 0.0048 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_top_0_guide_0_1_collision" type="box" pos="-0.005 0 -0.00925" size="0.00035 0.0048 0.00925" class="scene_collision" />
+      <geom name="socket_top_0_guide_0_2_visual" type="box" pos="-0.00635 -0.00445 -0.00925" size="0.001 0.00035 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_top_0_guide_0_2_collision" type="box" pos="-0.00635 -0.00445 -0.00925" size="0.001 0.00035 0.00925" class="scene_collision" />
+      <geom name="socket_top_0_guide_0_3_visual" type="box" pos="-0.00635 0.00445 -0.00925" size="0.001 0.00035 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_top_0_guide_0_3_collision" type="box" pos="-0.00635 0.00445 -0.00925" size="0.001 0.00035 0.00925" class="scene_collision" />
+      <geom name="socket_top_0_stop_0_visual" type="box" pos="-0.00635 0 -0.0188" size="0.001 0.0041 0.0003" material="socket_dark" class="scene_visual" />
+      <geom name="socket_top_0_stop_0_collision" type="box" pos="-0.00635 0 -0.0188" size="0.001 0.0041 0.0003" class="scene_collision" />
+      <geom name="socket_top_0_contact_0" type="box" pos="-0.00545 0 -0.007" size="8e-05 0.00287 0.003" material="socket_brass" class="scene_visual" />
+      <geom name="socket_top_0_guide_1_0_visual" type="box" pos="0.005 0 -0.00925" size="0.00035 0.0043 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_top_0_guide_1_0_collision" type="box" pos="0.005 0 -0.00925" size="0.00035 0.0043 0.00925" class="scene_collision" />
+      <geom name="socket_top_0_guide_1_1_visual" type="box" pos="0.0077 0 -0.00925" size="0.00035 0.0043 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_top_0_guide_1_1_collision" type="box" pos="0.0077 0 -0.00925" size="0.00035 0.0043 0.00925" class="scene_collision" />
+      <geom name="socket_top_0_guide_1_2_visual" type="box" pos="0.00635 -0.00395 -0.00925" size="0.001 0.00035 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_top_0_guide_1_2_collision" type="box" pos="0.00635 -0.00395 -0.00925" size="0.001 0.00035 0.00925" class="scene_collision" />
+      <geom name="socket_top_0_guide_1_3_visual" type="box" pos="0.00635 0.00395 -0.00925" size="0.001 0.00035 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_top_0_guide_1_3_collision" type="box" pos="0.00635 0.00395 -0.00925" size="0.001 0.00035 0.00925" class="scene_collision" />
+      <geom name="socket_top_0_stop_1_visual" type="box" pos="0.00635 0 -0.0188" size="0.001 0.0036 0.0003" material="socket_dark" class="scene_visual" />
+      <geom name="socket_top_0_stop_1_collision" type="box" pos="0.00635 0 -0.0188" size="0.001 0.0036 0.0003" class="scene_collision" />
+      <geom name="socket_top_0_contact_1" type="box" pos="0.00725 0 -0.007" size="8e-05 0.00252 0.003" material="socket_brass" class="scene_visual" />
+      <geom name="socket_top_0_guide_2_0_visual" type="box" pos="-0.00315 -0.0119 -0.00925" size="0.00035 0.0035 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_top_0_guide_2_0_collision" type="box" pos="-0.00315 -0.0119 -0.00925" size="0.00035 0.0035 0.00925" class="scene_collision" />
+      <geom name="socket_top_0_guide_2_1_visual" type="box" pos="0.00315 -0.0119 -0.00925" size="0.00035 0.0035 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_top_0_guide_2_1_collision" type="box" pos="0.00315 -0.0119 -0.00925" size="0.00035 0.0035 0.00925" class="scene_collision" />
+      <geom name="socket_top_0_guide_2_2_visual" type="box" pos="0 -0.01505 -0.00925" size="0.0028 0.00035 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_top_0_guide_2_2_collision" type="box" pos="0 -0.01505 -0.00925" size="0.0028 0.00035 0.00925" class="scene_collision" />
+      <geom name="socket_top_0_guide_2_3_visual" type="box" pos="0 -0.00875 -0.00925" size="0.0028 0.00035 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_top_0_guide_2_3_collision" type="box" pos="0 -0.00875 -0.00925" size="0.0028 0.00035 0.00925" class="scene_collision" />
+      <geom name="socket_top_0_stop_2_visual" type="box" pos="0 -0.0119 -0.0188" size="0.0028 0.0028 0.0003" material="socket_dark" class="scene_visual" />
+      <geom name="socket_top_0_stop_2_collision" type="box" pos="0 -0.0119 -0.0188" size="0.0028 0.0028 0.0003" class="scene_collision" />
+    </body>
+    <body name="socket_top_1" pos="0.028 -0.0235 0.04" quat="1 0 0 0">
+      <site name="socket_top_1_entry" size="0.001" group="5" />
+      <geom name="socket_top_1_guide_0_0_visual" type="box" pos="-0.0077 0 -0.00925" size="0.00035 0.0048 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_top_1_guide_0_0_collision" type="box" pos="-0.0077 0 -0.00925" size="0.00035 0.0048 0.00925" class="scene_collision" />
+      <geom name="socket_top_1_guide_0_1_visual" type="box" pos="-0.005 0 -0.00925" size="0.00035 0.0048 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_top_1_guide_0_1_collision" type="box" pos="-0.005 0 -0.00925" size="0.00035 0.0048 0.00925" class="scene_collision" />
+      <geom name="socket_top_1_guide_0_2_visual" type="box" pos="-0.00635 -0.00445 -0.00925" size="0.001 0.00035 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_top_1_guide_0_2_collision" type="box" pos="-0.00635 -0.00445 -0.00925" size="0.001 0.00035 0.00925" class="scene_collision" />
+      <geom name="socket_top_1_guide_0_3_visual" type="box" pos="-0.00635 0.00445 -0.00925" size="0.001 0.00035 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_top_1_guide_0_3_collision" type="box" pos="-0.00635 0.00445 -0.00925" size="0.001 0.00035 0.00925" class="scene_collision" />
+      <geom name="socket_top_1_stop_0_visual" type="box" pos="-0.00635 0 -0.0188" size="0.001 0.0041 0.0003" material="socket_dark" class="scene_visual" />
+      <geom name="socket_top_1_stop_0_collision" type="box" pos="-0.00635 0 -0.0188" size="0.001 0.0041 0.0003" class="scene_collision" />
+      <geom name="socket_top_1_contact_0" type="box" pos="-0.00545 0 -0.007" size="8e-05 0.00287 0.003" material="socket_brass" class="scene_visual" />
+      <geom name="socket_top_1_guide_1_0_visual" type="box" pos="0.005 0 -0.00925" size="0.00035 0.0043 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_top_1_guide_1_0_collision" type="box" pos="0.005 0 -0.00925" size="0.00035 0.0043 0.00925" class="scene_collision" />
+      <geom name="socket_top_1_guide_1_1_visual" type="box" pos="0.0077 0 -0.00925" size="0.00035 0.0043 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_top_1_guide_1_1_collision" type="box" pos="0.0077 0 -0.00925" size="0.00035 0.0043 0.00925" class="scene_collision" />
+      <geom name="socket_top_1_guide_1_2_visual" type="box" pos="0.00635 -0.00395 -0.00925" size="0.001 0.00035 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_top_1_guide_1_2_collision" type="box" pos="0.00635 -0.00395 -0.00925" size="0.001 0.00035 0.00925" class="scene_collision" />
+      <geom name="socket_top_1_guide_1_3_visual" type="box" pos="0.00635 0.00395 -0.00925" size="0.001 0.00035 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_top_1_guide_1_3_collision" type="box" pos="0.00635 0.00395 -0.00925" size="0.001 0.00035 0.00925" class="scene_collision" />
+      <geom name="socket_top_1_stop_1_visual" type="box" pos="0.00635 0 -0.0188" size="0.001 0.0036 0.0003" material="socket_dark" class="scene_visual" />
+      <geom name="socket_top_1_stop_1_collision" type="box" pos="0.00635 0 -0.0188" size="0.001 0.0036 0.0003" class="scene_collision" />
+      <geom name="socket_top_1_contact_1" type="box" pos="0.00725 0 -0.007" size="8e-05 0.00252 0.003" material="socket_brass" class="scene_visual" />
+      <geom name="socket_top_1_guide_2_0_visual" type="box" pos="-0.00315 -0.0119 -0.00925" size="0.00035 0.0035 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_top_1_guide_2_0_collision" type="box" pos="-0.00315 -0.0119 -0.00925" size="0.00035 0.0035 0.00925" class="scene_collision" />
+      <geom name="socket_top_1_guide_2_1_visual" type="box" pos="0.00315 -0.0119 -0.00925" size="0.00035 0.0035 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_top_1_guide_2_1_collision" type="box" pos="0.00315 -0.0119 -0.00925" size="0.00035 0.0035 0.00925" class="scene_collision" />
+      <geom name="socket_top_1_guide_2_2_visual" type="box" pos="0 -0.01505 -0.00925" size="0.0028 0.00035 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_top_1_guide_2_2_collision" type="box" pos="0 -0.01505 -0.00925" size="0.0028 0.00035 0.00925" class="scene_collision" />
+      <geom name="socket_top_1_guide_2_3_visual" type="box" pos="0 -0.00875 -0.00925" size="0.0028 0.00035 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_top_1_guide_2_3_collision" type="box" pos="0 -0.00875 -0.00925" size="0.0028 0.00035 0.00925" class="scene_collision" />
+      <geom name="socket_top_1_stop_2_visual" type="box" pos="0 -0.0119 -0.0188" size="0.0028 0.0028 0.0003" material="socket_dark" class="scene_visual" />
+      <geom name="socket_top_1_stop_2_collision" type="box" pos="0 -0.0119 -0.0188" size="0.0028 0.0028 0.0003" class="scene_collision" />
+    </body>
+    <body name="socket_top_2" pos="-0.028 0.0235 0.04" quat="6.123234e-17 0 0 1">
+      <site name="socket_top_2_entry" size="0.001" group="5" />
+      <geom name="socket_top_2_guide_0_0_visual" type="box" pos="-0.0077 0 -0.00925" size="0.00035 0.0048 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_top_2_guide_0_0_collision" type="box" pos="-0.0077 0 -0.00925" size="0.00035 0.0048 0.00925" class="scene_collision" />
+      <geom name="socket_top_2_guide_0_1_visual" type="box" pos="-0.005 0 -0.00925" size="0.00035 0.0048 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_top_2_guide_0_1_collision" type="box" pos="-0.005 0 -0.00925" size="0.00035 0.0048 0.00925" class="scene_collision" />
+      <geom name="socket_top_2_guide_0_2_visual" type="box" pos="-0.00635 -0.00445 -0.00925" size="0.001 0.00035 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_top_2_guide_0_2_collision" type="box" pos="-0.00635 -0.00445 -0.00925" size="0.001 0.00035 0.00925" class="scene_collision" />
+      <geom name="socket_top_2_guide_0_3_visual" type="box" pos="-0.00635 0.00445 -0.00925" size="0.001 0.00035 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_top_2_guide_0_3_collision" type="box" pos="-0.00635 0.00445 -0.00925" size="0.001 0.00035 0.00925" class="scene_collision" />
+      <geom name="socket_top_2_stop_0_visual" type="box" pos="-0.00635 0 -0.0188" size="0.001 0.0041 0.0003" material="socket_dark" class="scene_visual" />
+      <geom name="socket_top_2_stop_0_collision" type="box" pos="-0.00635 0 -0.0188" size="0.001 0.0041 0.0003" class="scene_collision" />
+      <geom name="socket_top_2_contact_0" type="box" pos="-0.00545 0 -0.007" size="8e-05 0.00287 0.003" material="socket_brass" class="scene_visual" />
+      <geom name="socket_top_2_guide_1_0_visual" type="box" pos="0.005 0 -0.00925" size="0.00035 0.0043 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_top_2_guide_1_0_collision" type="box" pos="0.005 0 -0.00925" size="0.00035 0.0043 0.00925" class="scene_collision" />
+      <geom name="socket_top_2_guide_1_1_visual" type="box" pos="0.0077 0 -0.00925" size="0.00035 0.0043 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_top_2_guide_1_1_collision" type="box" pos="0.0077 0 -0.00925" size="0.00035 0.0043 0.00925" class="scene_collision" />
+      <geom name="socket_top_2_guide_1_2_visual" type="box" pos="0.00635 -0.00395 -0.00925" size="0.001 0.00035 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_top_2_guide_1_2_collision" type="box" pos="0.00635 -0.00395 -0.00925" size="0.001 0.00035 0.00925" class="scene_collision" />
+      <geom name="socket_top_2_guide_1_3_visual" type="box" pos="0.00635 0.00395 -0.00925" size="0.001 0.00035 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_top_2_guide_1_3_collision" type="box" pos="0.00635 0.00395 -0.00925" size="0.001 0.00035 0.00925" class="scene_collision" />
+      <geom name="socket_top_2_stop_1_visual" type="box" pos="0.00635 0 -0.0188" size="0.001 0.0036 0.0003" material="socket_dark" class="scene_visual" />
+      <geom name="socket_top_2_stop_1_collision" type="box" pos="0.00635 0 -0.0188" size="0.001 0.0036 0.0003" class="scene_collision" />
+      <geom name="socket_top_2_contact_1" type="box" pos="0.00725 0 -0.007" size="8e-05 0.00252 0.003" material="socket_brass" class="scene_visual" />
+      <geom name="socket_top_2_guide_2_0_visual" type="box" pos="-0.00315 -0.0119 -0.00925" size="0.00035 0.0035 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_top_2_guide_2_0_collision" type="box" pos="-0.00315 -0.0119 -0.00925" size="0.00035 0.0035 0.00925" class="scene_collision" />
+      <geom name="socket_top_2_guide_2_1_visual" type="box" pos="0.00315 -0.0119 -0.00925" size="0.00035 0.0035 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_top_2_guide_2_1_collision" type="box" pos="0.00315 -0.0119 -0.00925" size="0.00035 0.0035 0.00925" class="scene_collision" />
+      <geom name="socket_top_2_guide_2_2_visual" type="box" pos="0 -0.01505 -0.00925" size="0.0028 0.00035 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_top_2_guide_2_2_collision" type="box" pos="0 -0.01505 -0.00925" size="0.0028 0.00035 0.00925" class="scene_collision" />
+      <geom name="socket_top_2_guide_2_3_visual" type="box" pos="0 -0.00875 -0.00925" size="0.0028 0.00035 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_top_2_guide_2_3_collision" type="box" pos="0 -0.00875 -0.00925" size="0.0028 0.00035 0.00925" class="scene_collision" />
+      <geom name="socket_top_2_stop_2_visual" type="box" pos="0 -0.0119 -0.0188" size="0.0028 0.0028 0.0003" material="socket_dark" class="scene_visual" />
+      <geom name="socket_top_2_stop_2_collision" type="box" pos="0 -0.0119 -0.0188" size="0.0028 0.0028 0.0003" class="scene_collision" />
+    </body>
+    <body name="socket_top_3" pos="0.028 0.0235 0.04" quat="6.123234e-17 0 0 1">
+      <site name="socket_top_3_entry" size="0.001" group="5" />
+      <geom name="socket_top_3_guide_0_0_visual" type="box" pos="-0.0077 0 -0.00925" size="0.00035 0.0048 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_top_3_guide_0_0_collision" type="box" pos="-0.0077 0 -0.00925" size="0.00035 0.0048 0.00925" class="scene_collision" />
+      <geom name="socket_top_3_guide_0_1_visual" type="box" pos="-0.005 0 -0.00925" size="0.00035 0.0048 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_top_3_guide_0_1_collision" type="box" pos="-0.005 0 -0.00925" size="0.00035 0.0048 0.00925" class="scene_collision" />
+      <geom name="socket_top_3_guide_0_2_visual" type="box" pos="-0.00635 -0.00445 -0.00925" size="0.001 0.00035 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_top_3_guide_0_2_collision" type="box" pos="-0.00635 -0.00445 -0.00925" size="0.001 0.00035 0.00925" class="scene_collision" />
+      <geom name="socket_top_3_guide_0_3_visual" type="box" pos="-0.00635 0.00445 -0.00925" size="0.001 0.00035 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_top_3_guide_0_3_collision" type="box" pos="-0.00635 0.00445 -0.00925" size="0.001 0.00035 0.00925" class="scene_collision" />
+      <geom name="socket_top_3_stop_0_visual" type="box" pos="-0.00635 0 -0.0188" size="0.001 0.0041 0.0003" material="socket_dark" class="scene_visual" />
+      <geom name="socket_top_3_stop_0_collision" type="box" pos="-0.00635 0 -0.0188" size="0.001 0.0041 0.0003" class="scene_collision" />
+      <geom name="socket_top_3_contact_0" type="box" pos="-0.00545 0 -0.007" size="8e-05 0.00287 0.003" material="socket_brass" class="scene_visual" />
+      <geom name="socket_top_3_guide_1_0_visual" type="box" pos="0.005 0 -0.00925" size="0.00035 0.0043 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_top_3_guide_1_0_collision" type="box" pos="0.005 0 -0.00925" size="0.00035 0.0043 0.00925" class="scene_collision" />
+      <geom name="socket_top_3_guide_1_1_visual" type="box" pos="0.0077 0 -0.00925" size="0.00035 0.0043 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_top_3_guide_1_1_collision" type="box" pos="0.0077 0 -0.00925" size="0.00035 0.0043 0.00925" class="scene_collision" />
+      <geom name="socket_top_3_guide_1_2_visual" type="box" pos="0.00635 -0.00395 -0.00925" size="0.001 0.00035 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_top_3_guide_1_2_collision" type="box" pos="0.00635 -0.00395 -0.00925" size="0.001 0.00035 0.00925" class="scene_collision" />
+      <geom name="socket_top_3_guide_1_3_visual" type="box" pos="0.00635 0.00395 -0.00925" size="0.001 0.00035 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_top_3_guide_1_3_collision" type="box" pos="0.00635 0.00395 -0.00925" size="0.001 0.00035 0.00925" class="scene_collision" />
+      <geom name="socket_top_3_stop_1_visual" type="box" pos="0.00635 0 -0.0188" size="0.001 0.0036 0.0003" material="socket_dark" class="scene_visual" />
+      <geom name="socket_top_3_stop_1_collision" type="box" pos="0.00635 0 -0.0188" size="0.001 0.0036 0.0003" class="scene_collision" />
+      <geom name="socket_top_3_contact_1" type="box" pos="0.00725 0 -0.007" size="8e-05 0.00252 0.003" material="socket_brass" class="scene_visual" />
+      <geom name="socket_top_3_guide_2_0_visual" type="box" pos="-0.00315 -0.0119 -0.00925" size="0.00035 0.0035 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_top_3_guide_2_0_collision" type="box" pos="-0.00315 -0.0119 -0.00925" size="0.00035 0.0035 0.00925" class="scene_collision" />
+      <geom name="socket_top_3_guide_2_1_visual" type="box" pos="0.00315 -0.0119 -0.00925" size="0.00035 0.0035 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_top_3_guide_2_1_collision" type="box" pos="0.00315 -0.0119 -0.00925" size="0.00035 0.0035 0.00925" class="scene_collision" />
+      <geom name="socket_top_3_guide_2_2_visual" type="box" pos="0 -0.01505 -0.00925" size="0.0028 0.00035 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_top_3_guide_2_2_collision" type="box" pos="0 -0.01505 -0.00925" size="0.0028 0.00035 0.00925" class="scene_collision" />
+      <geom name="socket_top_3_guide_2_3_visual" type="box" pos="0 -0.00875 -0.00925" size="0.0028 0.00035 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_top_3_guide_2_3_collision" type="box" pos="0 -0.00875 -0.00925" size="0.0028 0.00035 0.00925" class="scene_collision" />
+      <geom name="socket_top_3_stop_2_visual" type="box" pos="0 -0.0119 -0.0188" size="0.0028 0.0028 0.0003" material="socket_dark" class="scene_visual" />
+      <geom name="socket_top_3_stop_2_collision" type="box" pos="0 -0.0119 -0.0188" size="0.0028 0.0028 0.0003" class="scene_collision" />
+    </body>
+    <body name="socket_front_0" pos="-0.028 -0.0475 0.022" quat="0.707106781 0.707106781 0 0">
+      <site name="socket_front_0_entry" size="0.001" group="5" />
+      <geom name="socket_front_0_guide_0_0_visual" type="box" pos="-0.0077 0 -0.00925" size="0.00035 0.0048 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_front_0_guide_0_0_collision" type="box" pos="-0.0077 0 -0.00925" size="0.00035 0.0048 0.00925" class="scene_collision" />
+      <geom name="socket_front_0_guide_0_1_visual" type="box" pos="-0.005 0 -0.00925" size="0.00035 0.0048 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_front_0_guide_0_1_collision" type="box" pos="-0.005 0 -0.00925" size="0.00035 0.0048 0.00925" class="scene_collision" />
+      <geom name="socket_front_0_guide_0_2_visual" type="box" pos="-0.00635 -0.00445 -0.00925" size="0.001 0.00035 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_front_0_guide_0_2_collision" type="box" pos="-0.00635 -0.00445 -0.00925" size="0.001 0.00035 0.00925" class="scene_collision" />
+      <geom name="socket_front_0_guide_0_3_visual" type="box" pos="-0.00635 0.00445 -0.00925" size="0.001 0.00035 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_front_0_guide_0_3_collision" type="box" pos="-0.00635 0.00445 -0.00925" size="0.001 0.00035 0.00925" class="scene_collision" />
+      <geom name="socket_front_0_stop_0_visual" type="box" pos="-0.00635 0 -0.0188" size="0.001 0.0041 0.0003" material="socket_dark" class="scene_visual" />
+      <geom name="socket_front_0_stop_0_collision" type="box" pos="-0.00635 0 -0.0188" size="0.001 0.0041 0.0003" class="scene_collision" />
+      <geom name="socket_front_0_contact_0" type="box" pos="-0.00545 0 -0.007" size="8e-05 0.00287 0.003" material="socket_brass" class="scene_visual" />
+      <geom name="socket_front_0_guide_1_0_visual" type="box" pos="0.005 0 -0.00925" size="0.00035 0.0043 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_front_0_guide_1_0_collision" type="box" pos="0.005 0 -0.00925" size="0.00035 0.0043 0.00925" class="scene_collision" />
+      <geom name="socket_front_0_guide_1_1_visual" type="box" pos="0.0077 0 -0.00925" size="0.00035 0.0043 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_front_0_guide_1_1_collision" type="box" pos="0.0077 0 -0.00925" size="0.00035 0.0043 0.00925" class="scene_collision" />
+      <geom name="socket_front_0_guide_1_2_visual" type="box" pos="0.00635 -0.00395 -0.00925" size="0.001 0.00035 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_front_0_guide_1_2_collision" type="box" pos="0.00635 -0.00395 -0.00925" size="0.001 0.00035 0.00925" class="scene_collision" />
+      <geom name="socket_front_0_guide_1_3_visual" type="box" pos="0.00635 0.00395 -0.00925" size="0.001 0.00035 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_front_0_guide_1_3_collision" type="box" pos="0.00635 0.00395 -0.00925" size="0.001 0.00035 0.00925" class="scene_collision" />
+      <geom name="socket_front_0_stop_1_visual" type="box" pos="0.00635 0 -0.0188" size="0.001 0.0036 0.0003" material="socket_dark" class="scene_visual" />
+      <geom name="socket_front_0_stop_1_collision" type="box" pos="0.00635 0 -0.0188" size="0.001 0.0036 0.0003" class="scene_collision" />
+      <geom name="socket_front_0_contact_1" type="box" pos="0.00725 0 -0.007" size="8e-05 0.00252 0.003" material="socket_brass" class="scene_visual" />
+      <geom name="socket_front_0_guide_2_0_visual" type="box" pos="-0.00315 -0.0119 -0.00925" size="0.00035 0.0035 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_front_0_guide_2_0_collision" type="box" pos="-0.00315 -0.0119 -0.00925" size="0.00035 0.0035 0.00925" class="scene_collision" />
+      <geom name="socket_front_0_guide_2_1_visual" type="box" pos="0.00315 -0.0119 -0.00925" size="0.00035 0.0035 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_front_0_guide_2_1_collision" type="box" pos="0.00315 -0.0119 -0.00925" size="0.00035 0.0035 0.00925" class="scene_collision" />
+      <geom name="socket_front_0_guide_2_2_visual" type="box" pos="0 -0.01505 -0.00925" size="0.0028 0.00035 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_front_0_guide_2_2_collision" type="box" pos="0 -0.01505 -0.00925" size="0.0028 0.00035 0.00925" class="scene_collision" />
+      <geom name="socket_front_0_guide_2_3_visual" type="box" pos="0 -0.00875 -0.00925" size="0.0028 0.00035 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_front_0_guide_2_3_collision" type="box" pos="0 -0.00875 -0.00925" size="0.0028 0.00035 0.00925" class="scene_collision" />
+      <geom name="socket_front_0_stop_2_visual" type="box" pos="0 -0.0119 -0.0188" size="0.0028 0.0028 0.0003" material="socket_dark" class="scene_visual" />
+      <geom name="socket_front_0_stop_2_collision" type="box" pos="0 -0.0119 -0.0188" size="0.0028 0.0028 0.0003" class="scene_collision" />
+    </body>
+    <body name="socket_front_1" pos="0.028 -0.0475 0.022" quat="0.707106781 0.707106781 0 0">
+      <site name="socket_front_1_entry" size="0.001" group="5" />
+      <geom name="socket_front_1_guide_0_0_visual" type="box" pos="-0.0077 0 -0.00925" size="0.00035 0.0048 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_front_1_guide_0_0_collision" type="box" pos="-0.0077 0 -0.00925" size="0.00035 0.0048 0.00925" class="scene_collision" />
+      <geom name="socket_front_1_guide_0_1_visual" type="box" pos="-0.005 0 -0.00925" size="0.00035 0.0048 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_front_1_guide_0_1_collision" type="box" pos="-0.005 0 -0.00925" size="0.00035 0.0048 0.00925" class="scene_collision" />
+      <geom name="socket_front_1_guide_0_2_visual" type="box" pos="-0.00635 -0.00445 -0.00925" size="0.001 0.00035 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_front_1_guide_0_2_collision" type="box" pos="-0.00635 -0.00445 -0.00925" size="0.001 0.00035 0.00925" class="scene_collision" />
+      <geom name="socket_front_1_guide_0_3_visual" type="box" pos="-0.00635 0.00445 -0.00925" size="0.001 0.00035 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_front_1_guide_0_3_collision" type="box" pos="-0.00635 0.00445 -0.00925" size="0.001 0.00035 0.00925" class="scene_collision" />
+      <geom name="socket_front_1_stop_0_visual" type="box" pos="-0.00635 0 -0.0188" size="0.001 0.0041 0.0003" material="socket_dark" class="scene_visual" />
+      <geom name="socket_front_1_stop_0_collision" type="box" pos="-0.00635 0 -0.0188" size="0.001 0.0041 0.0003" class="scene_collision" />
+      <geom name="socket_front_1_contact_0" type="box" pos="-0.00545 0 -0.007" size="8e-05 0.00287 0.003" material="socket_brass" class="scene_visual" />
+      <geom name="socket_front_1_guide_1_0_visual" type="box" pos="0.005 0 -0.00925" size="0.00035 0.0043 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_front_1_guide_1_0_collision" type="box" pos="0.005 0 -0.00925" size="0.00035 0.0043 0.00925" class="scene_collision" />
+      <geom name="socket_front_1_guide_1_1_visual" type="box" pos="0.0077 0 -0.00925" size="0.00035 0.0043 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_front_1_guide_1_1_collision" type="box" pos="0.0077 0 -0.00925" size="0.00035 0.0043 0.00925" class="scene_collision" />
+      <geom name="socket_front_1_guide_1_2_visual" type="box" pos="0.00635 -0.00395 -0.00925" size="0.001 0.00035 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_front_1_guide_1_2_collision" type="box" pos="0.00635 -0.00395 -0.00925" size="0.001 0.00035 0.00925" class="scene_collision" />
+      <geom name="socket_front_1_guide_1_3_visual" type="box" pos="0.00635 0.00395 -0.00925" size="0.001 0.00035 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_front_1_guide_1_3_collision" type="box" pos="0.00635 0.00395 -0.00925" size="0.001 0.00035 0.00925" class="scene_collision" />
+      <geom name="socket_front_1_stop_1_visual" type="box" pos="0.00635 0 -0.0188" size="0.001 0.0036 0.0003" material="socket_dark" class="scene_visual" />
+      <geom name="socket_front_1_stop_1_collision" type="box" pos="0.00635 0 -0.0188" size="0.001 0.0036 0.0003" class="scene_collision" />
+      <geom name="socket_front_1_contact_1" type="box" pos="0.00725 0 -0.007" size="8e-05 0.00252 0.003" material="socket_brass" class="scene_visual" />
+      <geom name="socket_front_1_guide_2_0_visual" type="box" pos="-0.00315 -0.0119 -0.00925" size="0.00035 0.0035 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_front_1_guide_2_0_collision" type="box" pos="-0.00315 -0.0119 -0.00925" size="0.00035 0.0035 0.00925" class="scene_collision" />
+      <geom name="socket_front_1_guide_2_1_visual" type="box" pos="0.00315 -0.0119 -0.00925" size="0.00035 0.0035 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_front_1_guide_2_1_collision" type="box" pos="0.00315 -0.0119 -0.00925" size="0.00035 0.0035 0.00925" class="scene_collision" />
+      <geom name="socket_front_1_guide_2_2_visual" type="box" pos="0 -0.01505 -0.00925" size="0.0028 0.00035 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_front_1_guide_2_2_collision" type="box" pos="0 -0.01505 -0.00925" size="0.0028 0.00035 0.00925" class="scene_collision" />
+      <geom name="socket_front_1_guide_2_3_visual" type="box" pos="0 -0.00875 -0.00925" size="0.0028 0.00035 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_front_1_guide_2_3_collision" type="box" pos="0 -0.00875 -0.00925" size="0.0028 0.00035 0.00925" class="scene_collision" />
+      <geom name="socket_front_1_stop_2_visual" type="box" pos="0 -0.0119 -0.0188" size="0.0028 0.0028 0.0003" material="socket_dark" class="scene_visual" />
+      <geom name="socket_front_1_stop_2_collision" type="box" pos="0 -0.0119 -0.0188" size="0.0028 0.0028 0.0003" class="scene_collision" />
+    </body>
+    <body name="socket_rear_0" pos="-0.028 0.0475 0.022" quat="0 0 0.707106781 0.707106781">
+      <site name="socket_rear_0_entry" size="0.001" group="5" />
+      <geom name="socket_rear_0_guide_0_0_visual" type="box" pos="-0.0077 0 -0.00925" size="0.00035 0.0048 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_rear_0_guide_0_0_collision" type="box" pos="-0.0077 0 -0.00925" size="0.00035 0.0048 0.00925" class="scene_collision" />
+      <geom name="socket_rear_0_guide_0_1_visual" type="box" pos="-0.005 0 -0.00925" size="0.00035 0.0048 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_rear_0_guide_0_1_collision" type="box" pos="-0.005 0 -0.00925" size="0.00035 0.0048 0.00925" class="scene_collision" />
+      <geom name="socket_rear_0_guide_0_2_visual" type="box" pos="-0.00635 -0.00445 -0.00925" size="0.001 0.00035 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_rear_0_guide_0_2_collision" type="box" pos="-0.00635 -0.00445 -0.00925" size="0.001 0.00035 0.00925" class="scene_collision" />
+      <geom name="socket_rear_0_guide_0_3_visual" type="box" pos="-0.00635 0.00445 -0.00925" size="0.001 0.00035 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_rear_0_guide_0_3_collision" type="box" pos="-0.00635 0.00445 -0.00925" size="0.001 0.00035 0.00925" class="scene_collision" />
+      <geom name="socket_rear_0_stop_0_visual" type="box" pos="-0.00635 0 -0.0188" size="0.001 0.0041 0.0003" material="socket_dark" class="scene_visual" />
+      <geom name="socket_rear_0_stop_0_collision" type="box" pos="-0.00635 0 -0.0188" size="0.001 0.0041 0.0003" class="scene_collision" />
+      <geom name="socket_rear_0_contact_0" type="box" pos="-0.00545 0 -0.007" size="8e-05 0.00287 0.003" material="socket_brass" class="scene_visual" />
+      <geom name="socket_rear_0_guide_1_0_visual" type="box" pos="0.005 0 -0.00925" size="0.00035 0.0043 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_rear_0_guide_1_0_collision" type="box" pos="0.005 0 -0.00925" size="0.00035 0.0043 0.00925" class="scene_collision" />
+      <geom name="socket_rear_0_guide_1_1_visual" type="box" pos="0.0077 0 -0.00925" size="0.00035 0.0043 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_rear_0_guide_1_1_collision" type="box" pos="0.0077 0 -0.00925" size="0.00035 0.0043 0.00925" class="scene_collision" />
+      <geom name="socket_rear_0_guide_1_2_visual" type="box" pos="0.00635 -0.00395 -0.00925" size="0.001 0.00035 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_rear_0_guide_1_2_collision" type="box" pos="0.00635 -0.00395 -0.00925" size="0.001 0.00035 0.00925" class="scene_collision" />
+      <geom name="socket_rear_0_guide_1_3_visual" type="box" pos="0.00635 0.00395 -0.00925" size="0.001 0.00035 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_rear_0_guide_1_3_collision" type="box" pos="0.00635 0.00395 -0.00925" size="0.001 0.00035 0.00925" class="scene_collision" />
+      <geom name="socket_rear_0_stop_1_visual" type="box" pos="0.00635 0 -0.0188" size="0.001 0.0036 0.0003" material="socket_dark" class="scene_visual" />
+      <geom name="socket_rear_0_stop_1_collision" type="box" pos="0.00635 0 -0.0188" size="0.001 0.0036 0.0003" class="scene_collision" />
+      <geom name="socket_rear_0_contact_1" type="box" pos="0.00725 0 -0.007" size="8e-05 0.00252 0.003" material="socket_brass" class="scene_visual" />
+      <geom name="socket_rear_0_guide_2_0_visual" type="box" pos="-0.00315 -0.0119 -0.00925" size="0.00035 0.0035 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_rear_0_guide_2_0_collision" type="box" pos="-0.00315 -0.0119 -0.00925" size="0.00035 0.0035 0.00925" class="scene_collision" />
+      <geom name="socket_rear_0_guide_2_1_visual" type="box" pos="0.00315 -0.0119 -0.00925" size="0.00035 0.0035 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_rear_0_guide_2_1_collision" type="box" pos="0.00315 -0.0119 -0.00925" size="0.00035 0.0035 0.00925" class="scene_collision" />
+      <geom name="socket_rear_0_guide_2_2_visual" type="box" pos="0 -0.01505 -0.00925" size="0.0028 0.00035 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_rear_0_guide_2_2_collision" type="box" pos="0 -0.01505 -0.00925" size="0.0028 0.00035 0.00925" class="scene_collision" />
+      <geom name="socket_rear_0_guide_2_3_visual" type="box" pos="0 -0.00875 -0.00925" size="0.0028 0.00035 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_rear_0_guide_2_3_collision" type="box" pos="0 -0.00875 -0.00925" size="0.0028 0.00035 0.00925" class="scene_collision" />
+      <geom name="socket_rear_0_stop_2_visual" type="box" pos="0 -0.0119 -0.0188" size="0.0028 0.0028 0.0003" material="socket_dark" class="scene_visual" />
+      <geom name="socket_rear_0_stop_2_collision" type="box" pos="0 -0.0119 -0.0188" size="0.0028 0.0028 0.0003" class="scene_collision" />
+    </body>
+    <body name="socket_rear_1" pos="0.028 0.0475 0.022" quat="0 0 0.707106781 0.707106781">
+      <site name="socket_rear_1_entry" size="0.001" group="5" />
+      <geom name="socket_rear_1_guide_0_0_visual" type="box" pos="-0.0077 0 -0.00925" size="0.00035 0.0048 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_rear_1_guide_0_0_collision" type="box" pos="-0.0077 0 -0.00925" size="0.00035 0.0048 0.00925" class="scene_collision" />
+      <geom name="socket_rear_1_guide_0_1_visual" type="box" pos="-0.005 0 -0.00925" size="0.00035 0.0048 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_rear_1_guide_0_1_collision" type="box" pos="-0.005 0 -0.00925" size="0.00035 0.0048 0.00925" class="scene_collision" />
+      <geom name="socket_rear_1_guide_0_2_visual" type="box" pos="-0.00635 -0.00445 -0.00925" size="0.001 0.00035 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_rear_1_guide_0_2_collision" type="box" pos="-0.00635 -0.00445 -0.00925" size="0.001 0.00035 0.00925" class="scene_collision" />
+      <geom name="socket_rear_1_guide_0_3_visual" type="box" pos="-0.00635 0.00445 -0.00925" size="0.001 0.00035 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_rear_1_guide_0_3_collision" type="box" pos="-0.00635 0.00445 -0.00925" size="0.001 0.00035 0.00925" class="scene_collision" />
+      <geom name="socket_rear_1_stop_0_visual" type="box" pos="-0.00635 0 -0.0188" size="0.001 0.0041 0.0003" material="socket_dark" class="scene_visual" />
+      <geom name="socket_rear_1_stop_0_collision" type="box" pos="-0.00635 0 -0.0188" size="0.001 0.0041 0.0003" class="scene_collision" />
+      <geom name="socket_rear_1_contact_0" type="box" pos="-0.00545 0 -0.007" size="8e-05 0.00287 0.003" material="socket_brass" class="scene_visual" />
+      <geom name="socket_rear_1_guide_1_0_visual" type="box" pos="0.005 0 -0.00925" size="0.00035 0.0043 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_rear_1_guide_1_0_collision" type="box" pos="0.005 0 -0.00925" size="0.00035 0.0043 0.00925" class="scene_collision" />
+      <geom name="socket_rear_1_guide_1_1_visual" type="box" pos="0.0077 0 -0.00925" size="0.00035 0.0043 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_rear_1_guide_1_1_collision" type="box" pos="0.0077 0 -0.00925" size="0.00035 0.0043 0.00925" class="scene_collision" />
+      <geom name="socket_rear_1_guide_1_2_visual" type="box" pos="0.00635 -0.00395 -0.00925" size="0.001 0.00035 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_rear_1_guide_1_2_collision" type="box" pos="0.00635 -0.00395 -0.00925" size="0.001 0.00035 0.00925" class="scene_collision" />
+      <geom name="socket_rear_1_guide_1_3_visual" type="box" pos="0.00635 0.00395 -0.00925" size="0.001 0.00035 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_rear_1_guide_1_3_collision" type="box" pos="0.00635 0.00395 -0.00925" size="0.001 0.00035 0.00925" class="scene_collision" />
+      <geom name="socket_rear_1_stop_1_visual" type="box" pos="0.00635 0 -0.0188" size="0.001 0.0036 0.0003" material="socket_dark" class="scene_visual" />
+      <geom name="socket_rear_1_stop_1_collision" type="box" pos="0.00635 0 -0.0188" size="0.001 0.0036 0.0003" class="scene_collision" />
+      <geom name="socket_rear_1_contact_1" type="box" pos="0.00725 0 -0.007" size="8e-05 0.00252 0.003" material="socket_brass" class="scene_visual" />
+      <geom name="socket_rear_1_guide_2_0_visual" type="box" pos="-0.00315 -0.0119 -0.00925" size="0.00035 0.0035 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_rear_1_guide_2_0_collision" type="box" pos="-0.00315 -0.0119 -0.00925" size="0.00035 0.0035 0.00925" class="scene_collision" />
+      <geom name="socket_rear_1_guide_2_1_visual" type="box" pos="0.00315 -0.0119 -0.00925" size="0.00035 0.0035 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_rear_1_guide_2_1_collision" type="box" pos="0.00315 -0.0119 -0.00925" size="0.00035 0.0035 0.00925" class="scene_collision" />
+      <geom name="socket_rear_1_guide_2_2_visual" type="box" pos="0 -0.01505 -0.00925" size="0.0028 0.00035 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_rear_1_guide_2_2_collision" type="box" pos="0 -0.01505 -0.00925" size="0.0028 0.00035 0.00925" class="scene_collision" />
+      <geom name="socket_rear_1_guide_2_3_visual" type="box" pos="0 -0.00875 -0.00925" size="0.0028 0.00035 0.00925" material="socket_dark" class="scene_visual" />
+      <geom name="socket_rear_1_guide_2_3_collision" type="box" pos="0 -0.00875 -0.00925" size="0.0028 0.00035 0.00925" class="scene_collision" />
+      <geom name="socket_rear_1_stop_2_visual" type="box" pos="0 -0.0119 -0.0188" size="0.0028 0.0028 0.0003" material="socket_dark" class="scene_visual" />
+      <geom name="socket_rear_1_stop_2_collision" type="box" pos="0 -0.0119 -0.0188" size="0.0028 0.0028 0.0003" class="scene_collision" />
+    </body>
+    <geom name="socket_usb_0_inside" type="box" pos="0.054 -0.021 0.022" size="0.0005 0.0024 0.006" material="socket_dark" class="scene_visual" />
+    <geom name="socket_usb_1_inside" type="box" pos="0.054 -0.007 0.022" size="0.0005 0.0024 0.006" material="socket_dark" class="scene_visual" />
+    <geom name="socket_usb_2_inside" type="box" pos="0.054 0.009 0.022" size="0.0005 0.0015 0.0042" material="socket_dark" class="scene_visual" />
+    <geom name="socket_usb_3_inside" type="box" pos="0.054 0.021 0.022" size="0.0005 0.0015 0.0042" material="socket_dark" class="scene_visual" />
+    <geom name="socket_strip_visual" type="mesh" material="socket_plastic" class="scene_visual" mesh="socket_strip_shell" />
+    <body name="socket_top_plate" pos="0 0 0.04" quat="1 0 0 0">
+      <geom name="socket_top_plate_0" type="box" pos="-0.046175 -0.04285 -0.001" size="0.010825 0.00465 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_1" type="box" pos="-0.046175 -0.0354 -0.001" size="0.010825 0.0028 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_2" type="box" pos="-0.046175 -0.0301 -0.001" size="0.010825 0.0025 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_3" type="box" pos="-0.046175 -0.02735 -0.001" size="0.010825 0.00025 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_4" type="box" pos="-0.046175 -0.0235 -0.001" size="0.010825 0.0036 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_5" type="box" pos="-0.046175 -0.01965 -0.001" size="0.010825 0.00025 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_6" type="box" pos="-0.046175 0 -0.001" size="0.010825 0.0194 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_7" type="box" pos="-0.046175 0.01965 -0.001" size="0.010825 0.00025 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_8" type="box" pos="-0.046175 0.0235 -0.001" size="0.010825 0.0036 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_9" type="box" pos="-0.046175 0.02735 -0.001" size="0.010825 0.00025 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_10" type="box" pos="-0.046175 0.0301 -0.001" size="0.010825 0.0025 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_11" type="box" pos="-0.046175 0.0354 -0.001" size="0.010825 0.0028 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_12" type="box" pos="-0.046175 0.04285 -0.001" size="0.010825 0.00465 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_13" type="box" pos="-0.03435 -0.04285 -0.001" size="0.001 0.00465 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_14" type="box" pos="-0.03435 -0.0354 -0.001" size="0.001 0.0028 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_15" type="box" pos="-0.03435 -0.0301 -0.001" size="0.001 0.0025 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_16" type="box" pos="-0.03435 0 -0.001" size="0.001 0.0194 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_17" type="box" pos="-0.03435 0.01965 -0.001" size="0.001 0.00025 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_18" type="box" pos="-0.03435 0.02735 -0.001" size="0.001 0.00025 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_19" type="box" pos="-0.03435 0.0301 -0.001" size="0.001 0.0025 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_20" type="box" pos="-0.03435 0.0354 -0.001" size="0.001 0.0028 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_21" type="box" pos="-0.03435 0.04285 -0.001" size="0.001 0.00465 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_22" type="box" pos="-0.032075 -0.04285 -0.001" size="0.001275 0.00465 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_23" type="box" pos="-0.032075 -0.0354 -0.001" size="0.001275 0.0028 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_24" type="box" pos="-0.032075 -0.0301 -0.001" size="0.001275 0.0025 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_25" type="box" pos="-0.032075 -0.02735 -0.001" size="0.001275 0.00025 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_26" type="box" pos="-0.032075 -0.0235 -0.001" size="0.001275 0.0036 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_27" type="box" pos="-0.032075 -0.01965 -0.001" size="0.001275 0.00025 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_28" type="box" pos="-0.032075 0 -0.001" size="0.001275 0.0194 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_29" type="box" pos="-0.032075 0.01965 -0.001" size="0.001275 0.00025 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_30" type="box" pos="-0.032075 0.0235 -0.001" size="0.001275 0.0036 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_31" type="box" pos="-0.032075 0.02735 -0.001" size="0.001275 0.00025 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_32" type="box" pos="-0.032075 0.0301 -0.001" size="0.001275 0.0025 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_33" type="box" pos="-0.032075 0.0354 -0.001" size="0.001275 0.0028 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_34" type="box" pos="-0.032075 0.04285 -0.001" size="0.001275 0.00465 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_35" type="box" pos="-0.028 -0.04285 -0.001" size="0.0028 0.00465 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_36" type="box" pos="-0.028 -0.0301 -0.001" size="0.0028 0.0025 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_37" type="box" pos="-0.028 -0.02735 -0.001" size="0.0028 0.00025 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_38" type="box" pos="-0.028 -0.0235 -0.001" size="0.0028 0.0036 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_39" type="box" pos="-0.028 -0.01965 -0.001" size="0.0028 0.00025 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_40" type="box" pos="-0.028 0 -0.001" size="0.0028 0.0194 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_41" type="box" pos="-0.028 0.01965 -0.001" size="0.0028 0.00025 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_42" type="box" pos="-0.028 0.0235 -0.001" size="0.0028 0.0036 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_43" type="box" pos="-0.028 0.02735 -0.001" size="0.0028 0.00025 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_44" type="box" pos="-0.028 0.0301 -0.001" size="0.0028 0.0025 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_45" type="box" pos="-0.028 0.04285 -0.001" size="0.0028 0.00465 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_46" type="box" pos="-0.023925 -0.04285 -0.001" size="0.001275 0.00465 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_47" type="box" pos="-0.023925 -0.0354 -0.001" size="0.001275 0.0028 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_48" type="box" pos="-0.023925 -0.0301 -0.001" size="0.001275 0.0025 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_49" type="box" pos="-0.023925 -0.02735 -0.001" size="0.001275 0.00025 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_50" type="box" pos="-0.023925 -0.0235 -0.001" size="0.001275 0.0036 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_51" type="box" pos="-0.023925 -0.01965 -0.001" size="0.001275 0.00025 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_52" type="box" pos="-0.023925 0 -0.001" size="0.001275 0.0194 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_53" type="box" pos="-0.023925 0.01965 -0.001" size="0.001275 0.00025 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_54" type="box" pos="-0.023925 0.0235 -0.001" size="0.001275 0.0036 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_55" type="box" pos="-0.023925 0.02735 -0.001" size="0.001275 0.00025 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_56" type="box" pos="-0.023925 0.0301 -0.001" size="0.001275 0.0025 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_57" type="box" pos="-0.023925 0.0354 -0.001" size="0.001275 0.0028 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_58" type="box" pos="-0.023925 0.04285 -0.001" size="0.001275 0.00465 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_59" type="box" pos="-0.02165 -0.04285 -0.001" size="0.001 0.00465 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_60" type="box" pos="-0.02165 -0.0354 -0.001" size="0.001 0.0028 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_61" type="box" pos="-0.02165 -0.0301 -0.001" size="0.001 0.0025 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_62" type="box" pos="-0.02165 -0.02735 -0.001" size="0.001 0.00025 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_63" type="box" pos="-0.02165 -0.01965 -0.001" size="0.001 0.00025 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_64" type="box" pos="-0.02165 0 -0.001" size="0.001 0.0194 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_65" type="box" pos="-0.02165 0.0301 -0.001" size="0.001 0.0025 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_66" type="box" pos="-0.02165 0.0354 -0.001" size="0.001 0.0028 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_67" type="box" pos="-0.02165 0.04285 -0.001" size="0.001 0.00465 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_68" type="box" pos="0 -0.04285 -0.001" size="0.02065 0.00465 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_69" type="box" pos="0 -0.0354 -0.001" size="0.02065 0.0028 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_70" type="box" pos="0 -0.0301 -0.001" size="0.02065 0.0025 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_71" type="box" pos="0 -0.02735 -0.001" size="0.02065 0.00025 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_72" type="box" pos="0 -0.0235 -0.001" size="0.02065 0.0036 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_73" type="box" pos="0 -0.01965 -0.001" size="0.02065 0.00025 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_74" type="box" pos="0 0 -0.001" size="0.02065 0.0194 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_75" type="box" pos="0 0.01965 -0.001" size="0.02065 0.00025 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_76" type="box" pos="0 0.0235 -0.001" size="0.02065 0.0036 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_77" type="box" pos="0 0.02735 -0.001" size="0.02065 0.00025 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_78" type="box" pos="0 0.0301 -0.001" size="0.02065 0.0025 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_79" type="box" pos="0 0.0354 -0.001" size="0.02065 0.0028 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_80" type="box" pos="0 0.04285 -0.001" size="0.02065 0.00465 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_81" type="box" pos="0.02165 -0.04285 -0.001" size="0.001 0.00465 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_82" type="box" pos="0.02165 -0.0354 -0.001" size="0.001 0.0028 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_83" type="box" pos="0.02165 -0.0301 -0.001" size="0.001 0.0025 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_84" type="box" pos="0.02165 0 -0.001" size="0.001 0.0194 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_85" type="box" pos="0.02165 0.01965 -0.001" size="0.001 0.00025 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_86" type="box" pos="0.02165 0.02735 -0.001" size="0.001 0.00025 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_87" type="box" pos="0.02165 0.0301 -0.001" size="0.001 0.0025 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_88" type="box" pos="0.02165 0.0354 -0.001" size="0.001 0.0028 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_89" type="box" pos="0.02165 0.04285 -0.001" size="0.001 0.00465 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_90" type="box" pos="0.023925 -0.04285 -0.001" size="0.001275 0.00465 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_91" type="box" pos="0.023925 -0.0354 -0.001" size="0.001275 0.0028 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_92" type="box" pos="0.023925 -0.0301 -0.001" size="0.001275 0.0025 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_93" type="box" pos="0.023925 -0.02735 -0.001" size="0.001275 0.00025 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_94" type="box" pos="0.023925 -0.0235 -0.001" size="0.001275 0.0036 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_95" type="box" pos="0.023925 -0.01965 -0.001" size="0.001275 0.00025 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_96" type="box" pos="0.023925 0 -0.001" size="0.001275 0.0194 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_97" type="box" pos="0.023925 0.01965 -0.001" size="0.001275 0.00025 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_98" type="box" pos="0.023925 0.0235 -0.001" size="0.001275 0.0036 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_99" type="box" pos="0.023925 0.02735 -0.001" size="0.001275 0.00025 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_100" type="box" pos="0.023925 0.0301 -0.001" size="0.001275 0.0025 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_101" type="box" pos="0.023925 0.0354 -0.001" size="0.001275 0.0028 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_102" type="box" pos="0.023925 0.04285 -0.001" size="0.001275 0.00465 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_103" type="box" pos="0.028 -0.04285 -0.001" size="0.0028 0.00465 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_104" type="box" pos="0.028 -0.0301 -0.001" size="0.0028 0.0025 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_105" type="box" pos="0.028 -0.02735 -0.001" size="0.0028 0.00025 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_106" type="box" pos="0.028 -0.0235 -0.001" size="0.0028 0.0036 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_107" type="box" pos="0.028 -0.01965 -0.001" size="0.0028 0.00025 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_108" type="box" pos="0.028 0 -0.001" size="0.0028 0.0194 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_109" type="box" pos="0.028 0.01965 -0.001" size="0.0028 0.00025 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_110" type="box" pos="0.028 0.0235 -0.001" size="0.0028 0.0036 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_111" type="box" pos="0.028 0.02735 -0.001" size="0.0028 0.00025 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_112" type="box" pos="0.028 0.0301 -0.001" size="0.0028 0.0025 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_113" type="box" pos="0.028 0.04285 -0.001" size="0.0028 0.00465 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_114" type="box" pos="0.032075 -0.04285 -0.001" size="0.001275 0.00465 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_115" type="box" pos="0.032075 -0.0354 -0.001" size="0.001275 0.0028 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_116" type="box" pos="0.032075 -0.0301 -0.001" size="0.001275 0.0025 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_117" type="box" pos="0.032075 -0.02735 -0.001" size="0.001275 0.00025 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_118" type="box" pos="0.032075 -0.0235 -0.001" size="0.001275 0.0036 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_119" type="box" pos="0.032075 -0.01965 -0.001" size="0.001275 0.00025 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_120" type="box" pos="0.032075 0 -0.001" size="0.001275 0.0194 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_121" type="box" pos="0.032075 0.01965 -0.001" size="0.001275 0.00025 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_122" type="box" pos="0.032075 0.0235 -0.001" size="0.001275 0.0036 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_123" type="box" pos="0.032075 0.02735 -0.001" size="0.001275 0.00025 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_124" type="box" pos="0.032075 0.0301 -0.001" size="0.001275 0.0025 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_125" type="box" pos="0.032075 0.0354 -0.001" size="0.001275 0.0028 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_126" type="box" pos="0.032075 0.04285 -0.001" size="0.001275 0.00465 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_127" type="box" pos="0.03435 -0.04285 -0.001" size="0.001 0.00465 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_128" type="box" pos="0.03435 -0.0354 -0.001" size="0.001 0.0028 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_129" type="box" pos="0.03435 -0.0301 -0.001" size="0.001 0.0025 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_130" type="box" pos="0.03435 -0.02735 -0.001" size="0.001 0.00025 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_131" type="box" pos="0.03435 -0.01965 -0.001" size="0.001 0.00025 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_132" type="box" pos="0.03435 0 -0.001" size="0.001 0.0194 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_133" type="box" pos="0.03435 0.0301 -0.001" size="0.001 0.0025 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_134" type="box" pos="0.03435 0.0354 -0.001" size="0.001 0.0028 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_135" type="box" pos="0.03435 0.04285 -0.001" size="0.001 0.00465 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_136" type="box" pos="0.046175 -0.04285 -0.001" size="0.010825 0.00465 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_137" type="box" pos="0.046175 -0.0354 -0.001" size="0.010825 0.0028 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_138" type="box" pos="0.046175 -0.0301 -0.001" size="0.010825 0.0025 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_139" type="box" pos="0.046175 -0.02735 -0.001" size="0.010825 0.00025 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_140" type="box" pos="0.046175 -0.0235 -0.001" size="0.010825 0.0036 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_141" type="box" pos="0.046175 -0.01965 -0.001" size="0.010825 0.00025 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_142" type="box" pos="0.046175 0 -0.001" size="0.010825 0.0194 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_143" type="box" pos="0.046175 0.01965 -0.001" size="0.010825 0.00025 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_144" type="box" pos="0.046175 0.0235 -0.001" size="0.010825 0.0036 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_145" type="box" pos="0.046175 0.02735 -0.001" size="0.010825 0.00025 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_146" type="box" pos="0.046175 0.0301 -0.001" size="0.010825 0.0025 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_147" type="box" pos="0.046175 0.0354 -0.001" size="0.010825 0.0028 0.001" class="scene_collision" />
+      <geom name="socket_top_plate_148" type="box" pos="0.046175 0.04285 -0.001" size="0.010825 0.00465 0.001" class="scene_collision" />
+    </body>
+    <body name="socket_side_plate_-1" pos="0 -0.0475 0" quat="0.707106781 0.707106781 0 0">
+      <geom name="socket_side_plate_-1_0" type="box" pos="-0.046175 0.00365 -0.001" size="0.010825 0.00365 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_-1_1" type="box" pos="-0.046175 0.0101 -0.001" size="0.010825 0.0028 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_-1_2" type="box" pos="-0.046175 0.0154 -0.001" size="0.010825 0.0025 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_-1_3" type="box" pos="-0.046175 0.01815 -0.001" size="0.010825 0.00025 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_-1_4" type="box" pos="-0.046175 0.022 -0.001" size="0.010825 0.0036 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_-1_5" type="box" pos="-0.046175 0.02585 -0.001" size="0.010825 0.00025 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_-1_6" type="box" pos="-0.046175 0.03305 -0.001" size="0.010825 0.00695 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_-1_7" type="box" pos="-0.03435 0.00365 -0.001" size="0.001 0.00365 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_-1_8" type="box" pos="-0.03435 0.0101 -0.001" size="0.001 0.0028 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_-1_9" type="box" pos="-0.03435 0.0154 -0.001" size="0.001 0.0025 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_-1_10" type="box" pos="-0.03435 0.03305 -0.001" size="0.001 0.00695 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_-1_11" type="box" pos="-0.032075 0.00365 -0.001" size="0.001275 0.00365 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_-1_12" type="box" pos="-0.032075 0.0101 -0.001" size="0.001275 0.0028 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_-1_13" type="box" pos="-0.032075 0.0154 -0.001" size="0.001275 0.0025 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_-1_14" type="box" pos="-0.032075 0.01815 -0.001" size="0.001275 0.00025 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_-1_15" type="box" pos="-0.032075 0.022 -0.001" size="0.001275 0.0036 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_-1_16" type="box" pos="-0.032075 0.02585 -0.001" size="0.001275 0.00025 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_-1_17" type="box" pos="-0.032075 0.03305 -0.001" size="0.001275 0.00695 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_-1_18" type="box" pos="-0.028 0.00365 -0.001" size="0.0028 0.00365 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_-1_19" type="box" pos="-0.028 0.0154 -0.001" size="0.0028 0.0025 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_-1_20" type="box" pos="-0.028 0.01815 -0.001" size="0.0028 0.00025 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_-1_21" type="box" pos="-0.028 0.022 -0.001" size="0.0028 0.0036 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_-1_22" type="box" pos="-0.028 0.02585 -0.001" size="0.0028 0.00025 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_-1_23" type="box" pos="-0.028 0.03305 -0.001" size="0.0028 0.00695 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_-1_24" type="box" pos="-0.023925 0.00365 -0.001" size="0.001275 0.00365 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_-1_25" type="box" pos="-0.023925 0.0101 -0.001" size="0.001275 0.0028 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_-1_26" type="box" pos="-0.023925 0.0154 -0.001" size="0.001275 0.0025 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_-1_27" type="box" pos="-0.023925 0.01815 -0.001" size="0.001275 0.00025 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_-1_28" type="box" pos="-0.023925 0.022 -0.001" size="0.001275 0.0036 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_-1_29" type="box" pos="-0.023925 0.02585 -0.001" size="0.001275 0.00025 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_-1_30" type="box" pos="-0.023925 0.03305 -0.001" size="0.001275 0.00695 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_-1_31" type="box" pos="-0.02165 0.00365 -0.001" size="0.001 0.00365 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_-1_32" type="box" pos="-0.02165 0.0101 -0.001" size="0.001 0.0028 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_-1_33" type="box" pos="-0.02165 0.0154 -0.001" size="0.001 0.0025 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_-1_34" type="box" pos="-0.02165 0.01815 -0.001" size="0.001 0.00025 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_-1_35" type="box" pos="-0.02165 0.02585 -0.001" size="0.001 0.00025 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_-1_36" type="box" pos="-0.02165 0.03305 -0.001" size="0.001 0.00695 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_-1_37" type="box" pos="0 0.00365 -0.001" size="0.02065 0.00365 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_-1_38" type="box" pos="0 0.0101 -0.001" size="0.02065 0.0028 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_-1_39" type="box" pos="0 0.0154 -0.001" size="0.02065 0.0025 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_-1_40" type="box" pos="0 0.01815 -0.001" size="0.02065 0.00025 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_-1_41" type="box" pos="0 0.022 -0.001" size="0.02065 0.0036 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_-1_42" type="box" pos="0 0.02585 -0.001" size="0.02065 0.00025 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_-1_43" type="box" pos="0 0.03305 -0.001" size="0.02065 0.00695 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_-1_44" type="box" pos="0.02165 0.00365 -0.001" size="0.001 0.00365 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_-1_45" type="box" pos="0.02165 0.0101 -0.001" size="0.001 0.0028 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_-1_46" type="box" pos="0.02165 0.0154 -0.001" size="0.001 0.0025 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_-1_47" type="box" pos="0.02165 0.03305 -0.001" size="0.001 0.00695 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_-1_48" type="box" pos="0.023925 0.00365 -0.001" size="0.001275 0.00365 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_-1_49" type="box" pos="0.023925 0.0101 -0.001" size="0.001275 0.0028 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_-1_50" type="box" pos="0.023925 0.0154 -0.001" size="0.001275 0.0025 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_-1_51" type="box" pos="0.023925 0.01815 -0.001" size="0.001275 0.00025 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_-1_52" type="box" pos="0.023925 0.022 -0.001" size="0.001275 0.0036 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_-1_53" type="box" pos="0.023925 0.02585 -0.001" size="0.001275 0.00025 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_-1_54" type="box" pos="0.023925 0.03305 -0.001" size="0.001275 0.00695 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_-1_55" type="box" pos="0.028 0.00365 -0.001" size="0.0028 0.00365 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_-1_56" type="box" pos="0.028 0.0154 -0.001" size="0.0028 0.0025 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_-1_57" type="box" pos="0.028 0.01815 -0.001" size="0.0028 0.00025 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_-1_58" type="box" pos="0.028 0.022 -0.001" size="0.0028 0.0036 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_-1_59" type="box" pos="0.028 0.02585 -0.001" size="0.0028 0.00025 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_-1_60" type="box" pos="0.028 0.03305 -0.001" size="0.0028 0.00695 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_-1_61" type="box" pos="0.032075 0.00365 -0.001" size="0.001275 0.00365 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_-1_62" type="box" pos="0.032075 0.0101 -0.001" size="0.001275 0.0028 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_-1_63" type="box" pos="0.032075 0.0154 -0.001" size="0.001275 0.0025 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_-1_64" type="box" pos="0.032075 0.01815 -0.001" size="0.001275 0.00025 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_-1_65" type="box" pos="0.032075 0.022 -0.001" size="0.001275 0.0036 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_-1_66" type="box" pos="0.032075 0.02585 -0.001" size="0.001275 0.00025 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_-1_67" type="box" pos="0.032075 0.03305 -0.001" size="0.001275 0.00695 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_-1_68" type="box" pos="0.03435 0.00365 -0.001" size="0.001 0.00365 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_-1_69" type="box" pos="0.03435 0.0101 -0.001" size="0.001 0.0028 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_-1_70" type="box" pos="0.03435 0.0154 -0.001" size="0.001 0.0025 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_-1_71" type="box" pos="0.03435 0.01815 -0.001" size="0.001 0.00025 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_-1_72" type="box" pos="0.03435 0.02585 -0.001" size="0.001 0.00025 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_-1_73" type="box" pos="0.03435 0.03305 -0.001" size="0.001 0.00695 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_-1_74" type="box" pos="0.046175 0.00365 -0.001" size="0.010825 0.00365 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_-1_75" type="box" pos="0.046175 0.0101 -0.001" size="0.010825 0.0028 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_-1_76" type="box" pos="0.046175 0.0154 -0.001" size="0.010825 0.0025 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_-1_77" type="box" pos="0.046175 0.01815 -0.001" size="0.010825 0.00025 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_-1_78" type="box" pos="0.046175 0.022 -0.001" size="0.010825 0.0036 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_-1_79" type="box" pos="0.046175 0.02585 -0.001" size="0.010825 0.00025 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_-1_80" type="box" pos="0.046175 0.03305 -0.001" size="0.010825 0.00695 0.001" class="scene_collision" />
+    </body>
+    <body name="socket_side_plate_1" pos="0 0.0475 0" quat="-0.707106781 0.707106781 0 0">
+      <geom name="socket_side_plate_1_0" type="box" pos="-0.046175 -0.03305 -0.001" size="0.010825 0.00695 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_1_1" type="box" pos="-0.046175 -0.02585 -0.001" size="0.010825 0.00025 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_1_2" type="box" pos="-0.046175 -0.022 -0.001" size="0.010825 0.0036 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_1_3" type="box" pos="-0.046175 -0.01815 -0.001" size="0.010825 0.00025 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_1_4" type="box" pos="-0.046175 -0.0154 -0.001" size="0.010825 0.0025 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_1_5" type="box" pos="-0.046175 -0.0101 -0.001" size="0.010825 0.0028 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_1_6" type="box" pos="-0.046175 -0.00365 -0.001" size="0.010825 0.00365 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_1_7" type="box" pos="-0.03435 -0.03305 -0.001" size="0.001 0.00695 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_1_8" type="box" pos="-0.03435 -0.02585 -0.001" size="0.001 0.00025 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_1_9" type="box" pos="-0.03435 -0.01815 -0.001" size="0.001 0.00025 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_1_10" type="box" pos="-0.03435 -0.0154 -0.001" size="0.001 0.0025 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_1_11" type="box" pos="-0.03435 -0.0101 -0.001" size="0.001 0.0028 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_1_12" type="box" pos="-0.03435 -0.00365 -0.001" size="0.001 0.00365 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_1_13" type="box" pos="-0.032075 -0.03305 -0.001" size="0.001275 0.00695 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_1_14" type="box" pos="-0.032075 -0.02585 -0.001" size="0.001275 0.00025 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_1_15" type="box" pos="-0.032075 -0.022 -0.001" size="0.001275 0.0036 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_1_16" type="box" pos="-0.032075 -0.01815 -0.001" size="0.001275 0.00025 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_1_17" type="box" pos="-0.032075 -0.0154 -0.001" size="0.001275 0.0025 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_1_18" type="box" pos="-0.032075 -0.0101 -0.001" size="0.001275 0.0028 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_1_19" type="box" pos="-0.032075 -0.00365 -0.001" size="0.001275 0.00365 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_1_20" type="box" pos="-0.028 -0.03305 -0.001" size="0.0028 0.00695 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_1_21" type="box" pos="-0.028 -0.02585 -0.001" size="0.0028 0.00025 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_1_22" type="box" pos="-0.028 -0.022 -0.001" size="0.0028 0.0036 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_1_23" type="box" pos="-0.028 -0.01815 -0.001" size="0.0028 0.00025 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_1_24" type="box" pos="-0.028 -0.0154 -0.001" size="0.0028 0.0025 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_1_25" type="box" pos="-0.028 -0.00365 -0.001" size="0.0028 0.00365 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_1_26" type="box" pos="-0.023925 -0.03305 -0.001" size="0.001275 0.00695 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_1_27" type="box" pos="-0.023925 -0.02585 -0.001" size="0.001275 0.00025 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_1_28" type="box" pos="-0.023925 -0.022 -0.001" size="0.001275 0.0036 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_1_29" type="box" pos="-0.023925 -0.01815 -0.001" size="0.001275 0.00025 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_1_30" type="box" pos="-0.023925 -0.0154 -0.001" size="0.001275 0.0025 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_1_31" type="box" pos="-0.023925 -0.0101 -0.001" size="0.001275 0.0028 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_1_32" type="box" pos="-0.023925 -0.00365 -0.001" size="0.001275 0.00365 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_1_33" type="box" pos="-0.02165 -0.03305 -0.001" size="0.001 0.00695 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_1_34" type="box" pos="-0.02165 -0.0154 -0.001" size="0.001 0.0025 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_1_35" type="box" pos="-0.02165 -0.0101 -0.001" size="0.001 0.0028 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_1_36" type="box" pos="-0.02165 -0.00365 -0.001" size="0.001 0.00365 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_1_37" type="box" pos="0 -0.03305 -0.001" size="0.02065 0.00695 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_1_38" type="box" pos="0 -0.02585 -0.001" size="0.02065 0.00025 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_1_39" type="box" pos="0 -0.022 -0.001" size="0.02065 0.0036 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_1_40" type="box" pos="0 -0.01815 -0.001" size="0.02065 0.00025 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_1_41" type="box" pos="0 -0.0154 -0.001" size="0.02065 0.0025 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_1_42" type="box" pos="0 -0.0101 -0.001" size="0.02065 0.0028 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_1_43" type="box" pos="0 -0.00365 -0.001" size="0.02065 0.00365 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_1_44" type="box" pos="0.02165 -0.03305 -0.001" size="0.001 0.00695 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_1_45" type="box" pos="0.02165 -0.02585 -0.001" size="0.001 0.00025 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_1_46" type="box" pos="0.02165 -0.01815 -0.001" size="0.001 0.00025 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_1_47" type="box" pos="0.02165 -0.0154 -0.001" size="0.001 0.0025 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_1_48" type="box" pos="0.02165 -0.0101 -0.001" size="0.001 0.0028 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_1_49" type="box" pos="0.02165 -0.00365 -0.001" size="0.001 0.00365 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_1_50" type="box" pos="0.023925 -0.03305 -0.001" size="0.001275 0.00695 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_1_51" type="box" pos="0.023925 -0.02585 -0.001" size="0.001275 0.00025 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_1_52" type="box" pos="0.023925 -0.022 -0.001" size="0.001275 0.0036 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_1_53" type="box" pos="0.023925 -0.01815 -0.001" size="0.001275 0.00025 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_1_54" type="box" pos="0.023925 -0.0154 -0.001" size="0.001275 0.0025 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_1_55" type="box" pos="0.023925 -0.0101 -0.001" size="0.001275 0.0028 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_1_56" type="box" pos="0.023925 -0.00365 -0.001" size="0.001275 0.00365 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_1_57" type="box" pos="0.028 -0.03305 -0.001" size="0.0028 0.00695 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_1_58" type="box" pos="0.028 -0.02585 -0.001" size="0.0028 0.00025 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_1_59" type="box" pos="0.028 -0.022 -0.001" size="0.0028 0.0036 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_1_60" type="box" pos="0.028 -0.01815 -0.001" size="0.0028 0.00025 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_1_61" type="box" pos="0.028 -0.0154 -0.001" size="0.0028 0.0025 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_1_62" type="box" pos="0.028 -0.00365 -0.001" size="0.0028 0.00365 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_1_63" type="box" pos="0.032075 -0.03305 -0.001" size="0.001275 0.00695 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_1_64" type="box" pos="0.032075 -0.02585 -0.001" size="0.001275 0.00025 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_1_65" type="box" pos="0.032075 -0.022 -0.001" size="0.001275 0.0036 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_1_66" type="box" pos="0.032075 -0.01815 -0.001" size="0.001275 0.00025 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_1_67" type="box" pos="0.032075 -0.0154 -0.001" size="0.001275 0.0025 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_1_68" type="box" pos="0.032075 -0.0101 -0.001" size="0.001275 0.0028 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_1_69" type="box" pos="0.032075 -0.00365 -0.001" size="0.001275 0.00365 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_1_70" type="box" pos="0.03435 -0.03305 -0.001" size="0.001 0.00695 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_1_71" type="box" pos="0.03435 -0.0154 -0.001" size="0.001 0.0025 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_1_72" type="box" pos="0.03435 -0.0101 -0.001" size="0.001 0.0028 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_1_73" type="box" pos="0.03435 -0.00365 -0.001" size="0.001 0.00365 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_1_74" type="box" pos="0.046175 -0.03305 -0.001" size="0.010825 0.00695 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_1_75" type="box" pos="0.046175 -0.02585 -0.001" size="0.010825 0.00025 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_1_76" type="box" pos="0.046175 -0.022 -0.001" size="0.010825 0.0036 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_1_77" type="box" pos="0.046175 -0.01815 -0.001" size="0.010825 0.00025 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_1_78" type="box" pos="0.046175 -0.0154 -0.001" size="0.010825 0.0025 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_1_79" type="box" pos="0.046175 -0.0101 -0.001" size="0.010825 0.0028 0.001" class="scene_collision" />
+      <geom name="socket_side_plate_1_80" type="box" pos="0.046175 -0.00365 -0.001" size="0.010825 0.00365 0.001" class="scene_collision" />
+    </body>
+    <geom name="socket_end_-0.056" type="box" pos="-0.056 0 0.02" size="0.001 0.0475 0.02" class="scene_collision" />
+    <geom name="socket_end_0.056" type="box" pos="0.056 0 0.02" size="0.001 0.0475 0.02" class="scene_collision" />
+    <geom name="socket_bottom" type="box" pos="0 0 0.001" size="0.057 0.0475 0.001" class="scene_collision" />
+    <geom name="socket_indicator" type="box" pos="-0.012 0 0.0401" size="0.0023 0.0008 0.00012" material="socket_dark" class="scene_visual" />
+    <geom name="socket_brand" type="mesh" mesh="socket_label_mesh" pos="0.022 0 0.04015" material="socket_label" class="scene_visual" />
+    <geom name="socket_cord_0" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.057 0 0.021 -0.071 0 0.019" />
+    <geom name="socket_cord_1" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.071 0 0.019 -0.095 0 0.006" />
+    <geom name="socket_cord_2" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.095 0 0.006 -0.095 0.005 0.004" />
+    <geom name="socket_cord_3" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.095 0.005 0.004 -0.0956616063 0.00670777806 0.004" />
+    <geom name="socket_cord_4" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.0956616063 0.00670777806 0.004 -0.0976329567 0.00838079068 0.004" />
+    <geom name="socket_cord_5" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.0976329567 0.00838079068 0.004 -0.10087392 0.00998498016 0.004" />
+    <geom name="socket_cord_6" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.10087392 0.00998498016 0.004 -0.10531852 0.0114876898 0.004" />
+    <geom name="socket_cord_7" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.10531852 0.0114876898 0.004 -0.110876278 0.0128583288 0.004" />
+    <geom name="socket_cord_8" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.110876278 0.0128583288 0.004 -0.117434052 0.0140689949 0.004" />
+    <geom name="socket_cord_9" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.117434052 0.0140689949 0.004 -0.124858347 0.0150950424 0.004" />
+    <geom name="socket_cord_10" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.124858347 0.0150950424 0.004 -0.132998024 0.0159155839 0.004" />
+    <geom name="socket_cord_11" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.132998024 0.0159155839 0.004 -0.141687384 0.0165139157 0.004" />
+    <geom name="socket_cord_12" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.141687384 0.0165139157 0.004 -0.150749536 0.0168778573 0.004" />
+    <geom name="socket_cord_13" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.150749536 0.0168778573 0.004 -0.16 0.017 0.004" />
+    <geom name="socket_cord_14" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.16 0.017 0.004 -0.169250464 0.0168778573 0.004" />
+    <geom name="socket_cord_15" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.169250464 0.0168778573 0.004 -0.178312616 0.0165139157 0.004" />
+    <geom name="socket_cord_16" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.178312616 0.0165139157 0.004 -0.187001976 0.0159155839 0.004" />
+    <geom name="socket_cord_17" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.187001976 0.0159155839 0.004 -0.195141653 0.0150950424 0.004" />
+    <geom name="socket_cord_18" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.195141653 0.0150950424 0.004 -0.202565948 0.0140689949 0.004" />
+    <geom name="socket_cord_19" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.202565948 0.0140689949 0.004 -0.209123722 0.0128583288 0.004" />
+    <geom name="socket_cord_20" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.209123722 0.0128583288 0.004 -0.21468148 0.0114876898 0.004" />
+    <geom name="socket_cord_21" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.21468148 0.0114876898 0.004 -0.21912608 0.00998498016 0.004" />
+    <geom name="socket_cord_22" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.21912608 0.00998498016 0.004 -0.222367043 0.00838079068 0.004" />
+    <geom name="socket_cord_23" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.222367043 0.00838079068 0.004 -0.224338394 0.00670777806 0.004" />
+    <geom name="socket_cord_24" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.224338394 0.00670777806 0.004 -0.225 0.005 0.004" />
+    <geom name="socket_cord_25" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.225 0.005 0.004 -0.224338394 0.00329222194 0.004" />
+    <geom name="socket_cord_26" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.224338394 0.00329222194 0.004 -0.222367043 0.00161920932 0.004" />
+    <geom name="socket_cord_27" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.222367043 0.00161920932 0.004 -0.21912608 1.5019844e-05 0.004" />
+    <geom name="socket_cord_28" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.21912608 1.5019844e-05 0.004 -0.21468148 -0.00148768981 0.004" />
+    <geom name="socket_cord_29" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.21468148 -0.00148768981 0.004 -0.209123722 -0.00285832881 0.004" />
+    <geom name="socket_cord_30" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.209123722 -0.00285832881 0.004 -0.202565948 -0.00406899489 0.004" />
+    <geom name="socket_cord_31" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.202565948 -0.00406899489 0.004 -0.195141653 -0.00509504239 0.004" />
+    <geom name="socket_cord_32" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.195141653 -0.00509504239 0.004 -0.187001976 -0.00591558394 0.004" />
+    <geom name="socket_cord_33" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.187001976 -0.00591558394 0.004 -0.178312616 -0.00651391568 0.004" />
+    <geom name="socket_cord_34" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.178312616 -0.00651391568 0.004 -0.169250464 -0.0068778573 0.004" />
+    <geom name="socket_cord_35" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.169250464 -0.0068778573 0.004 -0.16 -0.007 0.004" />
+    <geom name="socket_cord_36" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.16 -0.007 0.004 -0.150749536 -0.0068778573 0.004" />
+    <geom name="socket_cord_37" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.150749536 -0.0068778573 0.004 -0.141687384 -0.00651391568 0.004" />
+    <geom name="socket_cord_38" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.141687384 -0.00651391568 0.004 -0.132998024 -0.00591558394 0.004" />
+    <geom name="socket_cord_39" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.132998024 -0.00591558394 0.004 -0.124858347 -0.00509504239 0.004" />
+    <geom name="socket_cord_40" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.124858347 -0.00509504239 0.004 -0.117434052 -0.00406899489 0.004" />
+    <geom name="socket_cord_41" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.117434052 -0.00406899489 0.004 -0.110876278 -0.00285832881 0.004" />
+    <geom name="socket_cord_42" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.110876278 -0.00285832881 0.004 -0.10531852 -0.00148768981 0.004" />
+    <geom name="socket_cord_43" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.10531852 -0.00148768981 0.004 -0.10087392 1.5019844e-05 0.004" />
+    <geom name="socket_cord_44" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.10087392 1.5019844e-05 0.004 -0.0976329567 0.00161920932 0.004" />
+    <geom name="socket_cord_45" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.0976329567 0.00161920932 0.004 -0.0956616063 0.00329222194 0.004" />
+    <geom name="socket_cord_46" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.0956616063 0.00329222194 0.004 -0.095 0.01 0.005" />
+    <geom name="socket_cord_47" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.095 0.01 0.005 -0.0956616063 0.0117077781 0.005" />
+    <geom name="socket_cord_48" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.0956616063 0.0117077781 0.005 -0.0976329567 0.0133807907 0.005" />
+    <geom name="socket_cord_49" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.0976329567 0.0133807907 0.005 -0.10087392 0.0149849802 0.005" />
+    <geom name="socket_cord_50" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.10087392 0.0149849802 0.005 -0.10531852 0.0164876898 0.005" />
+    <geom name="socket_cord_51" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.10531852 0.0164876898 0.005 -0.110876278 0.0178583288 0.005" />
+    <geom name="socket_cord_52" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.110876278 0.0178583288 0.005 -0.117434052 0.0190689949 0.005" />
+    <geom name="socket_cord_53" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.117434052 0.0190689949 0.005 -0.124858347 0.0200950424 0.005" />
+    <geom name="socket_cord_54" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.124858347 0.0200950424 0.005 -0.132998024 0.0209155839 0.005" />
+    <geom name="socket_cord_55" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.132998024 0.0209155839 0.005 -0.141687384 0.0215139157 0.005" />
+    <geom name="socket_cord_56" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.141687384 0.0215139157 0.005 -0.150749536 0.0218778573 0.005" />
+    <geom name="socket_cord_57" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.150749536 0.0218778573 0.005 -0.16 0.022 0.005" />
+    <geom name="socket_cord_58" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.16 0.022 0.005 -0.169250464 0.0218778573 0.005" />
+    <geom name="socket_cord_59" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.169250464 0.0218778573 0.005 -0.178312616 0.0215139157 0.005" />
+    <geom name="socket_cord_60" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.178312616 0.0215139157 0.005 -0.187001976 0.0209155839 0.005" />
+    <geom name="socket_cord_61" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.187001976 0.0209155839 0.005 -0.195141653 0.0200950424 0.005" />
+    <geom name="socket_cord_62" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.195141653 0.0200950424 0.005 -0.202565948 0.0190689949 0.005" />
+    <geom name="socket_cord_63" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.202565948 0.0190689949 0.005 -0.209123722 0.0178583288 0.005" />
+    <geom name="socket_cord_64" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.209123722 0.0178583288 0.005 -0.21468148 0.0164876898 0.005" />
+    <geom name="socket_cord_65" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.21468148 0.0164876898 0.005 -0.21912608 0.0149849802 0.005" />
+    <geom name="socket_cord_66" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.21912608 0.0149849802 0.005 -0.222367043 0.0133807907 0.005" />
+    <geom name="socket_cord_67" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.222367043 0.0133807907 0.005 -0.224338394 0.0117077781 0.005" />
+    <geom name="socket_cord_68" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.224338394 0.0117077781 0.005 -0.225 0.01 0.005" />
+    <geom name="socket_cord_69" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.225 0.01 0.005 -0.224338394 0.00829222194 0.005" />
+    <geom name="socket_cord_70" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.224338394 0.00829222194 0.005 -0.222367043 0.00661920932 0.005" />
+    <geom name="socket_cord_71" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.222367043 0.00661920932 0.005 -0.21912608 0.00501501984 0.005" />
+    <geom name="socket_cord_72" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.21912608 0.00501501984 0.005 -0.21468148 0.00351231019 0.005" />
+    <geom name="socket_cord_73" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.21468148 0.00351231019 0.005 -0.209123722 0.00214167119 0.005" />
+    <geom name="socket_cord_74" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.209123722 0.00214167119 0.005 -0.202565948 0.000931005108 0.005" />
+    <geom name="socket_cord_75" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.202565948 0.000931005108 0.005 -0.195141653 -9.5042394e-05 0.005" />
+    <geom name="socket_cord_76" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.195141653 -9.5042394e-05 0.005 -0.187001976 -0.000915583944 0.005" />
+    <geom name="socket_cord_77" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.187001976 -0.000915583944 0.005 -0.178312616 -0.00151391568 0.005" />
+    <geom name="socket_cord_78" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.178312616 -0.00151391568 0.005 -0.169250464 -0.0018778573 0.005" />
+    <geom name="socket_cord_79" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.169250464 -0.0018778573 0.005 -0.16 -0.002 0.005" />
+    <geom name="socket_cord_80" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.16 -0.002 0.005 -0.150749536 -0.0018778573 0.005" />
+    <geom name="socket_cord_81" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.150749536 -0.0018778573 0.005 -0.141687384 -0.00151391568 0.005" />
+    <geom name="socket_cord_82" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.141687384 -0.00151391568 0.005 -0.132998024 -0.000915583944 0.005" />
+    <geom name="socket_cord_83" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.132998024 -0.000915583944 0.005 -0.124858347 -9.5042394e-05 0.005" />
+    <geom name="socket_cord_84" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.124858347 -9.5042394e-05 0.005 -0.117434052 0.000931005108 0.005" />
+    <geom name="socket_cord_85" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.117434052 0.000931005108 0.005 -0.110876278 0.00214167119 0.005" />
+    <geom name="socket_cord_86" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.110876278 0.00214167119 0.005 -0.10531852 0.00351231019 0.005" />
+    <geom name="socket_cord_87" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.10531852 0.00351231019 0.005 -0.10087392 0.00501501984 0.005" />
+    <geom name="socket_cord_88" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.10087392 0.00501501984 0.005 -0.0976329567 0.00661920932 0.005" />
+    <geom name="socket_cord_89" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.0976329567 0.00661920932 0.005 -0.0956616063 0.00829222194 0.005" />
+    <geom name="socket_cord_90" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.0956616063 0.00829222194 0.005 -0.095 0.015 0.004" />
+    <geom name="socket_cord_91" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.095 0.015 0.004 -0.0956616063 0.0167077781 0.004" />
+    <geom name="socket_cord_92" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.0956616063 0.0167077781 0.004 -0.0976329567 0.0183807907 0.004" />
+    <geom name="socket_cord_93" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.0976329567 0.0183807907 0.004 -0.10087392 0.0199849802 0.004" />
+    <geom name="socket_cord_94" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.10087392 0.0199849802 0.004 -0.10531852 0.0214876898 0.004" />
+    <geom name="socket_cord_95" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.10531852 0.0214876898 0.004 -0.110876278 0.0228583288 0.004" />
+    <geom name="socket_cord_96" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.110876278 0.0228583288 0.004 -0.117434052 0.0240689949 0.004" />
+    <geom name="socket_cord_97" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.117434052 0.0240689949 0.004 -0.124858347 0.0250950424 0.004" />
+    <geom name="socket_cord_98" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.124858347 0.0250950424 0.004 -0.132998024 0.0259155839 0.004" />
+    <geom name="socket_cord_99" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.132998024 0.0259155839 0.004 -0.141687384 0.0265139157 0.004" />
+    <geom name="socket_cord_100" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.141687384 0.0265139157 0.004 -0.150749536 0.0268778573 0.004" />
+    <geom name="socket_cord_101" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.150749536 0.0268778573 0.004 -0.16 0.027 0.004" />
+    <geom name="socket_cord_102" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.16 0.027 0.004 -0.169250464 0.0268778573 0.004" />
+    <geom name="socket_cord_103" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.169250464 0.0268778573 0.004 -0.178312616 0.0265139157 0.004" />
+    <geom name="socket_cord_104" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.178312616 0.0265139157 0.004 -0.187001976 0.0259155839 0.004" />
+    <geom name="socket_cord_105" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.187001976 0.0259155839 0.004 -0.195141653 0.0250950424 0.004" />
+    <geom name="socket_cord_106" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.195141653 0.0250950424 0.004 -0.202565948 0.0240689949 0.004" />
+    <geom name="socket_cord_107" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.202565948 0.0240689949 0.004 -0.209123722 0.0228583288 0.004" />
+    <geom name="socket_cord_108" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.209123722 0.0228583288 0.004 -0.21468148 0.0214876898 0.004" />
+    <geom name="socket_cord_109" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.21468148 0.0214876898 0.004 -0.21912608 0.0199849802 0.004" />
+    <geom name="socket_cord_110" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.21912608 0.0199849802 0.004 -0.222367043 0.0183807907 0.004" />
+    <geom name="socket_cord_111" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.222367043 0.0183807907 0.004 -0.224338394 0.0167077781 0.004" />
+    <geom name="socket_cord_112" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.224338394 0.0167077781 0.004 -0.225 0.015 0.004" />
+    <geom name="socket_cord_113" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.225 0.015 0.004 -0.224338394 0.0132922219 0.004" />
+    <geom name="socket_cord_114" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.224338394 0.0132922219 0.004 -0.222367043 0.0116192093 0.004" />
+    <geom name="socket_cord_115" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.222367043 0.0116192093 0.004 -0.21912608 0.0100150198 0.004" />
+    <geom name="socket_cord_116" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.21912608 0.0100150198 0.004 -0.21468148 0.00851231019 0.004" />
+    <geom name="socket_cord_117" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.21468148 0.00851231019 0.004 -0.209123722 0.00714167119 0.004" />
+    <geom name="socket_cord_118" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.209123722 0.00714167119 0.004 -0.202565948 0.00593100511 0.004" />
+    <geom name="socket_cord_119" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.202565948 0.00593100511 0.004 -0.195141653 0.00490495761 0.004" />
+    <geom name="socket_cord_120" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.195141653 0.00490495761 0.004 -0.187001976 0.00408441606 0.004" />
+    <geom name="socket_cord_121" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.187001976 0.00408441606 0.004 -0.178312616 0.00348608432 0.004" />
+    <geom name="socket_cord_122" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.178312616 0.00348608432 0.004 -0.169250464 0.0031221427 0.004" />
+    <geom name="socket_cord_123" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.169250464 0.0031221427 0.004 -0.16 0.003 0.004" />
+    <geom name="socket_cord_124" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.16 0.003 0.004 -0.150749536 0.0031221427 0.004" />
+    <geom name="socket_cord_125" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.150749536 0.0031221427 0.004 -0.141687384 0.00348608432 0.004" />
+    <geom name="socket_cord_126" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.141687384 0.00348608432 0.004 -0.132998024 0.00408441606 0.004" />
+    <geom name="socket_cord_127" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.132998024 0.00408441606 0.004 -0.124858347 0.00490495761 0.004" />
+    <geom name="socket_cord_128" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.124858347 0.00490495761 0.004 -0.117434052 0.00593100511 0.004" />
+    <geom name="socket_cord_129" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.117434052 0.00593100511 0.004 -0.110876278 0.00714167119 0.004" />
+    <geom name="socket_cord_130" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.110876278 0.00714167119 0.004 -0.10531852 0.00851231019 0.004" />
+    <geom name="socket_cord_131" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.10531852 0.00851231019 0.004 -0.10087392 0.0100150198 0.004" />
+    <geom name="socket_cord_132" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.10087392 0.0100150198 0.004 -0.0976329567 0.0116192093 0.004" />
+    <geom name="socket_cord_133" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.0976329567 0.0116192093 0.004 -0.0956616063 0.0132922219 0.004" />
+    <geom name="socket_cord_134" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.0956616063 0.0132922219 0.004 -0.095 0.02 0.005" />
+    <geom name="socket_cord_135" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.095 0.02 0.005 -0.0956616063 0.0217077781 0.005" />
+    <geom name="socket_cord_136" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.0956616063 0.0217077781 0.005 -0.0976329567 0.0233807907 0.005" />
+    <geom name="socket_cord_137" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.0976329567 0.0233807907 0.005 -0.10087392 0.0249849802 0.005" />
+    <geom name="socket_cord_138" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.10087392 0.0249849802 0.005 -0.10531852 0.0264876898 0.005" />
+    <geom name="socket_cord_139" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.10531852 0.0264876898 0.005 -0.110876278 0.0278583288 0.005" />
+    <geom name="socket_cord_140" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.110876278 0.0278583288 0.005 -0.117434052 0.0290689949 0.005" />
+    <geom name="socket_cord_141" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.117434052 0.0290689949 0.005 -0.124858347 0.0300950424 0.005" />
+    <geom name="socket_cord_142" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.124858347 0.0300950424 0.005 -0.132998024 0.0309155839 0.005" />
+    <geom name="socket_cord_143" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.132998024 0.0309155839 0.005 -0.141687384 0.0315139157 0.005" />
+    <geom name="socket_cord_144" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.141687384 0.0315139157 0.005 -0.150749536 0.0318778573 0.005" />
+    <geom name="socket_cord_145" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.150749536 0.0318778573 0.005 -0.16 0.032 0.005" />
+    <geom name="socket_cord_146" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.16 0.032 0.005 -0.169250464 0.0318778573 0.005" />
+    <geom name="socket_cord_147" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.169250464 0.0318778573 0.005 -0.178312616 0.0315139157 0.005" />
+    <geom name="socket_cord_148" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.178312616 0.0315139157 0.005 -0.187001976 0.0309155839 0.005" />
+    <geom name="socket_cord_149" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.187001976 0.0309155839 0.005 -0.195141653 0.0300950424 0.005" />
+    <geom name="socket_cord_150" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.195141653 0.0300950424 0.005 -0.202565948 0.0290689949 0.005" />
+    <geom name="socket_cord_151" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.202565948 0.0290689949 0.005 -0.209123722 0.0278583288 0.005" />
+    <geom name="socket_cord_152" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.209123722 0.0278583288 0.005 -0.21468148 0.0264876898 0.005" />
+    <geom name="socket_cord_153" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.21468148 0.0264876898 0.005 -0.21912608 0.0249849802 0.005" />
+    <geom name="socket_cord_154" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.21912608 0.0249849802 0.005 -0.222367043 0.0233807907 0.005" />
+    <geom name="socket_cord_155" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.222367043 0.0233807907 0.005 -0.224338394 0.0217077781 0.005" />
+    <geom name="socket_cord_156" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.224338394 0.0217077781 0.005 -0.225 0.02 0.005" />
+    <geom name="socket_cord_157" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.225 0.02 0.005 -0.224338394 0.0182922219 0.005" />
+    <geom name="socket_cord_158" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.224338394 0.0182922219 0.005 -0.222367043 0.0166192093 0.005" />
+    <geom name="socket_cord_159" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.222367043 0.0166192093 0.005 -0.21912608 0.0150150198 0.005" />
+    <geom name="socket_cord_160" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.21912608 0.0150150198 0.005 -0.21468148 0.0135123102 0.005" />
+    <geom name="socket_cord_161" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.21468148 0.0135123102 0.005 -0.209123722 0.0121416712 0.005" />
+    <geom name="socket_cord_162" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.209123722 0.0121416712 0.005 -0.202565948 0.0109310051 0.005" />
+    <geom name="socket_cord_163" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.202565948 0.0109310051 0.005 -0.195141653 0.00990495761 0.005" />
+    <geom name="socket_cord_164" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.195141653 0.00990495761 0.005 -0.187001976 0.00908441606 0.005" />
+    <geom name="socket_cord_165" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.187001976 0.00908441606 0.005 -0.178312616 0.00848608432 0.005" />
+    <geom name="socket_cord_166" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.178312616 0.00848608432 0.005 -0.169250464 0.0081221427 0.005" />
+    <geom name="socket_cord_167" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.169250464 0.0081221427 0.005 -0.16 0.008 0.005" />
+    <geom name="socket_cord_168" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.16 0.008 0.005 -0.150749536 0.0081221427 0.005" />
+    <geom name="socket_cord_169" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.150749536 0.0081221427 0.005 -0.141687384 0.00848608432 0.005" />
+    <geom name="socket_cord_170" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.141687384 0.00848608432 0.005 -0.132998024 0.00908441606 0.005" />
+    <geom name="socket_cord_171" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.132998024 0.00908441606 0.005 -0.124858347 0.00990495761 0.005" />
+    <geom name="socket_cord_172" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.124858347 0.00990495761 0.005 -0.117434052 0.0109310051 0.005" />
+    <geom name="socket_cord_173" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.117434052 0.0109310051 0.005 -0.110876278 0.0121416712 0.005" />
+    <geom name="socket_cord_174" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.110876278 0.0121416712 0.005 -0.10531852 0.0135123102 0.005" />
+    <geom name="socket_cord_175" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.10531852 0.0135123102 0.005 -0.10087392 0.0150150198 0.005" />
+    <geom name="socket_cord_176" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.10087392 0.0150150198 0.005 -0.0976329567 0.0166192093 0.005" />
+    <geom name="socket_cord_177" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.0976329567 0.0166192093 0.005 -0.0956616063 0.0182922219 0.005" />
+    <geom name="socket_cord_178" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.0956616063 0.0182922219 0.005 -0.095 0.025 0.004" />
+    <geom name="socket_cord_179" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.095 0.025 0.004 -0.0956616063 0.0267077781 0.004" />
+    <geom name="socket_cord_180" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.0956616063 0.0267077781 0.004 -0.0976329567 0.0283807907 0.004" />
+    <geom name="socket_cord_181" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.0976329567 0.0283807907 0.004 -0.10087392 0.0299849802 0.004" />
+    <geom name="socket_cord_182" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.10087392 0.0299849802 0.004 -0.10531852 0.0314876898 0.004" />
+    <geom name="socket_cord_183" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.10531852 0.0314876898 0.004 -0.110876278 0.0328583288 0.004" />
+    <geom name="socket_cord_184" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.110876278 0.0328583288 0.004 -0.117434052 0.0340689949 0.004" />
+    <geom name="socket_cord_185" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.117434052 0.0340689949 0.004 -0.124858347 0.0350950424 0.004" />
+    <geom name="socket_cord_186" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.124858347 0.0350950424 0.004 -0.132998024 0.0359155839 0.004" />
+    <geom name="socket_cord_187" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.132998024 0.0359155839 0.004 -0.141687384 0.0365139157 0.004" />
+    <geom name="socket_cord_188" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.141687384 0.0365139157 0.004 -0.150749536 0.0368778573 0.004" />
+    <geom name="socket_cord_189" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.150749536 0.0368778573 0.004 -0.16 0.037 0.004" />
+    <geom name="socket_cord_190" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.16 0.037 0.004 -0.169250464 0.0368778573 0.004" />
+    <geom name="socket_cord_191" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.169250464 0.0368778573 0.004 -0.178312616 0.0365139157 0.004" />
+    <geom name="socket_cord_192" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.178312616 0.0365139157 0.004 -0.187001976 0.0359155839 0.004" />
+    <geom name="socket_cord_193" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.187001976 0.0359155839 0.004 -0.195141653 0.0350950424 0.004" />
+    <geom name="socket_cord_194" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.195141653 0.0350950424 0.004 -0.202565948 0.0340689949 0.004" />
+    <geom name="socket_cord_195" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.202565948 0.0340689949 0.004 -0.209123722 0.0328583288 0.004" />
+    <geom name="socket_cord_196" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.209123722 0.0328583288 0.004 -0.21468148 0.0314876898 0.004" />
+    <geom name="socket_cord_197" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.21468148 0.0314876898 0.004 -0.21912608 0.0299849802 0.004" />
+    <geom name="socket_cord_198" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.21912608 0.0299849802 0.004 -0.222367043 0.0283807907 0.004" />
+    <geom name="socket_cord_199" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.222367043 0.0283807907 0.004 -0.224338394 0.0267077781 0.004" />
+    <geom name="socket_cord_200" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.224338394 0.0267077781 0.004 -0.225 0.025 0.004" />
+    <geom name="socket_cord_201" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.225 0.025 0.004 -0.224338394 0.0232922219 0.004" />
+    <geom name="socket_cord_202" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.224338394 0.0232922219 0.004 -0.222367043 0.0216192093 0.004" />
+    <geom name="socket_cord_203" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.222367043 0.0216192093 0.004 -0.21912608 0.0200150198 0.004" />
+    <geom name="socket_cord_204" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.21912608 0.0200150198 0.004 -0.21468148 0.0185123102 0.004" />
+    <geom name="socket_cord_205" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.21468148 0.0185123102 0.004 -0.209123722 0.0171416712 0.004" />
+    <geom name="socket_cord_206" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.209123722 0.0171416712 0.004 -0.202565948 0.0159310051 0.004" />
+    <geom name="socket_cord_207" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.202565948 0.0159310051 0.004 -0.195141653 0.0149049576 0.004" />
+    <geom name="socket_cord_208" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.195141653 0.0149049576 0.004 -0.187001976 0.0140844161 0.004" />
+    <geom name="socket_cord_209" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.187001976 0.0140844161 0.004 -0.178312616 0.0134860843 0.004" />
+    <geom name="socket_cord_210" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.178312616 0.0134860843 0.004 -0.169250464 0.0131221427 0.004" />
+    <geom name="socket_cord_211" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.169250464 0.0131221427 0.004 -0.16 0.013 0.004" />
+    <geom name="socket_cord_212" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.16 0.013 0.004 -0.150749536 0.0131221427 0.004" />
+    <geom name="socket_cord_213" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.150749536 0.0131221427 0.004 -0.141687384 0.0134860843 0.004" />
+    <geom name="socket_cord_214" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.141687384 0.0134860843 0.004 -0.132998024 0.0140844161 0.004" />
+    <geom name="socket_cord_215" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.132998024 0.0140844161 0.004 -0.124858347 0.0149049576 0.004" />
+    <geom name="socket_cord_216" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.124858347 0.0149049576 0.004 -0.117434052 0.0159310051 0.004" />
+    <geom name="socket_cord_217" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.117434052 0.0159310051 0.004 -0.110876278 0.0171416712 0.004" />
+    <geom name="socket_cord_218" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.110876278 0.0171416712 0.004 -0.10531852 0.0185123102 0.004" />
+    <geom name="socket_cord_219" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.10531852 0.0185123102 0.004 -0.10087392 0.0200150198 0.004" />
+    <geom name="socket_cord_220" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.10087392 0.0200150198 0.004 -0.0976329567 0.0216192093 0.004" />
+    <geom name="socket_cord_221" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.0976329567 0.0216192093 0.004 -0.0956616063 0.0232922219 0.004" />
+    <geom name="socket_cord_222" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.0956616063 0.0232922219 0.004 -0.09 0.032 0.005" />
+    <geom name="socket_cord_223" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.09 0.032 0.005 -0.095 0.065 0.005" />
+    <geom name="socket_cord_224" type="capsule" size="0.0033" material="socket_cord" class="scene_visual" fromto="-0.095 0.065 0.005 -0.115 0.075 0.008" />
+    <geom name="socket_cable_relief_visual" type="capsule" size="0.006" material="socket_plastic" class="scene_visual" fromto="-0.055 0 0.021 -0.073 0 0.019" />
+    <geom name="socket_cable_relief_collision" type="capsule" size="0.006" class="scene_collision" fromto="-0.055 0 0.021 -0.073 0 0.019" />
+    <geom name="socket_wall_plug" type="cylinder" pos="-0.115 0.075 0.009" size="0.018 0.007" material="socket_plastic" class="scene_visual" />
+    <geom name="socket_switch" type="box" pos="-0.0572 0.019 0.022" size="0.001 0.008 0.013" material="socket_plastic" class="scene_visual" />
+  </body>
+  <body name="socket_charger" pos="0.05 -0.56458 -0.174343923" quat="1 0 0 0">
+    <freejoint name="socket_charger_free" />
+    <inertial pos="0 0 0" mass="0.075" diaginertia="1.525e-05 1.473125e-05 2.153125e-05" />
+    <geom name="socket_charger_visual" type="mesh" material="socket_charger" class="scene_visual" mesh="socket_charger_body" />
+    <geom name="socket_charger_collision" type="mesh" class="scene_collision" mesh="socket_charger_hull" />
+    <geom name="socket_blade_0_visual" type="mesh" material="socket_metal" class="scene_visual" mesh="socket_blade_0" />
+    <geom name="socket_blade_0_collision" type="box" pos="-0.00635 0.029 0" size="0.00075 0.008 0.00315" class="scene_collision" />
+    <site name="socket_blade_0_tip" pos="-0.00635 0.037 0" size="0.0006" group="5" />
+    <geom name="socket_blade_1_visual" type="mesh" material="socket_metal" class="scene_visual" mesh="socket_blade_1" />
+    <geom name="socket_blade_1_collision" type="box" pos="0.00635 0.029 0" size="0.00075 0.008 0.00315" class="scene_collision" />
+    <site name="socket_blade_1_tip" pos="0.00635 0.037 0" size="0.0006" group="5" />
+    <geom name="socket_charger_usb_0" type="box" pos="-0.007 -0.019 0" size="0.0015 0.0003 0.0042" material="socket_dark" class="scene_visual" />
+    <geom name="socket_charger_usb_1" type="box" pos="0.007 -0.019 0" size="0.0015 0.0003 0.0042" material="socket_dark" class="scene_visual" />
+    <site name="socket_charger_prong_face" pos="0 0.021 0" size="0.001" group="5" />
+  </body>
+  <camera name="socket_detail" pos="0.23 -0.78958 0.0925560775" xyaxes="0.803098028 0.595846924 -0 -0.327531599 0.441455634 0.835368167" fovy="43" />
+</mujocoinclude>

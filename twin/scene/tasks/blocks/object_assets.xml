@@ -1,0 +1,8 @@
+<mujocoinclude>
+  <texture name="big_wood_texture" type="2d" file="assets/objects/blocks/big_wood.png" />
+  <texture name="pale_wood_texture" type="2d" file="assets/objects/blocks/pale_wood.png" />
+  <material name="big_wood" texture="big_wood_texture" specular="0.03" shininess="0.02" />
+  <material name="pale_wood" texture="pale_wood_texture" specular="0.03" shininess="0.02" />
+  <mesh name="big_cube" file="assets/objects/blocks/big_cube.obj" />
+  <mesh name="small_cube_1" file="assets/objects/blocks/small_cube_1.obj" />
+</mujocoinclude>

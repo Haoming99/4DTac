@@ -1,0 +1,58 @@
+{
+  "robot_host": "<UR controller IP>",
+  "gripper_port": 63352,
+  "cameras": {
+    "cam_high": "<fixed D435 serial>",
+    "cam_left_wrist": "<wrist D435 serial>"
+  },
+  "start_joints_rad": [
+    4.76054,
+    -1.39501,
+    -1.757528,
+    -1.513225,
+    -4.733972,
+    0.06453
+  ],
+  "max_joint_speed_rad_s": 1.25,
+  "workspace_pinch_min_m": [
+    -0.55,
+    -0.85,
+    -0.178
+  ],
+  "workspace_pinch_max_m": [
+    0.35,
+    -0.05,
+    0.4
+  ],
+  "gripper": {
+    "speed": 128,
+    "force": {
+      "socket": 120,
+      "cups": 0,
+      "blocks": 120
+    },
+    "count_to_gap": {
+      "counts": [
+        3,
+        32,
+        64,
+        96,
+        128,
+        160,
+        192,
+        220
+      ],
+      "gap_m": [
+        0.08414,
+        0.07461,
+        0.06271,
+        0.05001,
+        0.03651,
+        0.02302,
+        0.01032,
+        0.0
+      ]
+    }
+  },
+  "_comment": "Pinch point in the UR base frame. Set the workspace box from your own table (its z_min a few mm above the table top) and the camera serials; the start joints are the capture pose of the training data."
+}

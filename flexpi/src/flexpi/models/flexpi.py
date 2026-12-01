@@ -3855,6 +3855,10 @@ class FlexPi(FlexPiBackbone):
         tactile_cond: Optional[torch.Tensor] = None,
         tactile_vis: Optional[torch.Tensor] = None,
         tactile_gt: Optional[torch.Tensor] = None,
+        # [action-inpaint] real-time chunking: {"target": [1, H, D] normalized actions, "mask": [1, H, D] bool};
+        # masked entries are pinned (noised to each step's sigma) so the chunk continues the committed actions.
+        # Joint denoise path, eager loop only. None => unchanged sampler.
+        action_inpaint: Optional[Dict[str, torch.Tensor]] = None,
     ):
         # [tactile-gt-input] tactile_gt [B, T, 2, 3, H, W] (same format as the dataset's tactile_gt): when given, the
         # tactile stream's FIRST frame is encoded from it via compose_gt instead of the renderer. Only meaningful for a
@@ -3951,6 +3955,7 @@ class FlexPi(FlexPiBackbone):
                 step_skip_sim_aggregation=step_skip_sim_aggregation,
                 return_stream_latents=return_stream_latents,
                 force_joint_path=_force_joint_path,
+                action_inpaint=action_inpaint,
             )
         finally:
             self.joint_video, self.joint_dino, self.joint_pointmap = _saved_joint
@@ -3990,6 +3995,7 @@ class FlexPi(FlexPiBackbone):
         step_skip_sim_aggregation,
         return_stream_latents: bool = False,
         force_joint_path: bool = False,
+        action_inpaint=None,
     ):
         any_joint = self.joint_video or self.joint_dino or self.joint_pointmap
         if self._tactile_expert_on and not any_joint and not force_joint_path:
@@ -4004,6 +4010,8 @@ class FlexPi(FlexPiBackbone):
         # too (video offset at prefill, action offset in the cache denoiser), so
         # action-only keeps its low latency AND stays train/deploy matched —
         # no need to force the heavier joint forward.
+        if action_inpaint is not None and not any_joint and not force_joint_path:
+            raise ValueError("action_inpaint needs the joint denoise path (a joint_* stream or a presence override)")
         if not any_joint and not force_joint_path:
             return self._base_infer_action(
                 prompt=prompt,
@@ -4058,6 +4066,7 @@ class FlexPi(FlexPiBackbone):
             step_skip_sim_sources=step_skip_sim_sources,
             step_skip_sim_aggregation=step_skip_sim_aggregation,
             return_stream_latents=return_stream_latents,
+            action_inpaint=action_inpaint,
         )
 
     # ------------------------------------------------------------------
@@ -4172,6 +4181,7 @@ class FlexPi(FlexPiBackbone):
         tactile_geom: Optional[Dict[str, torch.Tensor]] = None,
         tactile_cond: Optional[torch.Tensor] = None,
         tactile_vis: Optional[torch.Tensor] = None,
+        action_inpaint: Optional[Dict[str, torch.Tensor]] = None,
     ):
         self.eval()
         if camera_intrinsics is not None:
@@ -4251,6 +4261,15 @@ class FlexPi(FlexPiBackbone):
             (1, action_horizon, self.action_expert.action_dim),
             action_gen, rand_device, self.device, self.torch_dtype,
         )
+        # [action-inpaint] pinned entries follow x_sigma = (1 - sigma) x0 + sigma eps with THIS initial noise, so every
+        # action token keeps the single noise level it had in training; at sigma = 1 that is the draw itself.
+        if action_inpaint is not None:
+            _ai_target = action_inpaint["target"].to(device=self.device, dtype=latents_action.dtype)
+            _ai_mask = action_inpaint["mask"].to(device=self.device, dtype=torch.bool)
+            if tuple(_ai_target.shape) != tuple(latents_action.shape) or tuple(_ai_mask.shape) != tuple(latents_action.shape):
+                raise ValueError(f"action_inpaint target/mask must be {tuple(latents_action.shape)}, got "
+                                 f"{tuple(_ai_target.shape)} / {tuple(_ai_mask.shape)}")
+            _ai_eps = latents_action.clone()
 
         n_patches_dino = sum(h * w for h, w in self.dino_cam_patches)
         latents_dino = _staged_randn(
@@ -4486,6 +4505,8 @@ class FlexPi(FlexPiBackbone):
                 if sch is not None
             )
         )
+        if action_inpaint is not None and (_loop_graph or (self._use_loop_compile() and not skip_ctrl.enabled)):
+            raise NotImplementedError("action_inpaint runs in the eager joint loop only (torch_compile / loop graph off)")
         if _loop_graph:
             latents_video, latents_dino, latents_pointmap, latents_action = (
                 self._joint_loop_graph_runner(**_loop_kwargs)
@@ -4583,6 +4604,10 @@ class FlexPi(FlexPiBackbone):
             latents_action = self.infer_action_scheduler.step(
                 pred_action, delta_a, latents_action, timestep=t_action,
             )
+            if action_inpaint is not None:     # [action-inpaint] re-pin at the sigma this step reached
+                _sig = float(step_ta) / float(self.infer_action_scheduler.num_train_timesteps) + float(delta_a)
+                _sig = min(max(_sig, 0.0), 1.0)
+                latents_action = torch.where(_ai_mask, (1.0 - _sig) * _ai_target + _sig * _ai_eps, latents_action)
             if self.joint_video:
                 latents_video = self.infer_video_scheduler.step(
                     pred_video, delta_v, latents_video, timestep=t_video,

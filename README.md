@@ -15,7 +15,7 @@ target.
 |---|---|---|
 | 0 – teacher (offline, privileged) | Simulator meshes + object poses + gel poses are rasterised through each gel camera into a canvas `(d, sx, sy)`: contact depth from the pad-relative height field and normals, shear from a Poisson solve. | `scripts/tactile/build_gt_gel_geometry.py`, `build_pseudo_tactile.py`, `libero_stage0.py` |
 | 1 – renderer (student) | A 1.9M-parameter renderer maps MoGe-3 geometry tokens (two views, expressed in each pad's frame) + FK gel state to the Stage-0 canvas. Only deploy-time inputs are used. | `scripts/tactile/build_moge_cache.py`, `libero_moge_cache.py`, `train_renderer.py` |
-| 2 – policy | flex-π with an added tactile expert in its Mixture-of-Transformers (initialised from N0-TWAM-base). The frozen renderer produces the canvas, which is VAE-encoded and co-denoised with video, DINO, pointmap and action streams. | `flexpi/` (configs `univtac_4dtac`, `libero_4dtac`) |
+| 2 – policy | flex-π with an added tactile expert in its Mixture-of-Transformers (initialised from N0-TWAM-base). The frozen renderer produces the canvas, which is VAE-encoded and co-denoised with video, DINO, pointmap and action streams. | `flexpi/` (configs `univtac_4dtac`, `libero_4dtac`, `twin_4dtac`) |
 
 At test time the policy needs only RGB cameras and proprioception: MoGe-3 and
 the frozen renderer run online inside the policy server.
@@ -27,14 +27,14 @@ the frozen renderer run online inside the policy server.
 | UniVTAC (8 tasks, avg. success %) | 78.8 | **82.8** |
 | LIBERO (4 suites, avg. success %) | 98.5 | **98.7** |
 | LIBERO-Plus (10,030 tasks, total success %) | 88.6 | **92.3** |
+| Real UR5, trained only in a digital twin (3 tasks, avg. success %) | 63.3 | **73.3** |
 
-¹ UniVTAC: our run of the same recipe without the tactile stream (checkpoint
-released). LIBERO / LIBERO-Plus: numbers for flex-π's released LIBERO
+¹ UniVTAC and real robot: our runs of the same recipe without the tactile
+stream (checkpoints released). LIBERO / LIBERO-Plus: numbers for flex-π's released LIBERO
 checkpoint.
 
-Coming later (not part of this release yet): the real-robot (UR5) digital-twin
-pipeline, the VTAM real-data open-loop study, Phoenix-MWA + 4DTac, and the
-Code-as-Policies integration.
+Coming later (not part of this release yet): the VTAM real-data open-loop
+study, Phoenix-MWA + 4DTac, and the Code-as-Policies integration.
 
 ## Repository layout
 
@@ -45,6 +45,8 @@ Code-as-Policies integration.
 │   │   ├── univtac_4dtac.yaml      # UniVTAC, flex-π + 4DTac
 │   │   ├── univtac_flexpi.yaml     # UniVTAC, flex-π baseline
 │   │   ├── libero_4dtac.yaml       # LIBERO, flex-π + 4DTac
+│   │   ├── twin_4dtac.yaml         # UR5 digital twin, flex-π + 4DTac
+│   │   ├── twin_flexpi.yaml        # UR5 digital twin, flex-π baseline
 │   │   └── libero_unified_flex_2cam224_32d_rotvec_1e-4.yaml  # LIBERO eval base config
 │   ├── src/flexpi/models/
 │   │   ├── visual_tactile_encoder.py   # Stage-1 renderer (VisualTactileRenderer)
@@ -57,6 +59,8 @@ Code-as-Policies integration.
 │       ├── univtac/                # UniVTAC closed-loop evaluation launchers + patch
 │       └── libero/                 # LIBERO / LIBERO-Plus launcher, env pins, calibration
 ├── univtac_policy/FlexPiTactile/   # UniVTAC policy plug-in (client) + policy server
+├── twin/                           # UR5 digital twin: MuJoCo scene + demonstration generator (twingen)
+├── real/                           # real-robot policy server + reference UR5 runner
 ├── tools/upload_to_hf.py           # checkpoint upload helper
 └── docs/
 ```
@@ -67,6 +71,7 @@ Code-as-Policies integration.
 2. [Checkpoints](docs/CHECKPOINTS.md)
 3. [UniVTAC: data, Stage 0/1/2, evaluation](docs/UNIVTAC.md)
 4. [LIBERO and LIBERO-Plus: data, Stage 0/1/2, evaluation](docs/LIBERO.md)
+5. [Real robot: digital twin, Stage 0/1/2, deployment](docs/REAL_ROBOT.md)
 
 ## License
 

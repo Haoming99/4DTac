@@ -4,6 +4,8 @@
 #   TASK_CONFIG=univtac_4dtac  bash scripts/train.sh     # flex-pi + 4DTac on UniVTAC
 #   TASK_CONFIG=univtac_flexpi bash scripts/train.sh     # flex-pi baseline on UniVTAC
 #   TASK_CONFIG=libero_4dtac   bash scripts/train.sh     # flex-pi + 4DTac on LIBERO
+#   TASK_CONFIG=twin_4dtac     bash scripts/train.sh     # flex-pi + 4DTac on the UR5 digital twin
+#   TASK_CONFIG=twin_flexpi    bash scripts/train.sh     # flex-pi baseline on the UR5 digital twin
 #
 # Run from flexpi/. Every run warm-starts from the released flex-pi LIBERO checkpoint
 # (PRETRAINED_CKPT). Extra Hydra overrides can be appended, e.g. `wandb.enabled=true`.
@@ -11,7 +13,7 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
-TASK_CONFIG="${TASK_CONFIG:?set TASK_CONFIG to univtac_4dtac | univtac_flexpi | libero_4dtac}"
+TASK_CONFIG="${TASK_CONFIG:?set TASK_CONFIG to univtac_4dtac | univtac_flexpi | libero_4dtac | twin_4dtac | twin_flexpi}"
 PRETRAINED_CKPT="${PRETRAINED_CKPT:-./checkpoints/flexpi-libero/checkpoints/weights/step_010860.pt}"
 NPROC_PER_NODE="${NPROC_PER_NODE:-8}"
 NUM_MACHINES="${NNODES:-1}"
