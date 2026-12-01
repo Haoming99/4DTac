@@ -15,7 +15,7 @@ huggingface-cli download Haoming99/4DTac --local-dir flexpi/checkpoints/4dtac
 | `univtac_4dtac/` | flex-π + 4DTac, UniVTAC, step 5000 | 82.8 % (UniVTAC avg.) |
 | `univtac_flexpi/` | flex-π baseline, UniVTAC, step 5000 (same recipe, no tactile stream) | 78.8 % |
 | `libero_renderer/renderer_final.pt` | Stage-1 renderer, LIBERO | – |
-| `libero_4dtac/` | flex-π + 4DTac, LIBERO 4-suite, step 5000 | 99.1 % LIBERO, 96.4 % LIBERO-Plus |
+| `libero_4dtac/` | flex-π + 4DTac, LIBERO 4-suite, step 5000 | 98.7 % LIBERO, 92.3 % LIBERO-Plus |
 | `real_renderer/renderer_final.pt` | Stage-1 renderer, UR5 digital twin (three tasks) | – |
 | `real_4dtac/` | flex-π + 4DTac, digital-twin data, step 5000 (also holds `tactile/` for the robot-side builder) | 73.3 % (real UR5 avg.) |
 | `real_flexpi/` | flex-π baseline, digital-twin data, step 5000 (same recipe, no tactile stream) | 63.3 % |

@@ -1,6 +1,6 @@
 # @package _global_
 #
-# flex-pi + 4DTac on LIBERO (paper Table 1: 99.1%; evaluated zero-shot on LIBERO-Plus, Table 2).
+# flex-pi + 4DTac on LIBERO (paper Table 1: 98.7%; evaluated zero-shot on LIBERO-Plus, Table 2).
 #
 # Same Stage-2 design as univtac_4dtac.yaml: frozen geometry-only Stage-1 renderer reading MoGe-3
 # pad-frame tokens of the two LIBERO views, tactile MoT expert initialised from N0-TWAM-base, canvas
