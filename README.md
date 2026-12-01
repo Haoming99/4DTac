@@ -7,7 +7,9 @@ camera views and the robot's forward kinematics, and feeds that canvas to a
 world action model as an extra stream that is both an input and a forecast
 target.
 
-> Model weights: see [docs/CHECKPOINTS.md](docs/CHECKPOINTS.md).
+> [Project page](https://haoming99.github.io/4DTac/) ·
+> Model weights: [Haoming99/4DTac on Hugging Face](https://huggingface.co/Haoming99/4DTac)
+> (layout and usage in [docs/CHECKPOINTS.md](docs/CHECKPOINTS.md)).
 
 ## Method in three stages
 
@@ -95,10 +97,10 @@ for releasing their work.
 ## Citation
 
 ```bibtex
-@article{4dtac2026,
+@article{li20264dtac,
   title   = {4DTac: Imagining Touch from Visual Geometry for Contact-Rich Manipulation},
   author  = {TBD},
-  journal = {arXiv preprint arXiv:TBD},
+  journal = {arXiv preprint arXiv:XXXX.XXXXX},
   year    = {2026}
 }
 ```

@@ -21,7 +21,8 @@ the flex-π world action model as a stream that is both input and forecast
 target. No tactile sensor is used at test time.
 
 Code, installation and evaluation instructions:
-[github.com/Haoming99/4DTac](https://github.com/Haoming99/4DTac).
+[github.com/Haoming99/4DTac](https://github.com/Haoming99/4DTac). Project page:
+[haoming99.github.io/4DTac](https://haoming99.github.io/4DTac/).
 
 ## Contents
 
@@ -38,6 +39,10 @@ Code, installation and evaluation instructions:
 | `data/univtac_moge_scale.json` | MoGe-3 metric-scale correction for UniVTAC renders | – |
 | `SHA256SUMS.json` | checksums of every file | – |
 
+Available now: `real_renderer`, `real_4dtac` and `real_flexpi`. The UniVTAC
+and LIBERO entries above (with `data/univtac_moge_scale.json` and `SHA256SUMS.json`) will be added to
+the same repository.
+
 Each policy directory contains `config.yaml` (training config),
 `dataset_stats.json` (normalisation statistics) and
 `checkpoints/weights/step_005000.pt`. Policy checkpoints include their frozen
@@ -49,7 +54,7 @@ to build the online tactile canvas.
 ## Usage
 
 ```bash
-huggingface-cli download <this repo> --local-dir flexpi/checkpoints/4dtac
+huggingface-cli download Haoming99/4DTac --local-dir flexpi/checkpoints/4dtac
 ```
 
 then follow `docs/UNIVTAC.md`, `docs/LIBERO.md` or `docs/REAL_ROBOT.md` in the
