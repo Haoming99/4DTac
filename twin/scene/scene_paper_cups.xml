@@ -1,0 +1,730 @@
+<mujoco model="UR5 measured workspace V4">
+  <compiler angle="radian" autolimits="true" inertiafromgeom="auto" />
+  <option timestep=".002" integrator="discrete" cone="elliptic" iterations="1000" solver="Newton" />
+  <default>
+    <geom friction="0.8 0.01 0.001" solref="0.008 1" solimp="0.95 0.99 0.001" />
+    <default class="scene_visual">
+      <geom contype="0" conaffinity="0" group="2" mass="0" />
+    </default>
+    <default class="scene_collision">
+      <geom group="3" rgba="0.4 0.5 0.6 0" density="600" />
+    </default>
+    <default class="rq_2f85">
+      <mesh scale="0.001 0.001 0.001" />
+      <general biastype="affine" />
+      <joint axis="1 0 0" />
+      <default class="rq_driver">
+        <joint range="0 0.8" armature="0.005" damping="0.1" solimplimit="0.95 0.99 0.001" solreflimit="0.005 1" />
+      </default>
+      <default class="rq_follower">
+        <joint range="-0.872664 0.872664" armature="0.001" pos="0 -0.018 0.0065" solimplimit="0.95 0.99 0.001" solreflimit="0.005 1" />
+      </default>
+      <default class="rq_spring_link">
+        <joint range="-0.29670597283 0.8" armature="0.001" stiffness="0.05" springref="2.62" damping="0.00125" />
+      </default>
+      <default class="rq_coupler">
+        <joint range="-1.57 0" armature="0.001" solimplimit="0.95 0.99 0.001" solreflimit="0.005 1" />
+      </default>
+      <default class="rq_visual">
+        <geom type="mesh" contype="0" conaffinity="0" group="2" />
+      </default>
+      <default class="rq_collision">
+        <geom type="mesh" group="3" />
+        <default class="rq_pad_box1">
+          <geom mass="0" type="box" pos="0 -0.0026 0.028125" size="0.011 0.004 0.009375" friction="0.7" solimp="0.95 0.99 0.001" solref="0.004 1" priority="1" rgba="0.55 0.55 0.55 1" />
+        </default>
+        <default class="rq_pad_box2">
+          <geom mass="0" type="box" pos="0 -0.0026 0.009375" size="0.011 0.004 0.009375" friction="0.6" solimp="0.95 0.99 0.001" solref="0.004 1" priority="1" rgba="0.45 0.45 0.45 1" />
+        </default>
+      </default>
+    </default>
+  </default>
+  <visual>
+    <global offwidth="1600" offheight="1000" azimuth="125" elevation="-20" />
+    <quality shadowsize="4096" offsamples="4" />
+    <headlight ambient="0.65 0.65 0.65" diffuse="0.45 0.45 0.45" specular="0.15 0.15 0.15" active="1" />
+    <map znear="0.001" zfar="30" shadowclip="5" />
+  </visual>
+  <statistic center="0 -0.35 -0.1" extent="2.8" />
+  <asset>
+    <material name="silver" rgba="0.57 0.6 0.61 1" specular="0.7" shininess="0.25" />
+    <material name="black" rgba="0.026 0.03 0.034 1" specular="0.15" shininess="0.25" />
+    <material name="blue_mount" rgba="0.08 0.28 0.65 1" specular="0.3" shininess="0.25" />
+    <material name="floor" rgba="0.61 0.62 0.59 1" specular="0.1" shininess="0.25" />
+    <material name="white" rgba="0.88 0.89 0.86 1" specular="0.15" shininess="0.25" />
+    <material name="controller" rgba="0.23 0.25 0.26 1" specular="0.1" shininess="0.25" />
+    <texture name="neutral_background" type="skybox" builtin="flat" rgb1="0.75 0.77 0.78" width="256" height="1536" />
+    <texture name="cloth_top" type="2d" file="assets/generated/cloth_top.png" />
+    <material name="cloth_top" texture="cloth_top" texuniform="false" specular="0" shininess="0" />
+    <mesh name="cloth_top" file="assets/generated/cloth_top.obj" inertia="shell" />
+    <texture name="cloth_skirt" type="2d" file="assets/generated/cloth_skirt.png" />
+    <material name="cloth_skirt" texture="cloth_skirt" texuniform="false" specular="0" shininess="0" />
+    <mesh name="cloth_skirt" file="assets/generated/cloth_skirt.obj" inertia="shell" />
+    <texture name="cloth_front" type="2d" file="assets/generated/cloth_front.png" />
+    <material name="cloth_front" texture="cloth_front" texuniform="false" specular="0" shininess="0" />
+    <mesh name="cloth_front" file="assets/generated/cloth_front.obj" inertia="shell" />
+    <mesh name="ur5_base_0" file="assets/ur5/base_0.obj" />
+    <mesh name="ur5_base_1" file="assets/ur5/base_1.obj" />
+    <mesh name="ur5_base_collision_mesh" file="assets/ur_description/meshes/ur5/collision/base.stl" />
+    <mesh name="ur5_shoulder_0" file="assets/ur5/shoulder_0.obj" />
+    <mesh name="ur5_shoulder_1" file="assets/ur5/shoulder_1.obj" />
+    <mesh name="ur5_shoulder_2" file="assets/ur5/shoulder_2.obj" />
+    <mesh name="ur5_shoulder_collision_mesh" file="assets/ur_description/meshes/ur5/collision/shoulder.stl" />
+    <mesh name="ur5_upperarm_0" file="assets/ur5/upperarm_0.obj" />
+    <mesh name="ur5_upperarm_1" file="assets/ur5/upperarm_1.obj" />
+    <mesh name="ur5_upperarm_2" file="assets/ur5/upperarm_2.obj" />
+    <mesh name="ur5_upperarm_3" file="assets/ur5/upperarm_3.obj" />
+    <mesh name="ur5_upperarm_4" file="assets/ur5/upperarm_4.obj" />
+    <mesh name="ur5_upperarm_5" file="assets/ur5/upperarm_5.obj" />
+    <mesh name="ur5_upperarm_6" file="assets/ur5/upperarm_6.obj" />
+    <mesh name="ur5_upperarm_collision_mesh" file="assets/ur_description/meshes/ur5/collision/upperarm.stl" />
+    <mesh name="ur5_forearm_0" file="assets/ur5/forearm_0.obj" />
+    <mesh name="ur5_forearm_1" file="assets/ur5/forearm_1.obj" />
+    <mesh name="ur5_forearm_2" file="assets/ur5/forearm_2.obj" />
+    <mesh name="ur5_forearm_3" file="assets/ur5/forearm_3.obj" />
+    <mesh name="ur5_forearm_collision_mesh" file="assets/ur_description/meshes/ur5/collision/forearm.stl" />
+    <mesh name="ur5_wrist1_0" file="assets/ur5/wrist1_0.obj" />
+    <mesh name="ur5_wrist1_1" file="assets/ur5/wrist1_1.obj" />
+    <mesh name="ur5_wrist1_2" file="assets/ur5/wrist1_2.obj" />
+    <mesh name="ur5_wrist1_collision_mesh" file="assets/ur_description/meshes/ur5/collision/wrist1.stl" />
+    <mesh name="ur5_wrist2_0" file="assets/ur5/wrist2_0.obj" />
+    <mesh name="ur5_wrist2_1" file="assets/ur5/wrist2_1.obj" />
+    <mesh name="ur5_wrist2_2" file="assets/ur5/wrist2_2.obj" />
+    <mesh name="ur5_wrist2_collision_mesh" file="assets/ur_description/meshes/ur5/collision/wrist2.stl" />
+    <mesh name="ur5_wrist3_0" file="assets/ur5/wrist3_0.obj" />
+    <mesh name="ur5_wrist3_1" file="assets/ur5/wrist3_1.obj" />
+    <mesh name="ur5_wrist3_collision_mesh" file="assets/ur_description/meshes/ur5/collision/wrist3.stl" />
+    <mesh name="wrist_mount_supplied" file="assets/hardware/wrist_mount/mount_original_mm.stl" scale="0.001 0.001 0.001" />
+    <mesh name="wrist_mount_collision_0" file="assets/hardware/wrist_mount/collision_000.obj" />
+    <mesh name="wrist_mount_collision_1" file="assets/hardware/wrist_mount/collision_001.obj" />
+    <mesh name="wrist_mount_collision_2" file="assets/hardware/wrist_mount/collision_002.obj" />
+    <mesh name="wrist_mount_collision_3" file="assets/hardware/wrist_mount/collision_003.obj" />
+    <mesh name="wrist_mount_collision_4" file="assets/hardware/wrist_mount/collision_004.obj" />
+    <mesh name="wrist_mount_collision_5" file="assets/hardware/wrist_mount/collision_005.obj" />
+    <mesh name="wrist_mount_collision_6" file="assets/hardware/wrist_mount/collision_006.obj" />
+    <mesh name="wrist_mount_collision_7" file="assets/hardware/wrist_mount/collision_007.obj" />
+    <mesh name="wrist_mount_collision_8" file="assets/hardware/wrist_mount/collision_008.obj" />
+    <mesh name="wrist_mount_collision_9" file="assets/hardware/wrist_mount/collision_009.obj" />
+    <mesh name="wrist_mount_collision_10" file="assets/hardware/wrist_mount/collision_010.obj" />
+    <mesh name="wrist_mount_collision_11" file="assets/hardware/wrist_mount/collision_011.obj" />
+    <mesh name="wrist_mount_collision_12" file="assets/hardware/wrist_mount/collision_012.obj" />
+    <mesh name="wrist_mount_collision_13" file="assets/hardware/wrist_mount/collision_013.obj" />
+    <mesh name="wrist_mount_collision_14" file="assets/hardware/wrist_mount/collision_014.obj" />
+    <mesh name="wrist_mount_collision_15" file="assets/hardware/wrist_mount/collision_015.obj" />
+    <mesh name="wrist_mount_collision_16" file="assets/hardware/wrist_mount/collision_016.obj" />
+    <mesh name="wrist_mount_collision_17" file="assets/hardware/wrist_mount/collision_017.obj" />
+    <mesh name="wrist_mount_collision_18" file="assets/hardware/wrist_mount/collision_018.obj" />
+    <mesh name="wrist_mount_collision_19" file="assets/hardware/wrist_mount/collision_019.obj" />
+    <mesh name="wrist_mount_collision_20" file="assets/hardware/wrist_mount/collision_020.obj" />
+    <mesh name="wrist_mount_collision_21" file="assets/hardware/wrist_mount/collision_021.obj" />
+    <mesh name="wrist_mount_collision_22" file="assets/hardware/wrist_mount/collision_022.obj" />
+    <mesh name="wrist_mount_collision_23" file="assets/hardware/wrist_mount/collision_023.obj" />
+    <mesh name="wrist_mount_collision_24" file="assets/hardware/wrist_mount/collision_024.obj" />
+    <mesh name="wrist_mount_collision_25" file="assets/hardware/wrist_mount/collision_025.obj" />
+    <mesh name="wrist_mount_collision_26" file="assets/hardware/wrist_mount/collision_026.obj" />
+    <mesh name="wrist_mount_collision_27" file="assets/hardware/wrist_mount/collision_027.obj" />
+    <mesh name="wrist_mount_collision_28" file="assets/hardware/wrist_mount/collision_028.obj" />
+    <mesh name="wrist_mount_collision_29" file="assets/hardware/wrist_mount/collision_029.obj" />
+    <mesh name="wrist_mount_collision_30" file="assets/hardware/wrist_mount/collision_030.obj" />
+    <mesh name="wrist_mount_collision_31" file="assets/hardware/wrist_mount/collision_031.obj" />
+    <mesh name="wrist_mount_collision_32" file="assets/hardware/wrist_mount/collision_032.obj" />
+    <mesh name="wrist_mount_collision_33" file="assets/hardware/wrist_mount/collision_033.obj" />
+    <mesh name="wrist_mount_collision_34" file="assets/hardware/wrist_mount/collision_034.obj" />
+    <mesh name="wrist_mount_collision_35" file="assets/hardware/wrist_mount/collision_035.obj" />
+    <mesh name="wrist_mount_collision_36" file="assets/hardware/wrist_mount/collision_036.obj" />
+    <mesh name="wrist_mount_collision_37" file="assets/hardware/wrist_mount/collision_037.obj" />
+    <mesh name="wrist_mount_collision_38" file="assets/hardware/wrist_mount/collision_038.obj" />
+    <mesh name="wrist_mount_collision_39" file="assets/hardware/wrist_mount/collision_039.obj" />
+    <mesh name="wrist_mount_collision_40" file="assets/hardware/wrist_mount/collision_040.obj" />
+    <mesh name="wrist_mount_collision_41" file="assets/hardware/wrist_mount/collision_041.obj" />
+    <mesh name="wrist_mount_collision_42" file="assets/hardware/wrist_mount/collision_042.obj" />
+    <mesh name="wrist_mount_collision_43" file="assets/hardware/wrist_mount/collision_043.obj" />
+    <mesh name="wrist_mount_collision_44" file="assets/hardware/wrist_mount/collision_044.obj" />
+    <mesh name="wrist_mount_collision_45" file="assets/hardware/wrist_mount/collision_045.obj" />
+    <mesh name="wrist_mount_collision_46" file="assets/hardware/wrist_mount/collision_046.obj" />
+    <mesh name="wrist_mount_collision_47" file="assets/hardware/wrist_mount/collision_047.obj" />
+    <mesh name="wrist_mount_collision_48" file="assets/hardware/wrist_mount/collision_048.obj" />
+    <mesh name="wrist_mount_collision_49" file="assets/hardware/wrist_mount/collision_049.obj" />
+    <mesh name="wrist_mount_collision_50" file="assets/hardware/wrist_mount/collision_050.obj" />
+    <mesh name="wrist_mount_collision_51" file="assets/hardware/wrist_mount/collision_051.obj" />
+    <mesh name="wrist_mount_collision_52" file="assets/hardware/wrist_mount/collision_052.obj" />
+    <mesh name="wrist_mount_collision_53" file="assets/hardware/wrist_mount/collision_053.obj" />
+    <mesh name="wrist_mount_collision_54" file="assets/hardware/wrist_mount/collision_054.obj" />
+    <mesh name="wrist_mount_collision_55" file="assets/hardware/wrist_mount/collision_055.obj" />
+    <mesh name="wrist_mount_collision_56" file="assets/hardware/wrist_mount/collision_056.obj" />
+    <mesh name="wrist_mount_collision_57" file="assets/hardware/wrist_mount/collision_057.obj" />
+    <mesh name="wrist_mount_collision_58" file="assets/hardware/wrist_mount/collision_058.obj" />
+    <mesh name="wrist_mount_collision_59" file="assets/hardware/wrist_mount/collision_059.obj" />
+    <mesh name="wrist_mount_collision_60" file="assets/hardware/wrist_mount/collision_060.obj" />
+    <mesh name="wrist_mount_collision_61" file="assets/hardware/wrist_mount/collision_061.obj" />
+    <mesh name="wrist_mount_collision_62" file="assets/hardware/wrist_mount/collision_062.obj" />
+    <mesh name="wrist_mount_collision_63" file="assets/hardware/wrist_mount/collision_063.obj" />
+    <mesh name="wrist_mount_collision_64" file="assets/hardware/wrist_mount/collision_064.obj" />
+    <mesh name="wrist_mount_collision_65" file="assets/hardware/wrist_mount/collision_065.obj" />
+    <mesh name="wrist_mount_collision_66" file="assets/hardware/wrist_mount/collision_066.obj" />
+    <mesh name="wrist_mount_collision_67" file="assets/hardware/wrist_mount/collision_067.obj" />
+    <mesh name="wrist_mount_collision_68" file="assets/hardware/wrist_mount/collision_068.obj" />
+    <mesh name="wrist_mount_collision_69" file="assets/hardware/wrist_mount/collision_069.obj" />
+    <mesh name="wrist_mount_collision_70" file="assets/hardware/wrist_mount/collision_070.obj" />
+    <mesh name="wrist_mount_collision_71" file="assets/hardware/wrist_mount/collision_071.obj" />
+    <mesh name="wrist_mount_collision_72" file="assets/hardware/wrist_mount/collision_072.obj" />
+    <mesh name="wrist_mount_collision_73" file="assets/hardware/wrist_mount/collision_073.obj" />
+    <mesh name="wrist_mount_collision_74" file="assets/hardware/wrist_mount/collision_074.obj" />
+    <mesh name="wrist_mount_collision_75" file="assets/hardware/wrist_mount/collision_075.obj" />
+    <mesh name="wrist_mount_collision_76" file="assets/hardware/wrist_mount/collision_076.obj" />
+    <mesh name="wrist_mount_collision_77" file="assets/hardware/wrist_mount/collision_077.obj" />
+    <mesh name="wrist_mount_collision_78" file="assets/hardware/wrist_mount/collision_078.obj" />
+    <mesh name="wrist_mount_collision_79" file="assets/hardware/wrist_mount/collision_079.obj" />
+    <mesh name="wrist_mount_collision_80" file="assets/hardware/wrist_mount/collision_080.obj" />
+    <mesh name="wrist_mount_collision_81" file="assets/hardware/wrist_mount/collision_081.obj" />
+    <mesh name="wrist_mount_collision_82" file="assets/hardware/wrist_mount/collision_082.obj" />
+    <mesh name="wrist_mount_collision_83" file="assets/hardware/wrist_mount/collision_083.obj" />
+    <mesh name="wrist_mount_collision_84" file="assets/hardware/wrist_mount/collision_084.obj" />
+    <mesh name="wrist_mount_collision_85" file="assets/hardware/wrist_mount/collision_085.obj" />
+    <mesh name="wrist_mount_collision_86" file="assets/hardware/wrist_mount/collision_086.obj" />
+    <mesh name="wrist_mount_collision_87" file="assets/hardware/wrist_mount/collision_087.obj" />
+    <mesh name="wrist_mount_collision_88" file="assets/hardware/wrist_mount/collision_088.obj" />
+    <mesh name="wrist_mount_collision_89" file="assets/hardware/wrist_mount/collision_089.obj" />
+    <mesh name="wrist_mount_collision_90" file="assets/hardware/wrist_mount/collision_090.obj" />
+    <mesh name="wrist_mount_collision_91" file="assets/hardware/wrist_mount/collision_091.obj" />
+    <mesh name="wrist_mount_collision_92" file="assets/hardware/wrist_mount/collision_092.obj" />
+    <mesh name="wrist_mount_collision_93" file="assets/hardware/wrist_mount/collision_093.obj" />
+    <mesh name="wrist_mount_collision_94" file="assets/hardware/wrist_mount/collision_094.obj" />
+    <mesh name="wrist_mount_collision_95" file="assets/hardware/wrist_mount/collision_095.obj" />
+    <mesh name="wrist_mount_collision_96" file="assets/hardware/wrist_mount/collision_096.obj" />
+    <mesh name="wrist_mount_collision_97" file="assets/hardware/wrist_mount/collision_097.obj" />
+    <mesh name="wrist_mount_collision_98" file="assets/hardware/wrist_mount/collision_098.obj" />
+    <mesh name="wrist_mount_collision_99" file="assets/hardware/wrist_mount/collision_099.obj" />
+    <mesh name="wrist_mount_collision_100" file="assets/hardware/wrist_mount/collision_100.obj" />
+    <mesh name="wrist_mount_collision_101" file="assets/hardware/wrist_mount/collision_101.obj" />
+    <mesh name="wrist_mount_collision_102" file="assets/hardware/wrist_mount/collision_102.obj" />
+    <mesh name="wrist_mount_collision_103" file="assets/hardware/wrist_mount/collision_103.obj" />
+    <mesh name="wrist_mount_collision_104" file="assets/hardware/wrist_mount/collision_104.obj" />
+    <mesh name="wrist_mount_collision_105" file="assets/hardware/wrist_mount/collision_105.obj" />
+    <mesh name="wrist_mount_collision_106" file="assets/hardware/wrist_mount/collision_106.obj" />
+    <mesh name="wrist_mount_collision_107" file="assets/hardware/wrist_mount/collision_107.obj" />
+    <mesh name="wrist_mount_collision_108" file="assets/hardware/wrist_mount/collision_108.obj" />
+    <mesh name="wrist_mount_collision_109" file="assets/hardware/wrist_mount/collision_109.obj" />
+    <mesh name="wrist_mount_collision_110" file="assets/hardware/wrist_mount/collision_110.obj" />
+    <mesh name="wrist_mount_collision_111" file="assets/hardware/wrist_mount/collision_111.obj" />
+    <mesh name="wrist_mount_collision_112" file="assets/hardware/wrist_mount/collision_112.obj" />
+    <mesh name="wrist_mount_collision_113" file="assets/hardware/wrist_mount/collision_113.obj" />
+    <mesh name="wrist_mount_collision_114" file="assets/hardware/wrist_mount/collision_114.obj" />
+    <mesh name="wrist_mount_collision_115" file="assets/hardware/wrist_mount/collision_115.obj" />
+    <material name="rq_metal" rgba="0.58 0.58 0.58 1" />
+    <material name="rq_silicone" rgba="0.1882 0.1882 0.1882 1" />
+    <material name="rq_gray" rgba="0.4627 0.4627 0.4627 1" />
+    <material name="rq_black" rgba="0.149 0.149 0.149 1" />
+    <mesh class="rq_2f85" file="assets/menagerie/robotiq_2f85/assets/base_mount.stl" name="rq_base_mount" />
+    <mesh class="rq_2f85" file="assets/menagerie/robotiq_2f85/assets/base.stl" name="rq_base" />
+    <mesh class="rq_2f85" file="assets/menagerie/robotiq_2f85/assets/driver.stl" name="rq_driver" />
+    <mesh class="rq_2f85" file="assets/menagerie/robotiq_2f85/assets/coupler.stl" name="rq_coupler" />
+    <mesh class="rq_2f85" file="assets/menagerie/robotiq_2f85/assets/follower.stl" name="rq_follower" />
+    <mesh class="rq_2f85" file="assets/menagerie/robotiq_2f85/assets/pad.stl" name="rq_pad" />
+    <mesh class="rq_2f85" file="assets/menagerie/robotiq_2f85/assets/silicone_pad.stl" name="rq_silicone_pad" />
+    <mesh class="rq_2f85" file="assets/menagerie/robotiq_2f85/assets/spring_link.stl" name="rq_spring_link" />
+    <material name="cam_Black_Acrylic" rgba="0.070360 0.070360 0.070360 1" />
+    <material name="cam_Cameras_Gray" rgba="0.296138 0.296138 0.296138 1" />
+    <material name="cam_IR_Emitter_Lens" rgba="0.287440 0.665387 0.327778 1" />
+    <material name="cam_IR_Lens" rgba="0.035601 0.035601 0.035601 1" />
+    <material name="cam_IR_Rim" rgba="0.799102 0.806952 0.799103 1" />
+    <material name="cam_Metal_Casing" rgba="1 1 1 1" />
+    <material name="cam_RGB_Pupil" rgba="0.087140 0.002866 0.009346 1" />
+    <mesh name="camera_0" file="assets/menagerie/realsense_d435i/assets/d435i_0.obj" scale="1 1 1.02973458" />
+    <mesh name="camera_1" file="assets/menagerie/realsense_d435i/assets/d435i_1.obj" scale="1 1 1.02973458" />
+    <mesh name="camera_2" file="assets/menagerie/realsense_d435i/assets/d435i_2.obj" scale="1 1 1.02973458" />
+    <mesh name="camera_3" file="assets/menagerie/realsense_d435i/assets/d435i_3.obj" scale="1 1 1.02973458" />
+    <mesh name="camera_4" file="assets/menagerie/realsense_d435i/assets/d435i_4.obj" scale="1 1 1.02973458" />
+    <mesh name="camera_5" file="assets/menagerie/realsense_d435i/assets/d435i_5.obj" scale="1 1 1.02973458" />
+    <mesh name="camera_6" file="assets/menagerie/realsense_d435i/assets/d435i_6.obj" scale="1 1 1.02973458" />
+    <mesh name="camera_7" file="assets/menagerie/realsense_d435i/assets/d435i_7.obj" scale="1 1 1.02973458" />
+    <mesh name="camera_8" file="assets/menagerie/realsense_d435i/assets/d435i_8.obj" scale="1 1 1.02973458" />
+    <include file="tasks/cups/object_assets.xml" />
+  </asset>
+  <worldbody>
+    <light name="ceiling" pos="-0.5 -0.5 2.5" dir="0.1 0.1 -1" directional="true" diffuse="0.35 0.35 0.35" specular="0.15 0.15 0.15" castshadow="false" />
+    <light name="fill" pos="1 -2 1.6" dir="-0.2 0.4 -1" directional="true" diffuse="0.16 0.16 0.16" specular="0.05 0.05 0.05" castshadow="false" />
+    <body name="table" pos="0 -0.44958 -0.911743923" quat="1 0 0 0">
+      <geom name="tabletop_visual" type="box" pos="0 0 0.7089" size="0.762 0.37338 0.015" material="black" class="scene_visual" />
+      <geom name="tabletop_collision" type="box" pos="0 0 0.7089" size="0.762 0.37338 0.015" class="scene_collision" />
+      <geom name="cloth_top" type="mesh" material="cloth_top" class="scene_visual" mesh="cloth_top" />
+      <geom name="cloth_skirt" type="mesh" material="cloth_skirt" class="scene_visual" mesh="cloth_skirt" />
+      <geom name="cloth_front" type="mesh" material="cloth_front" class="scene_visual" mesh="cloth_front" />
+      <geom name="table_leg_0_0_visual" type="cylinder" pos="-0.687 -0.30338 0.38195" size="0.022 0.30195" material="silver" class="scene_visual" />
+      <geom name="table_leg_0_0_collision" type="cylinder" pos="-0.687 -0.30338 0.38195" size="0.022 0.30195" class="scene_collision" />
+      <geom name="table_wheel_0_0_visual" type="cylinder" pos="-0.687 -0.30338 0.037" size="0.037 0.02" material="black" class="scene_visual" quat="0.707106781 0.707106781 0 0" />
+      <geom name="table_wheel_0_0_collision" type="cylinder" pos="-0.687 -0.30338 0.037" size="0.037 0.02" class="scene_collision" quat="0.707106781 0.707106781 0 0" />
+      <geom name="table_wheel_0_0_fork_visual" type="box" pos="-0.687 -0.30338 0.074" size="0.022 0.024 0.018" material="silver" class="scene_visual" />
+      <geom name="table_wheel_0_0_fork_collision" type="box" pos="-0.687 -0.30338 0.074" size="0.022 0.024 0.018" class="scene_collision" />
+      <geom name="table_leg_0_1_visual" type="cylinder" pos="-0.687 0.30338 0.38195" size="0.022 0.30195" material="silver" class="scene_visual" />
+      <geom name="table_leg_0_1_collision" type="cylinder" pos="-0.687 0.30338 0.38195" size="0.022 0.30195" class="scene_collision" />
+      <geom name="table_wheel_0_1_visual" type="cylinder" pos="-0.687 0.30338 0.037" size="0.037 0.02" material="black" class="scene_visual" quat="0.707106781 0.707106781 0 0" />
+      <geom name="table_wheel_0_1_collision" type="cylinder" pos="-0.687 0.30338 0.037" size="0.037 0.02" class="scene_collision" quat="0.707106781 0.707106781 0 0" />
+      <geom name="table_wheel_0_1_fork_visual" type="box" pos="-0.687 0.30338 0.074" size="0.022 0.024 0.018" material="silver" class="scene_visual" />
+      <geom name="table_wheel_0_1_fork_collision" type="box" pos="-0.687 0.30338 0.074" size="0.022 0.024 0.018" class="scene_collision" />
+      <geom name="table_leg_1_0_visual" type="cylinder" pos="0.687 -0.30338 0.38195" size="0.022 0.30195" material="silver" class="scene_visual" />
+      <geom name="table_leg_1_0_collision" type="cylinder" pos="0.687 -0.30338 0.38195" size="0.022 0.30195" class="scene_collision" />
+      <geom name="table_wheel_1_0_visual" type="cylinder" pos="0.687 -0.30338 0.037" size="0.037 0.02" material="black" class="scene_visual" quat="0.707106781 0.707106781 0 0" />
+      <geom name="table_wheel_1_0_collision" type="cylinder" pos="0.687 -0.30338 0.037" size="0.037 0.02" class="scene_collision" quat="0.707106781 0.707106781 0 0" />
+      <geom name="table_wheel_1_0_fork_visual" type="box" pos="0.687 -0.30338 0.074" size="0.022 0.024 0.018" material="silver" class="scene_visual" />
+      <geom name="table_wheel_1_0_fork_collision" type="box" pos="0.687 -0.30338 0.074" size="0.022 0.024 0.018" class="scene_collision" />
+      <geom name="table_leg_1_1_visual" type="cylinder" pos="0.687 0.30338 0.38195" size="0.022 0.30195" material="silver" class="scene_visual" />
+      <geom name="table_leg_1_1_collision" type="cylinder" pos="0.687 0.30338 0.38195" size="0.022 0.30195" class="scene_collision" />
+      <geom name="table_wheel_1_1_visual" type="cylinder" pos="0.687 0.30338 0.037" size="0.037 0.02" material="black" class="scene_visual" quat="0.707106781 0.707106781 0 0" />
+      <geom name="table_wheel_1_1_collision" type="cylinder" pos="0.687 0.30338 0.037" size="0.037 0.02" class="scene_collision" quat="0.707106781 0.707106781 0 0" />
+      <geom name="table_wheel_1_1_fork_visual" type="box" pos="0.687 0.30338 0.074" size="0.022 0.024 0.018" material="silver" class="scene_visual" />
+      <geom name="table_wheel_1_1_fork_collision" type="box" pos="0.687 0.30338 0.074" size="0.022 0.024 0.018" class="scene_collision" />
+      <site name="tabletop_centre" pos="0 0 0.7239" size="0.004" group="5" />
+    </body>
+    <body name="ur5_base" pos="0 0 0" quat="1 0 0 0">
+      <geom name="ur5_base_0" type="mesh" pos="0 0 0" class="scene_visual" mesh="ur5_base_0" quat="6.123234e-17 0 0 1" rgba="0.68 0.7 0.71 1" />
+      <geom name="ur5_base_1" type="mesh" pos="0 0 0" class="scene_visual" mesh="ur5_base_1" quat="6.123234e-17 0 0 1" rgba="0.07 0.08 0.09 1" />
+      <geom name="ur5_base_collision" type="mesh" pos="0 0 0" class="scene_collision" mesh="ur5_base_collision_mesh" quat="6.123234e-17 0 0 1" />
+      <body name="ur5_shoulder" pos="0 0 0.089159" quat="-0.723924173 0 0 0.689879549">
+        <joint name="shoulder_pan_joint" axis="0 0 1" range="-6.28318531 6.28318531" damping="2" armature="0.08" ref="4.76054" />
+        <inertial mass="3.7" pos="0 -0.00193 -0.02561" quat="1 0 0 0" diaginertia="0.0149723583 0.0149723583 0.01040625" />
+        <geom name="ur5_shoulder_0" type="mesh" pos="0 0 0" class="scene_visual" mesh="ur5_shoulder_0" quat="6.123234e-17 0 0 1" rgba="0.27 0.29 0.3 1" />
+        <geom name="ur5_shoulder_1" type="mesh" pos="0 0 0" class="scene_visual" mesh="ur5_shoulder_1" quat="6.123234e-17 0 0 1" rgba="0.07 0.08 0.09 1" />
+        <geom name="ur5_shoulder_2" type="mesh" pos="0 0 0" class="scene_visual" mesh="ur5_shoulder_2" quat="6.123234e-17 0 0 1" rgba="0.49 0.69 0.82 1" />
+        <geom name="ur5_shoulder_collision" type="mesh" pos="0 0 0" class="scene_collision" mesh="ur5_shoulder_collision_mesh" quat="6.123234e-17 0 0 1" />
+        <body name="ur5_upper_arm" pos="0 0 0" quat="0.541959962 0.541959962 0.45417992 -0.45417992">
+          <joint name="shoulder_lift_joint" axis="0 0 1" range="-6.28318531 6.28318531" damping="2" armature="0.08" ref="-1.39501" />
+          <inertial mass="8.393" pos="-0.2125 0 0.11336" quat="0.707106781 0 0.707106781 0" diaginertia="0.133885835 0.133885835 0.0151074" />
+          <geom name="ur5_upperarm_0" type="mesh" pos="0 0 0.13585" class="scene_visual" mesh="ur5_upperarm_0" quat="0.5 0.5 -0.5 -0.5" rgba="0.27 0.29 0.3 1" />
+          <geom name="ur5_upperarm_1" type="mesh" pos="0 0 0.13585" class="scene_visual" mesh="ur5_upperarm_1" quat="0.5 0.5 -0.5 -0.5" rgba="0.07 0.08 0.09 1" />
+          <geom name="ur5_upperarm_2" type="mesh" pos="0 0 0.13585" class="scene_visual" mesh="ur5_upperarm_2" quat="0.5 0.5 -0.5 -0.5" rgba="0.49 0.69 0.82 1" />
+          <geom name="ur5_upperarm_3" type="mesh" pos="0 0 0.13585" class="scene_visual" mesh="ur5_upperarm_3" quat="0.5 0.5 -0.5 -0.5" rgba="0.27 0.29 0.3 1" />
+          <geom name="ur5_upperarm_4" type="mesh" pos="0 0 0.13585" class="scene_visual" mesh="ur5_upperarm_4" quat="0.5 0.5 -0.5 -0.5" rgba="0.07 0.08 0.09 1" />
+          <geom name="ur5_upperarm_5" type="mesh" pos="0 0 0.13585" class="scene_visual" mesh="ur5_upperarm_5" quat="0.5 0.5 -0.5 -0.5" rgba="0.68 0.7 0.71 1" />
+          <geom name="ur5_upperarm_6" type="mesh" pos="0 0 0.13585" class="scene_visual" mesh="ur5_upperarm_6" quat="0.5 0.5 -0.5 -0.5" rgba="0.49 0.69 0.82 1" />
+          <geom name="ur5_upper_arm_collision" type="mesh" pos="0 0 0.13585" class="scene_collision" mesh="ur5_upperarm_collision_mesh" quat="0.5 0.5 -0.5 -0.5" />
+          <body name="ur5_forearm" pos="-0.425 0 0" quat="0.638103291 0 0 -0.769950772">
+            <joint name="elbow_joint" axis="0 0 1" range="-3.14159265 3.14159265" damping="2" armature="0.08" ref="-1.757528" />
+            <inertial mass="2.33" pos="-0.24225 0 0.0265" quat="0.707106781 0 0.707106781 0" diaginertia="0.0312168035 0.0312168035 0.004095" />
+            <geom name="ur5_forearm_0" type="mesh" pos="0 0 0.0165" class="scene_visual" mesh="ur5_forearm_0" quat="0.5 0.5 -0.5 -0.5" rgba="0.49 0.69 0.82 1" />
+            <geom name="ur5_forearm_1" type="mesh" pos="0 0 0.0165" class="scene_visual" mesh="ur5_forearm_1" quat="0.5 0.5 -0.5 -0.5" rgba="0.68 0.7 0.71 1" />
+            <geom name="ur5_forearm_2" type="mesh" pos="0 0 0.0165" class="scene_visual" mesh="ur5_forearm_2" quat="0.5 0.5 -0.5 -0.5" rgba="0.27 0.29 0.3 1" />
+            <geom name="ur5_forearm_3" type="mesh" pos="0 0 0.0165" class="scene_visual" mesh="ur5_forearm_3" quat="0.5 0.5 -0.5 -0.5" rgba="0.27 0.29 0.3 1" />
+            <geom name="ur5_forearm_collision" type="mesh" pos="0 0 0.0165" class="scene_collision" mesh="ur5_forearm_collision_mesh" quat="0.5 0.5 -0.5 -0.5" />
+            <body name="ur5_wrist_1" pos="-0.39225 0 0.10915" quat="0.727165569 0 0 -0.686462115">
+              <joint name="wrist_1_joint" axis="0 0 1" range="-6.28318531 6.28318531" damping="0.25" armature="0.015" ref="-1.513225" />
+              <inertial mass="1.219" pos="0 -0.01634 -0.0018" quat="1 0 0 0" diaginertia="0.00201388958 0.00201388958 0.0021942" />
+              <geom name="ur5_wrist1_0" type="mesh" pos="0 0 -0.093" class="scene_visual" mesh="ur5_wrist1_0" quat="0.707106781 0.707106781 0 0" rgba="0.07 0.08 0.09 1" />
+              <geom name="ur5_wrist1_1" type="mesh" pos="0 0 -0.093" class="scene_visual" mesh="ur5_wrist1_1" quat="0.707106781 0.707106781 0 0" rgba="0.27 0.29 0.3 1" />
+              <geom name="ur5_wrist1_2" type="mesh" pos="0 0 -0.093" class="scene_visual" mesh="ur5_wrist1_2" quat="0.707106781 0.707106781 0 0" rgba="0.49 0.69 0.82 1" />
+              <geom name="ur5_wrist_1_collision" type="mesh" pos="0 0 -0.093" class="scene_collision" mesh="ur5_wrist1_collision_mesh" quat="0.707106781 0.707106781 0 0" />
+              <body name="ur5_wrist_2" pos="0 -0.09465 -1.94130395e-11" quat="-0.505366536 -0.505366536 0.494575236 -0.494575236">
+                <joint name="wrist_2_joint" axis="0 0 1" range="-6.28318531 6.28318531" damping="0.25" armature="0.015" ref="-4.733972" />
+                <inertial mass="1.219" pos="0 0.01634 -0.0018" quat="1 0 0 0" diaginertia="0.00183103958 0.00183103958 0.0021942" />
+                <geom name="ur5_wrist2_0" type="mesh" pos="0 0 -0.095" class="scene_visual" mesh="ur5_wrist2_0" quat="1 0 0 0" rgba="0.07 0.08 0.09 1" />
+                <geom name="ur5_wrist2_1" type="mesh" pos="0 0 -0.095" class="scene_visual" mesh="ur5_wrist2_1" quat="1 0 0 0" rgba="0.27 0.29 0.3 1" />
+                <geom name="ur5_wrist2_2" type="mesh" pos="0 0 -0.095" class="scene_visual" mesh="ur5_wrist2_2" quat="1 0 0 0" rgba="0.49 0.69 0.82 1" />
+                <geom name="ur5_wrist_2_collision" type="mesh" pos="0 0 -0.095" class="scene_collision" mesh="ur5_wrist2_collision_mesh" quat="1 0 0 0" />
+                <body name="ur5_wrist_3" pos="0 0.0823 -1.68800122e-11" quat="0.706738753 -0.706738753 0.022810842 0.022810842">
+                  <joint name="wrist_3_joint" axis="0 0 1" range="-6.28318531 6.28318531" damping="0.25" armature="0.015" ref="0.06453" />
+                  <inertial mass="0.1879" pos="0 0 -0.001159" quat="1 0 0 0" diaginertia="8.06247583e-05 8.06247583e-05 0.000132117187" />
+                  <geom name="ur5_wrist3_0" type="mesh" pos="0 0 -0.0818" class="scene_visual" mesh="ur5_wrist3_0" quat="0.707106781 0.707106781 0 0" rgba="0.27 0.29 0.3 1" />
+                  <geom name="ur5_wrist3_1" type="mesh" pos="0 0 -0.0818" class="scene_visual" mesh="ur5_wrist3_1" quat="0.707106781 0.707106781 0 0" rgba="0.07 0.08 0.09 1" />
+                  <geom name="ur5_wrist_3_collision" type="mesh" pos="0 0 -0.0818" class="scene_collision" mesh="ur5_wrist3_collision_mesh" quat="0.707106781 0.707106781 0 0" />
+                  <site name="nominal_flange" size="0.003" group="5" />
+                  <body name="tool0" pos="0.00170375803 -0.00087571793 -0.000456061954" quat="0.999998827 0.000226066855 -0.000972717572 0.00116092877">
+                    <site name="tool0" size="0.003" group="5" />
+                    <geom name="gripper_adapter_visual" type="cylinder" pos="0 0 0.001" size="0.0315 0.001" material="silver" class="scene_visual" />
+                    <geom name="gripper_adapter_collision" type="cylinder" pos="0 0 0.001" size="0.0315 0.001" class="scene_collision" />
+                    <body name="wrist_camera_mount" pos="0 0 0.002" quat="0.707106781 0.707106781 0 0">
+                      <geom name="wrist_mount_visual" type="mesh" material="black" class="scene_visual" mesh="wrist_mount_supplied" />
+                      <geom name="wrist_mount_collision_0" type="mesh" class="scene_collision" mesh="wrist_mount_collision_0" mass="0.00010275228931714095" />
+                      <geom name="wrist_mount_collision_1" type="mesh" class="scene_collision" mesh="wrist_mount_collision_1" mass="0.00014184275685918466" />
+                      <geom name="wrist_mount_collision_2" type="mesh" class="scene_collision" mesh="wrist_mount_collision_2" mass="0.00014184276055964937" />
+                      <geom name="wrist_mount_collision_3" type="mesh" class="scene_collision" mesh="wrist_mount_collision_3" mass="9.815497537096054e-05" />
+                      <geom name="wrist_mount_collision_4" type="mesh" class="scene_collision" mesh="wrist_mount_collision_4" mass="0.0003049017270175302" />
+                      <geom name="wrist_mount_collision_5" type="mesh" class="scene_collision" mesh="wrist_mount_collision_5" mass="0.0003178410965706796" />
+                      <geom name="wrist_mount_collision_6" type="mesh" class="scene_collision" mesh="wrist_mount_collision_6" mass="0.00023640460093274867" />
+                      <geom name="wrist_mount_collision_7" type="mesh" class="scene_collision" mesh="wrist_mount_collision_7" mass="0.00017637192097191883" />
+                      <geom name="wrist_mount_collision_8" type="mesh" class="scene_collision" mesh="wrist_mount_collision_8" mass="0.0003049017117512507" />
+                      <geom name="wrist_mount_collision_9" type="mesh" class="scene_collision" mesh="wrist_mount_collision_9" mass="5.197538530281463e-05" />
+                      <geom name="wrist_mount_collision_10" type="mesh" class="scene_collision" mesh="wrist_mount_collision_10" mass="1.695875205728454e-05" />
+                      <geom name="wrist_mount_collision_11" type="mesh" class="scene_collision" mesh="wrist_mount_collision_11" mass="0.00013317614702424793" />
+                      <geom name="wrist_mount_collision_12" type="mesh" class="scene_collision" mesh="wrist_mount_collision_12" mass="0.00020184628872731917" />
+                      <geom name="wrist_mount_collision_13" type="mesh" class="scene_collision" mesh="wrist_mount_collision_13" mass="0.00021209306299003355" />
+                      <geom name="wrist_mount_collision_14" type="mesh" class="scene_collision" mesh="wrist_mount_collision_14" mass="0.00022165725971723014" />
+                      <geom name="wrist_mount_collision_15" type="mesh" class="scene_collision" mesh="wrist_mount_collision_15" mass="0.0002967480335029368" />
+                      <geom name="wrist_mount_collision_16" type="mesh" class="scene_collision" mesh="wrist_mount_collision_16" mass="0.0004214590297982665" />
+                      <geom name="wrist_mount_collision_17" type="mesh" class="scene_collision" mesh="wrist_mount_collision_17" mass="0.0005295680996862465" />
+                      <geom name="wrist_mount_collision_18" type="mesh" class="scene_collision" mesh="wrist_mount_collision_18" mass="0.000524548552997361" />
+                      <geom name="wrist_mount_collision_19" type="mesh" class="scene_collision" mesh="wrist_mount_collision_19" mass="5.1975385302814546e-05" />
+                      <geom name="wrist_mount_collision_20" type="mesh" class="scene_collision" mesh="wrist_mount_collision_20" mass="5.92305910776231e-05" />
+                      <geom name="wrist_mount_collision_21" type="mesh" class="scene_collision" mesh="wrist_mount_collision_21" mass="0.00027749723786499797" />
+                      <geom name="wrist_mount_collision_22" type="mesh" class="scene_collision" mesh="wrist_mount_collision_22" mass="0.00031041747832711165" />
+                      <geom name="wrist_mount_collision_23" type="mesh" class="scene_collision" mesh="wrist_mount_collision_23" mass="0.00031041747832711165" />
+                      <geom name="wrist_mount_collision_24" type="mesh" class="scene_collision" mesh="wrist_mount_collision_24" mass="0.00031041747832711165" />
+                      <geom name="wrist_mount_collision_25" type="mesh" class="scene_collision" mesh="wrist_mount_collision_25" mass="0.00031041747832711165" />
+                      <geom name="wrist_mount_collision_26" type="mesh" class="scene_collision" mesh="wrist_mount_collision_26" mass="0.00038304475735225125" />
+                      <geom name="wrist_mount_collision_27" type="mesh" class="scene_collision" mesh="wrist_mount_collision_27" mass="0.000580028638781363" />
+                      <geom name="wrist_mount_collision_28" type="mesh" class="scene_collision" mesh="wrist_mount_collision_28" mass="0.0007702809636646517" />
+                      <geom name="wrist_mount_collision_29" type="mesh" class="scene_collision" mesh="wrist_mount_collision_29" mass="0.0005569906886037694" />
+                      <geom name="wrist_mount_collision_30" type="mesh" class="scene_collision" mesh="wrist_mount_collision_30" mass="5.197538530281453e-05" />
+                      <geom name="wrist_mount_collision_31" type="mesh" class="scene_collision" mesh="wrist_mount_collision_31" mass="1.6977357348574143e-05" />
+                      <geom name="wrist_mount_collision_32" type="mesh" class="scene_collision" mesh="wrist_mount_collision_32" mass="0.00027748728420952477" />
+                      <geom name="wrist_mount_collision_33" type="mesh" class="scene_collision" mesh="wrist_mount_collision_33" mass="0.0002662869558105433" />
+                      <geom name="wrist_mount_collision_34" type="mesh" class="scene_collision" mesh="wrist_mount_collision_34" mass="0.0003009428994138246" />
+                      <geom name="wrist_mount_collision_35" type="mesh" class="scene_collision" mesh="wrist_mount_collision_35" mass="0.00031041747832711165" />
+                      <geom name="wrist_mount_collision_36" type="mesh" class="scene_collision" mesh="wrist_mount_collision_36" mass="0.00031041747832711165" />
+                      <geom name="wrist_mount_collision_37" type="mesh" class="scene_collision" mesh="wrist_mount_collision_37" mass="0.0003009428994138246" />
+                      <geom name="wrist_mount_collision_38" type="mesh" class="scene_collision" mesh="wrist_mount_collision_38" mass="0.0002662869558105433" />
+                      <geom name="wrist_mount_collision_39" type="mesh" class="scene_collision" mesh="wrist_mount_collision_39" mass="0.00045434176330611925" />
+                      <geom name="wrist_mount_collision_40" type="mesh" class="scene_collision" mesh="wrist_mount_collision_40" mass="0.0007458255741788762" />
+                      <geom name="wrist_mount_collision_41" type="mesh" class="scene_collision" mesh="wrist_mount_collision_41" mass="0.0005569906984716758" />
+                      <geom name="wrist_mount_collision_42" type="mesh" class="scene_collision" mesh="wrist_mount_collision_42" mass="5.6434759083420756e-05" />
+                      <geom name="wrist_mount_collision_43" type="mesh" class="scene_collision" mesh="wrist_mount_collision_43" mass="0.00013314686298659508" />
+                      <geom name="wrist_mount_collision_44" type="mesh" class="scene_collision" mesh="wrist_mount_collision_44" mass="0.00031041747832711165" />
+                      <geom name="wrist_mount_collision_45" type="mesh" class="scene_collision" mesh="wrist_mount_collision_45" mass="0.00030105420745494177" />
+                      <geom name="wrist_mount_collision_46" type="mesh" class="scene_collision" mesh="wrist_mount_collision_46" mass="0.000308407235898381" />
+                      <geom name="wrist_mount_collision_47" type="mesh" class="scene_collision" mesh="wrist_mount_collision_47" mass="0.00028161483473274177" />
+                      <geom name="wrist_mount_collision_48" type="mesh" class="scene_collision" mesh="wrist_mount_collision_48" mass="0.0002815686560810877" />
+                      <geom name="wrist_mount_collision_49" type="mesh" class="scene_collision" mesh="wrist_mount_collision_49" mass="0.000308407235898381" />
+                      <geom name="wrist_mount_collision_50" type="mesh" class="scene_collision" mesh="wrist_mount_collision_50" mass="0.00030105420745494177" />
+                      <geom name="wrist_mount_collision_51" type="mesh" class="scene_collision" mesh="wrist_mount_collision_51" mass="0.00031041747832711165" />
+                      <geom name="wrist_mount_collision_52" type="mesh" class="scene_collision" mesh="wrist_mount_collision_52" mass="0.0006553685663923794" />
+                      <geom name="wrist_mount_collision_53" type="mesh" class="scene_collision" mesh="wrist_mount_collision_53" mass="0.0005569907182074873" />
+                      <geom name="wrist_mount_collision_54" type="mesh" class="scene_collision" mesh="wrist_mount_collision_54" mass="0.00033909136246832724" />
+                      <geom name="wrist_mount_collision_55" type="mesh" class="scene_collision" mesh="wrist_mount_collision_55" mass="0.00028368550631743914" />
+                      <geom name="wrist_mount_collision_56" type="mesh" class="scene_collision" mesh="wrist_mount_collision_56" mass="0.00021395623409353168" />
+                      <geom name="wrist_mount_collision_57" type="mesh" class="scene_collision" mesh="wrist_mount_collision_57" mass="0.00020181127931665158" />
+                      <geom name="wrist_mount_collision_58" type="mesh" class="scene_collision" mesh="wrist_mount_collision_58" mass="0.00031041747832711165" />
+                      <geom name="wrist_mount_collision_59" type="mesh" class="scene_collision" mesh="wrist_mount_collision_59" mass="0.00031041747832711165" />
+                      <geom name="wrist_mount_collision_60" type="mesh" class="scene_collision" mesh="wrist_mount_collision_60" mass="0.00028169922626995313" />
+                      <geom name="wrist_mount_collision_61" type="mesh" class="scene_collision" mesh="wrist_mount_collision_61" mass="9.953135349472018e-06" />
+                      <geom name="wrist_mount_collision_62" type="mesh" class="scene_collision" mesh="wrist_mount_collision_62" mass="9.882746345277909e-06" />
+                      <geom name="wrist_mount_collision_63" type="mesh" class="scene_collision" mesh="wrist_mount_collision_63" mass="0.00028156865608108757" />
+                      <geom name="wrist_mount_collision_64" type="mesh" class="scene_collision" mesh="wrist_mount_collision_64" mass="0.0002943136019443974" />
+                      <geom name="wrist_mount_collision_65" type="mesh" class="scene_collision" mesh="wrist_mount_collision_65" mass="0.00027983211466006306" />
+                      <geom name="wrist_mount_collision_66" type="mesh" class="scene_collision" mesh="wrist_mount_collision_66" mass="0.0006029634123096001" />
+                      <geom name="wrist_mount_collision_67" type="mesh" class="scene_collision" mesh="wrist_mount_collision_67" mass="0.0005545425073463068" />
+                      <geom name="wrist_mount_collision_68" type="mesh" class="scene_collision" mesh="wrist_mount_collision_68" mass="0.00022172187571791415" />
+                      <geom name="wrist_mount_collision_69" type="mesh" class="scene_collision" mesh="wrist_mount_collision_69" mass="9.45618354391464e-05" />
+                      <geom name="wrist_mount_collision_70" type="mesh" class="scene_collision" mesh="wrist_mount_collision_70" mass="6.057065719506221e-05" />
+                      <geom name="wrist_mount_collision_71" type="mesh" class="scene_collision" mesh="wrist_mount_collision_71" mass="0.00020180388594182798" />
+                      <geom name="wrist_mount_collision_72" type="mesh" class="scene_collision" mesh="wrist_mount_collision_72" mass="0.00031041747832711165" />
+                      <geom name="wrist_mount_collision_73" type="mesh" class="scene_collision" mesh="wrist_mount_collision_73" mass="0.00031041747832711165" />
+                      <geom name="wrist_mount_collision_74" type="mesh" class="scene_collision" mesh="wrist_mount_collision_74" mass="0.00028178192371269557" />
+                      <geom name="wrist_mount_collision_75" type="mesh" class="scene_collision" mesh="wrist_mount_collision_75" mass="1.0043348033398806e-05" />
+                      <geom name="wrist_mount_collision_76" type="mesh" class="scene_collision" mesh="wrist_mount_collision_76" mass="9.95313534947201e-06" />
+                      <geom name="wrist_mount_collision_77" type="mesh" class="scene_collision" mesh="wrist_mount_collision_77" mass="0.00028161483473274177" />
+                      <geom name="wrist_mount_collision_78" type="mesh" class="scene_collision" mesh="wrist_mount_collision_78" mass="0.0002943136019443974" />
+                      <geom name="wrist_mount_collision_79" type="mesh" class="scene_collision" mesh="wrist_mount_collision_79" mass="0.00027983211466006306" />
+                      <geom name="wrist_mount_collision_80" type="mesh" class="scene_collision" mesh="wrist_mount_collision_80" mass="0.0003985074877938554" />
+                      <geom name="wrist_mount_collision_81" type="mesh" class="scene_collision" mesh="wrist_mount_collision_81" mass="1.782891027948733e-06" />
+                      <geom name="wrist_mount_collision_82" type="mesh" class="scene_collision" mesh="wrist_mount_collision_82" mass="0.00013311550687286503" />
+                      <geom name="wrist_mount_collision_83" type="mesh" class="scene_collision" mesh="wrist_mount_collision_83" mass="0.00031041747832711165" />
+                      <geom name="wrist_mount_collision_84" type="mesh" class="scene_collision" mesh="wrist_mount_collision_84" mass="0.0003010542074549417" />
+                      <geom name="wrist_mount_collision_85" type="mesh" class="scene_collision" mesh="wrist_mount_collision_85" mass="0.000308407235898381" />
+                      <geom name="wrist_mount_collision_86" type="mesh" class="scene_collision" mesh="wrist_mount_collision_86" mass="0.00028178192371269557" />
+                      <geom name="wrist_mount_collision_87" type="mesh" class="scene_collision" mesh="wrist_mount_collision_87" mass="0.0002816992262699532" />
+                      <geom name="wrist_mount_collision_88" type="mesh" class="scene_collision" mesh="wrist_mount_collision_88" mass="0.00030840723589838103" />
+                      <geom name="wrist_mount_collision_89" type="mesh" class="scene_collision" mesh="wrist_mount_collision_89" mass="0.0003010542074549417" />
+                      <geom name="wrist_mount_collision_90" type="mesh" class="scene_collision" mesh="wrist_mount_collision_90" mass="0.00031041747832711165" />
+                      <geom name="wrist_mount_collision_91" type="mesh" class="scene_collision" mesh="wrist_mount_collision_91" mass="0.0001330130826636101" />
+                      <geom name="wrist_mount_collision_92" type="mesh" class="scene_collision" mesh="wrist_mount_collision_92" mass="1.6978322455577985e-05" />
+                      <geom name="wrist_mount_collision_93" type="mesh" class="scene_collision" mesh="wrist_mount_collision_93" mass="0.0002774631399168428" />
+                      <geom name="wrist_mount_collision_94" type="mesh" class="scene_collision" mesh="wrist_mount_collision_94" mass="0.0002662869558105433" />
+                      <geom name="wrist_mount_collision_95" type="mesh" class="scene_collision" mesh="wrist_mount_collision_95" mass="0.0003009428994138246" />
+                      <geom name="wrist_mount_collision_96" type="mesh" class="scene_collision" mesh="wrist_mount_collision_96" mass="0.00031041747832711165" />
+                      <geom name="wrist_mount_collision_97" type="mesh" class="scene_collision" mesh="wrist_mount_collision_97" mass="0.00031041747832711165" />
+                      <geom name="wrist_mount_collision_98" type="mesh" class="scene_collision" mesh="wrist_mount_collision_98" mass="0.0003009428994138246" />
+                      <geom name="wrist_mount_collision_99" type="mesh" class="scene_collision" mesh="wrist_mount_collision_99" mass="0.0002662869558105433" />
+                      <geom name="wrist_mount_collision_100" type="mesh" class="scene_collision" mesh="wrist_mount_collision_100" mass="0.0002774129259641593" />
+                      <geom name="wrist_mount_collision_101" type="mesh" class="scene_collision" mesh="wrist_mount_collision_101" mass="1.694321203165473e-05" />
+                      <geom name="wrist_mount_collision_102" type="mesh" class="scene_collision" mesh="wrist_mount_collision_102" mass="5.9185438661267714e-05" />
+                      <geom name="wrist_mount_collision_103" type="mesh" class="scene_collision" mesh="wrist_mount_collision_103" mass="0.00027746998861734464" />
+                      <geom name="wrist_mount_collision_104" type="mesh" class="scene_collision" mesh="wrist_mount_collision_104" mass="0.00031041747832711165" />
+                      <geom name="wrist_mount_collision_105" type="mesh" class="scene_collision" mesh="wrist_mount_collision_105" mass="0.00031041747832711165" />
+                      <geom name="wrist_mount_collision_106" type="mesh" class="scene_collision" mesh="wrist_mount_collision_106" mass="0.00031041747832711165" />
+                      <geom name="wrist_mount_collision_107" type="mesh" class="scene_collision" mesh="wrist_mount_collision_107" mass="0.00031041747832711165" />
+                      <geom name="wrist_mount_collision_108" type="mesh" class="scene_collision" mesh="wrist_mount_collision_108" mass="0.00027744435845496624" />
+                      <geom name="wrist_mount_collision_109" type="mesh" class="scene_collision" mesh="wrist_mount_collision_109" mass="5.910382056466969e-05" />
+                      <geom name="wrist_mount_collision_110" type="mesh" class="scene_collision" mesh="wrist_mount_collision_110" mass="1.6916447429077443e-05" />
+                      <geom name="wrist_mount_collision_111" type="mesh" class="scene_collision" mesh="wrist_mount_collision_111" mass="0.00013310214857947418" />
+                      <geom name="wrist_mount_collision_112" type="mesh" class="scene_collision" mesh="wrist_mount_collision_112" mass="0.00020177670530278528" />
+                      <geom name="wrist_mount_collision_113" type="mesh" class="scene_collision" mesh="wrist_mount_collision_113" mass="0.0002017621566304191" />
+                      <geom name="wrist_mount_collision_114" type="mesh" class="scene_collision" mesh="wrist_mount_collision_114" mass="0.00013305654943523938" />
+                      <geom name="wrist_mount_collision_115" type="mesh" class="scene_collision" mesh="wrist_mount_collision_115" mass="1.690972460948192e-05" />
+                      <geom name="wrist_mount_screw_0" type="cylinder" pos="-0.055 0.012 0.067" size="0.0032 0.0015" material="silver" class="scene_visual" quat="0.707106781 0.707106781 0 0" />
+                      <geom name="wrist_mount_screw_1" type="cylinder" pos="-0.01 0.012 0.067" size="0.0032 0.0015" material="silver" class="scene_visual" quat="0.707106781 0.707106781 0 0" />
+                    </body>
+                    <body name="rq_base_mount" pos="0 0 0.015" childclass="rq_2f85">
+                      <geom class="rq_visual" mesh="rq_base_mount" material="rq_black" />
+                      <geom class="rq_collision" mesh="rq_base_mount" />
+                      <body name="rq_base" pos="0 0 0.0038" quat="1 0 0 -1">
+                        <inertial mass="0.777441" pos="0 -2.70394e-05 0.0354675" quat="1 -0.00152849 0 0" diaginertia="0.000260285 0.000225381 0.000152708" />
+                        <geom class="rq_visual" mesh="rq_base" material="rq_black" />
+                        <geom class="rq_collision" mesh="rq_base" />
+                        <site name="rq_pinch" pos="0 0 0.145" type="sphere" group="5" rgba="0.9 0.9 0.9 1" size="0.005" />
+                        <body name="rq_right_driver" pos="0 0.0306011 0.054904">
+                          <inertial mass="0.00899563" pos="2.96931e-12 0.0177547 0.00107314" quat="0.681301 0.732003 0 0" diaginertia="1.72352e-06 1.60906e-06 3.22006e-07" />
+                          <joint name="rq_right_driver_joint" class="rq_driver" />
+                          <geom class="rq_visual" mesh="rq_driver" material="rq_gray" />
+                          <geom class="rq_collision" mesh="rq_driver" />
+                          <body name="rq_right_coupler" pos="0 0.0315 -0.0041">
+                            <inertial mass="0.0140974" pos="0 0.00301209 0.0232175" quat="0.705636 -0.0455904 0.0455904 0.705636" diaginertia="4.16206e-06 3.52216e-06 8.88131e-07" />
+                            <joint name="rq_right_coupler_joint" class="rq_coupler" />
+                            <geom class="rq_visual" mesh="rq_coupler" material="rq_black" />
+                            <geom class="rq_collision" mesh="rq_coupler" />
+                          </body>
+                        </body>
+                        <body name="rq_right_spring_link" pos="0 0.0132 0.0609">
+                          <inertial mass="0.0221642" pos="-8.65005e-09 0.0181624 0.0212658" quat="0.663403 -0.244737 0.244737 0.663403" diaginertia="8.96853e-06 6.71733e-06 2.63931e-06" />
+                          <joint name="rq_right_spring_link_joint" class="rq_spring_link" />
+                          <geom class="rq_visual" mesh="rq_spring_link" material="rq_black" />
+                          <geom class="rq_collision" mesh="rq_spring_link" />
+                          <body name="rq_right_follower" pos="0 0.055 0.0375">
+                            <inertial mass="0.0125222" pos="0 -0.011046 0.0124786" quat="1 0.1664 0 0" diaginertia="2.67415e-06 2.4559e-06 6.02031e-07" />
+                            <joint name="rq_right_follower_joint" class="rq_follower" />
+                            <geom class="rq_visual" mesh="rq_follower" material="rq_black" />
+                            <geom class="rq_collision" mesh="rq_follower" />
+                            <body name="rq_right_pad" pos="0 -0.0189 0.01352">
+                              <geom class="rq_pad_box1" name="rq_right_pad1" />
+                              <geom class="rq_pad_box2" name="rq_right_pad2" />
+                              <inertial mass="0.0035" pos="0 -0.0025 0.0185" quat="0.707107 0 0 0.707107" diaginertia="4.73958e-07 3.64583e-07 1.23958e-07" />
+                              <geom class="rq_visual" mesh="rq_pad" material="silver" />
+                              <body name="rq_right_silicone_pad">
+                                <geom class="rq_visual" mesh="rq_silicone_pad" material="rq_black" />
+                              </body>
+                            </body>
+                          </body>
+                        </body>
+                        <body name="rq_left_driver" pos="0 -0.0306011 0.054904" quat="0 0 0 1">
+                          <inertial mass="0.00899563" pos="0 0.0177547 0.00107314" quat="0.681301 0.732003 0 0" diaginertia="1.72352e-06 1.60906e-06 3.22006e-07" />
+                          <joint name="rq_left_driver_joint" class="rq_driver" />
+                          <geom class="rq_visual" mesh="rq_driver" material="rq_gray" />
+                          <geom class="rq_collision" mesh="rq_driver" />
+                          <body name="rq_left_coupler" pos="0 0.0315 -0.0041">
+                            <inertial mass="0.0140974" pos="0 0.00301209 0.0232175" quat="0.705636 -0.0455904 0.0455904 0.705636" diaginertia="4.16206e-06 3.52216e-06 8.88131e-07" />
+                            <joint name="rq_left_coupler_joint" class="rq_coupler" />
+                            <geom class="rq_visual" mesh="rq_coupler" material="rq_black" />
+                            <geom class="rq_collision" mesh="rq_coupler" />
+                          </body>
+                        </body>
+                        <body name="rq_left_spring_link" pos="0 -0.0132 0.0609" quat="0 0 0 1">
+                          <inertial mass="0.0221642" pos="-8.65005e-09 0.0181624 0.0212658" quat="0.663403 -0.244737 0.244737 0.663403" diaginertia="8.96853e-06 6.71733e-06 2.63931e-06" />
+                          <joint name="rq_left_spring_link_joint" class="rq_spring_link" />
+                          <geom class="rq_visual" mesh="rq_spring_link" material="rq_black" />
+                          <geom class="rq_collision" mesh="rq_spring_link" />
+                          <body name="rq_left_follower" pos="0 0.055 0.0375">
+                            <inertial mass="0.0125222" pos="0 -0.011046 0.0124786" quat="1 0.1664 0 0" diaginertia="2.67415e-06 2.4559e-06 6.02031e-07" />
+                            <joint name="rq_left_follower_joint" class="rq_follower" />
+                            <geom class="rq_visual" mesh="rq_follower" material="rq_black" />
+                            <geom class="rq_collision" mesh="rq_follower" />
+                            <body name="rq_left_pad" pos="0 -0.0189 0.01352">
+                              <geom class="rq_pad_box1" name="rq_left_pad1" />
+                              <geom class="rq_pad_box2" name="rq_left_pad2" />
+                              <inertial mass="0.0035" pos="0 -0.0025 0.0185" quat="1 0 0 1" diaginertia="4.73958e-07 3.64583e-07 1.23958e-07" />
+                              <geom class="rq_visual" mesh="rq_pad" material="silver" />
+                              <body name="rq_left_silicone_pad">
+                                <geom class="rq_visual" mesh="rq_silicone_pad" material="rq_black" />
+                              </body>
+                            </body>
+                          </body>
+                        </body>
+                      </body>
+                    </body>
+                    <camera name="wrist_rgb" pos="-0.000993104525 -0.0652621343 0.0372203203" quat="0.0127157305 -0.00111679907 0.998065843 -0.0608410736" sensorsize="1 1" resolution="1280 720" focalpixel="912.372498 912.115967" principalpixel="-9.29150391 -2.98699951" />
+                    <body name="wrist_d435if" pos="-0.0335779968 -0.0649313078 0.0401135804" quat="-0.998065843 0.0608410736 0.0127157305 -0.00111679907">
+                      <inertial mass="0.075" pos="0 0 -0.0129" diaginertia="8e-06 5.5e-05 5.5e-05" />
+                      <geom name="wrist_housing_0" type="mesh" material="cam_IR_Lens" class="scene_visual" mesh="camera_0" />
+                      <geom name="wrist_housing_1" type="mesh" material="cam_IR_Emitter_Lens" class="scene_visual" mesh="camera_1" />
+                      <geom name="wrist_housing_2" type="mesh" material="cam_IR_Rim" class="scene_visual" mesh="camera_2" />
+                      <geom name="wrist_housing_3" type="mesh" material="cam_IR_Lens" class="scene_visual" mesh="camera_3" />
+                      <geom name="wrist_housing_4" type="mesh" material="cam_Cameras_Gray" class="scene_visual" mesh="camera_4" />
+                      <geom name="wrist_housing_5" type="mesh" material="cam_Black_Acrylic" class="scene_visual" mesh="camera_5" />
+                      <geom name="wrist_housing_6" type="mesh" material="cam_Black_Acrylic" class="scene_visual" mesh="camera_6" />
+                      <geom name="wrist_housing_7" type="mesh" material="cam_RGB_Pupil" class="scene_visual" mesh="camera_7" />
+                      <geom name="wrist_housing_8" type="mesh" material="cam_Metal_Casing" class="scene_visual" mesh="camera_8" />
+                      <geom name="wrist_housing_collision" type="box" pos="0 0 -0.0129" size="0.045 0.0125 0.0129" class="scene_collision" />
+                    </body>
+                    <geom name="wrist_usb_0" type="capsule" size="0.003" material="black" class="scene_visual" fromto="0.0137639415 -0.0664536672 0.0274083333 0.041754817 -0.0663479236 0.0281152319" />
+                    <geom name="wrist_usb_1" type="capsule" size="0.003" material="black" class="scene_visual" fromto="0.041754817 -0.0663479236 0.0281152319 0.075 -0.075 -0.02" />
+                    <geom name="wrist_usb_2" type="capsule" size="0.003" material="black" class="scene_visual" fromto="0.075 -0.075 -0.02 0.08 -0.02 -0.08" />
+                    <geom name="wrist_usb_3" type="capsule" size="0.003" material="black" class="scene_visual" fromto="0.08 -0.02 -0.08 0.07 0.04 -0.12" />
+                    <geom name="wrist_usb_4" type="capsule" size="0.003" material="black" class="scene_visual" fromto="0.07 0.04 -0.12 0.02 0.07 -0.1" />
+                  </body>
+                </body>
+              </body>
+            </body>
+            <geom name="robot_lead_forearm_0" type="capsule" size="0.0025" material="black" class="scene_visual" fromto="0 -0.047 0.02 -0.13 -0.047 0.02" />
+            <geom name="robot_lead_forearm_1" type="capsule" size="0.0025" material="black" class="scene_visual" fromto="-0.13 -0.047 0.02 -0.3 -0.047 0.02" />
+            <geom name="robot_lead_forearm_2" type="capsule" size="0.0025" material="black" class="scene_visual" fromto="-0.3 -0.047 0.02 -0.39 -0.04 0.035" />
+          </body>
+          <geom name="robot_lead_upper_arm_0" type="capsule" size="0.0025" material="black" class="scene_visual" fromto="0 -0.055 0.135 -0.15 -0.055 0.135" />
+          <geom name="robot_lead_upper_arm_1" type="capsule" size="0.0025" material="black" class="scene_visual" fromto="-0.15 -0.055 0.135 -0.32 -0.055 0.135" />
+          <geom name="robot_lead_upper_arm_2" type="capsule" size="0.0025" material="black" class="scene_visual" fromto="-0.32 -0.055 0.135 -0.42 -0.045 0.12" />
+        </body>
+      </body>
+    </body>
+    <body name="robot_stand">
+      <geom name="robot_pillar_visual" type="cylinder" pos="0 0 -0.413371961" size="0.061 0.388371961" material="controller" class="scene_visual" />
+      <geom name="robot_pillar_collision" type="cylinder" pos="0 0 -0.413371961" size="0.061 0.388371961" class="scene_collision" />
+      <geom name="robot_stand_top_plate_visual" type="cylinder" pos="0 0 -0.0125" size="0.092 0.0125" material="silver" class="scene_visual" />
+      <geom name="robot_stand_top_plate_collision" type="cylinder" pos="0 0 -0.0125" size="0.092 0.0125" class="scene_collision" />
+      <geom name="robot_stand_crossbar_visual" type="box" pos="0 0 -0.806743923" size="0.27 0.032 0.026" material="silver" class="scene_visual" />
+      <geom name="robot_stand_crossbar_collision" type="box" pos="0 0 -0.806743923" size="0.27 0.032 0.026" class="scene_collision" />
+      <geom name="robot_stand_beam_0_visual" type="box" pos="-0.235 0 -0.806743923" size="0.035 0.3 0.026" material="silver" class="scene_visual" />
+      <geom name="robot_stand_beam_0_collision" type="box" pos="-0.235 0 -0.806743923" size="0.035 0.3 0.026" class="scene_collision" />
+      <geom name="robot_stand_wheel_0_0_visual" type="cylinder" pos="-0.235 -0.26 -0.874743923" size="0.037 0.02" material="black" class="scene_visual" quat="0.707106781 0.707106781 0 0" />
+      <geom name="robot_stand_wheel_0_0_collision" type="cylinder" pos="-0.235 -0.26 -0.874743923" size="0.037 0.02" class="scene_collision" quat="0.707106781 0.707106781 0 0" />
+      <geom name="robot_stand_wheel_0_0_fork_visual" type="box" pos="-0.235 -0.26 -0.837743923" size="0.022 0.024 0.018" material="silver" class="scene_visual" />
+      <geom name="robot_stand_wheel_0_0_fork_collision" type="box" pos="-0.235 -0.26 -0.837743923" size="0.022 0.024 0.018" class="scene_collision" />
+      <geom name="robot_stand_wheel_0_1_visual" type="cylinder" pos="-0.235 0.26 -0.874743923" size="0.037 0.02" material="black" class="scene_visual" quat="0.707106781 0.707106781 0 0" />
+      <geom name="robot_stand_wheel_0_1_collision" type="cylinder" pos="-0.235 0.26 -0.874743923" size="0.037 0.02" class="scene_collision" quat="0.707106781 0.707106781 0 0" />
+      <geom name="robot_stand_wheel_0_1_fork_visual" type="box" pos="-0.235 0.26 -0.837743923" size="0.022 0.024 0.018" material="silver" class="scene_visual" />
+      <geom name="robot_stand_wheel_0_1_fork_collision" type="box" pos="-0.235 0.26 -0.837743923" size="0.022 0.024 0.018" class="scene_collision" />
+      <geom name="robot_stand_beam_1_visual" type="box" pos="0.235 0 -0.806743923" size="0.035 0.3 0.026" material="silver" class="scene_visual" />
+      <geom name="robot_stand_beam_1_collision" type="box" pos="0.235 0 -0.806743923" size="0.035 0.3 0.026" class="scene_collision" />
+      <geom name="robot_stand_wheel_1_0_visual" type="cylinder" pos="0.235 -0.26 -0.874743923" size="0.037 0.02" material="black" class="scene_visual" quat="0.707106781 0.707106781 0 0" />
+      <geom name="robot_stand_wheel_1_0_collision" type="cylinder" pos="0.235 -0.26 -0.874743923" size="0.037 0.02" class="scene_collision" quat="0.707106781 0.707106781 0 0" />
+      <geom name="robot_stand_wheel_1_0_fork_visual" type="box" pos="0.235 -0.26 -0.837743923" size="0.022 0.024 0.018" material="silver" class="scene_visual" />
+      <geom name="robot_stand_wheel_1_0_fork_collision" type="box" pos="0.235 -0.26 -0.837743923" size="0.022 0.024 0.018" class="scene_collision" />
+      <geom name="robot_stand_wheel_1_1_visual" type="cylinder" pos="0.235 0.26 -0.874743923" size="0.037 0.02" material="black" class="scene_visual" quat="0.707106781 0.707106781 0 0" />
+      <geom name="robot_stand_wheel_1_1_collision" type="cylinder" pos="0.235 0.26 -0.874743923" size="0.037 0.02" class="scene_collision" quat="0.707106781 0.707106781 0 0" />
+      <geom name="robot_stand_wheel_1_1_fork_visual" type="box" pos="0.235 0.26 -0.837743923" size="0.022 0.024 0.018" material="silver" class="scene_visual" />
+      <geom name="robot_stand_wheel_1_1_fork_collision" type="box" pos="0.235 0.26 -0.837743923" size="0.022 0.024 0.018" class="scene_collision" />
+    </body>
+    <body name="fixed_camera_stand">
+      <geom name="camera_pole_visual" type="cylinder" size="0.017" material="black" class="scene_visual" fromto="-0.03329736 -1.05156 -0.841743923 -0.03329736 -1.05156 0.2025364" />
+      <geom name="camera_pole_collision" type="cylinder" size="0.017" class="scene_collision" fromto="-0.03329736 -1.05156 -0.841743923 -0.03329736 -1.05156 0.2025364" />
+      <geom name="tripod_leg_0_visual" type="capsule" size="0.014" material="black" class="scene_visual" fromto="-0.03329736 -1.05156 -0.341743923 -0.03329736 -1.48156 -0.899743923" />
+      <geom name="tripod_leg_0_collision" type="capsule" size="0.014" class="scene_collision" fromto="-0.03329736 -1.05156 -0.341743923 -0.03329736 -1.48156 -0.899743923" />
+      <geom name="tripod_brace_0_visual" type="capsule" size="0.006" material="black" class="scene_visual" fromto="-0.03329736 -1.05156 -0.811743923 -0.03329736 -1.30956 -0.676543923" />
+      <geom name="tripod_brace_0_collision" type="capsule" size="0.006" class="scene_collision" fromto="-0.03329736 -1.05156 -0.811743923 -0.03329736 -1.30956 -0.676543923" />
+      <geom name="tripod_foot_0" type="sphere" pos="-0.03329736 -1.48156 -0.899743923" size="0.02" material="blue_mount" class="scene_visual" />
+      <geom name="tripod_leg_1_visual" type="capsule" size="0.014" material="black" class="scene_visual" fromto="-0.03329736 -1.05156 -0.341743923 0.339093564 -0.83656 -0.899743923" />
+      <geom name="tripod_leg_1_collision" type="capsule" size="0.014" class="scene_collision" fromto="-0.03329736 -1.05156 -0.341743923 0.339093564 -0.83656 -0.899743923" />
+      <geom name="tripod_brace_1_visual" type="capsule" size="0.006" material="black" class="scene_visual" fromto="-0.03329736 -1.05156 -0.811743923 0.190137194 -0.92256 -0.676543923" />
+      <geom name="tripod_brace_1_collision" type="capsule" size="0.006" class="scene_collision" fromto="-0.03329736 -1.05156 -0.811743923 0.190137194 -0.92256 -0.676543923" />
+      <geom name="tripod_foot_1" type="sphere" pos="0.339093564 -0.83656 -0.899743923" size="0.02" material="blue_mount" class="scene_visual" />
+      <geom name="tripod_leg_2_visual" type="capsule" size="0.014" material="black" class="scene_visual" fromto="-0.03329736 -1.05156 -0.341743923 -0.405688284 -0.83656 -0.899743923" />
+      <geom name="tripod_leg_2_collision" type="capsule" size="0.014" class="scene_collision" fromto="-0.03329736 -1.05156 -0.341743923 -0.405688284 -0.83656 -0.899743923" />
+      <geom name="tripod_brace_2_visual" type="capsule" size="0.006" material="black" class="scene_visual" fromto="-0.03329736 -1.05156 -0.811743923 -0.256731914 -0.92256 -0.676543923" />
+      <geom name="tripod_brace_2_collision" type="capsule" size="0.006" class="scene_collision" fromto="-0.03329736 -1.05156 -0.811743923 -0.256731914 -0.92256 -0.676543923" />
+      <geom name="tripod_foot_2" type="sphere" pos="-0.405688284 -0.83656 -0.899743923" size="0.02" material="blue_mount" class="scene_visual" />
+      <geom name="pole_lock_0_visual" type="cylinder" pos="-0.03329736 -1.05156 -0.291743923" size="0.024 0.022" material="black" class="scene_visual" />
+      <geom name="pole_lock_0_collision" type="cylinder" pos="-0.03329736 -1.05156 -0.291743923" size="0.024 0.022" class="scene_collision" />
+      <geom name="pole_knob_0_visual" type="cylinder" pos="-0.00129736 -1.05156 -0.291743923" size="0.018 0.014" material="black" class="scene_visual" quat="0.707106781 0 0.707106781 0" />
+      <geom name="pole_knob_0_collision" type="cylinder" pos="-0.00129736 -1.05156 -0.291743923" size="0.018 0.014" class="scene_collision" quat="0.707106781 0 0.707106781 0" />
+      <geom name="pole_lock_1_visual" type="cylinder" pos="-0.03329736 -1.05156 -0.160317148" size="0.024 0.022" material="black" class="scene_visual" />
+      <geom name="pole_lock_1_collision" type="cylinder" pos="-0.03329736 -1.05156 -0.160317148" size="0.024 0.022" class="scene_collision" />
+      <geom name="pole_knob_1_visual" type="cylinder" pos="-0.00129736 -1.05156 -0.160317148" size="0.018 0.014" material="black" class="scene_visual" quat="0.707106781 0 0.707106781 0" />
+      <geom name="pole_knob_1_collision" type="cylinder" pos="-0.00129736 -1.05156 -0.160317148" size="0.018 0.014" class="scene_collision" quat="0.707106781 0 0.707106781 0" />
+      <geom name="pole_lock_2_visual" type="cylinder" pos="-0.03329736 -1.05156 -0.0288903742" size="0.024 0.022" material="black" class="scene_visual" />
+      <geom name="pole_lock_2_collision" type="cylinder" pos="-0.03329736 -1.05156 -0.0288903742" size="0.024 0.022" class="scene_collision" />
+      <geom name="pole_knob_2_visual" type="cylinder" pos="-0.00129736 -1.05156 -0.0288903742" size="0.018 0.014" material="black" class="scene_visual" quat="0.707106781 0 0.707106781 0" />
+      <geom name="pole_knob_2_collision" type="cylinder" pos="-0.00129736 -1.05156 -0.0288903742" size="0.018 0.014" class="scene_collision" quat="0.707106781 0 0.707106781 0" />
+      <geom name="pole_lock_3_visual" type="cylinder" pos="-0.03329736 -1.05156 0.1025364" size="0.024 0.022" material="black" class="scene_visual" />
+      <geom name="pole_lock_3_collision" type="cylinder" pos="-0.03329736 -1.05156 0.1025364" size="0.024 0.022" class="scene_collision" />
+      <geom name="pole_knob_3_visual" type="cylinder" pos="-0.00129736 -1.05156 0.1025364" size="0.018 0.014" material="black" class="scene_visual" quat="0.707106781 0 0.707106781 0" />
+      <geom name="pole_knob_3_collision" type="cylinder" pos="-0.00129736 -1.05156 0.1025364" size="0.018 0.014" class="scene_collision" quat="0.707106781 0 0.707106781 0" />
+      <geom name="tripod_head_visual" type="capsule" size="0.017" material="black" class="scene_visual" fromto="-0.03329736 -1.05156 0.2025364 -0.0321457448 -1.04552939 0.30072002" />
+      <geom name="tripod_head_collision" type="capsule" size="0.017" class="scene_collision" fromto="-0.03329736 -1.05156 0.2025364 -0.0321457448 -1.04552939 0.30072002" />
+      <geom name="fixed_usb_0" type="capsule" size="0.002" material="black" class="scene_visual" fromto="0.0128542552 -1.04552939 0.30072002 0.02170264 -1.05156 0.0025364" />
+      <geom name="fixed_usb_1" type="capsule" size="0.002" material="black" class="scene_visual" fromto="0.02170264 -1.05156 0.0025364 0.00670264 -1.05156 -0.861743923" />
+      <geom name="fixed_usb_2" type="capsule" size="0.002" material="black" class="scene_visual" fromto="0.00670264 -1.05156 -0.861743923 0.26670264 -1.27156 -0.903743923" />
+      <geom name="fixed_usb_3" type="capsule" size="0.002" material="black" class="scene_visual" fromto="0.26670264 -1.27156 -0.903743923 0.65 -0.8 -0.903743923" />
+      <geom name="fixed_usb_4" type="capsule" size="0.002" material="black" class="scene_visual" fromto="0.65 -0.8 -0.903743923 0.75 0.2 -0.903743923" />
+    </body>
+    <camera name="fixed_rgb" pos="-0.03521915 -1.02727279 0.27201406" quat="-0.931399956 -0.363278468 -0.0129081551 -0.0188747598" sensorsize="1 1" resolution="1280 720" focalpixel="905.68512 905.296204" principalpixel="-3.39013672 -5.13412476" />
+    <body name="fixed_d435if" pos="-0.00271537811 -1.02650152 0.272414003" quat="0.0129081551 0.0188747598 -0.931399956 -0.363278468">
+      <inertial mass="0.075" pos="0 0 -0.0129" diaginertia="8e-06 5.5e-05 5.5e-05" />
+      <geom name="fixed_housing_0" type="mesh" material="cam_IR_Lens" class="scene_visual" mesh="camera_0" />
+      <geom name="fixed_housing_1" type="mesh" material="cam_IR_Emitter_Lens" class="scene_visual" mesh="camera_1" />
+      <geom name="fixed_housing_2" type="mesh" material="cam_IR_Rim" class="scene_visual" mesh="camera_2" />
+      <geom name="fixed_housing_3" type="mesh" material="cam_IR_Lens" class="scene_visual" mesh="camera_3" />
+      <geom name="fixed_housing_4" type="mesh" material="cam_Cameras_Gray" class="scene_visual" mesh="camera_4" />
+      <geom name="fixed_housing_5" type="mesh" material="cam_Black_Acrylic" class="scene_visual" mesh="camera_5" />
+      <geom name="fixed_housing_6" type="mesh" material="cam_Black_Acrylic" class="scene_visual" mesh="camera_6" />
+      <geom name="fixed_housing_7" type="mesh" material="cam_RGB_Pupil" class="scene_visual" mesh="camera_7" />
+      <geom name="fixed_housing_8" type="mesh" material="cam_Metal_Casing" class="scene_visual" mesh="camera_8" />
+      <geom name="fixed_housing_collision" type="box" pos="0 0 -0.0129" size="0.045 0.0125 0.0129" class="scene_collision" />
+    </body>
+    <geom name="floor_visual" type="plane" pos="0 0 -0.911743923" size="4 4 0.1" material="floor" class="scene_visual" />
+    <geom name="floor_collision" type="plane" pos="0 0 -0.911743923" size="4 4 0.1" class="scene_collision" />
+    <body name="whiteboard" pos="-0.94 -0.35 -0.911743923">
+      <geom name="board_panel_visual" type="box" pos="0 0 1.1" size="0.012 0.49 0.78" material="white" class="scene_visual" />
+      <geom name="board_panel_collision" type="box" pos="0 0 1.1" size="0.012 0.49 0.78" class="scene_collision" />
+      <geom name="board_upright_-0.51_visual" type="box" pos="0 -0.51 1" size="0.019 0.018 0.91" material="silver" class="scene_visual" />
+      <geom name="board_upright_-0.51_collision" type="box" pos="0 -0.51 1" size="0.019 0.018 0.91" class="scene_collision" />
+      <geom name="board_foot_-0.51_visual" type="box" pos="0 -0.51 0.085" size="0.24 0.024 0.022" material="silver" class="scene_visual" />
+      <geom name="board_foot_-0.51_collision" type="box" pos="0 -0.51 0.085" size="0.24 0.024 0.022" class="scene_collision" />
+      <geom name="board_wheel_-0.51_-0.19_visual" type="cylinder" pos="-0.19 -0.51 0.037" size="0.032 0.02" material="black" class="scene_visual" quat="0.707106781 0.707106781 0 0" />
+      <geom name="board_wheel_-0.51_-0.19_collision" type="cylinder" pos="-0.19 -0.51 0.037" size="0.032 0.02" class="scene_collision" quat="0.707106781 0.707106781 0 0" />
+      <geom name="board_wheel_-0.51_-0.19_fork_visual" type="box" pos="-0.19 -0.51 0.074" size="0.022 0.024 0.018" material="silver" class="scene_visual" />
+      <geom name="board_wheel_-0.51_-0.19_fork_collision" type="box" pos="-0.19 -0.51 0.074" size="0.022 0.024 0.018" class="scene_collision" />
+      <geom name="board_wheel_-0.51_0.19_visual" type="cylinder" pos="0.19 -0.51 0.037" size="0.032 0.02" material="black" class="scene_visual" quat="0.707106781 0.707106781 0 0" />
+      <geom name="board_wheel_-0.51_0.19_collision" type="cylinder" pos="0.19 -0.51 0.037" size="0.032 0.02" class="scene_collision" quat="0.707106781 0.707106781 0 0" />
+      <geom name="board_wheel_-0.51_0.19_fork_visual" type="box" pos="0.19 -0.51 0.074" size="0.022 0.024 0.018" material="silver" class="scene_visual" />
+      <geom name="board_wheel_-0.51_0.19_fork_collision" type="box" pos="0.19 -0.51 0.074" size="0.022 0.024 0.018" class="scene_collision" />
+      <geom name="board_upright_0.51_visual" type="box" pos="0 0.51 1" size="0.019 0.018 0.91" material="silver" class="scene_visual" />
+      <geom name="board_upright_0.51_collision" type="box" pos="0 0.51 1" size="0.019 0.018 0.91" class="scene_collision" />
+      <geom name="board_foot_0.51_visual" type="box" pos="0 0.51 0.085" size="0.24 0.024 0.022" material="silver" class="scene_visual" />
+      <geom name="board_foot_0.51_collision" type="box" pos="0 0.51 0.085" size="0.24 0.024 0.022" class="scene_collision" />
+      <geom name="board_wheel_0.51_-0.19_visual" type="cylinder" pos="-0.19 0.51 0.037" size="0.032 0.02" material="black" class="scene_visual" quat="0.707106781 0.707106781 0 0" />
+      <geom name="board_wheel_0.51_-0.19_collision" type="cylinder" pos="-0.19 0.51 0.037" size="0.032 0.02" class="scene_collision" quat="0.707106781 0.707106781 0 0" />
+      <geom name="board_wheel_0.51_-0.19_fork_visual" type="box" pos="-0.19 0.51 0.074" size="0.022 0.024 0.018" material="silver" class="scene_visual" />
+      <geom name="board_wheel_0.51_-0.19_fork_collision" type="box" pos="-0.19 0.51 0.074" size="0.022 0.024 0.018" class="scene_collision" />
+      <geom name="board_wheel_0.51_0.19_visual" type="cylinder" pos="0.19 0.51 0.037" size="0.032 0.02" material="black" class="scene_visual" quat="0.707106781 0.707106781 0 0" />
+      <geom name="board_wheel_0.51_0.19_collision" type="cylinder" pos="0.19 0.51 0.037" size="0.032 0.02" class="scene_collision" quat="0.707106781 0.707106781 0 0" />
+      <geom name="board_wheel_0.51_0.19_fork_visual" type="box" pos="0.19 0.51 0.074" size="0.022 0.024 0.018" material="silver" class="scene_visual" />
+      <geom name="board_wheel_0.51_0.19_fork_collision" type="box" pos="0.19 0.51 0.074" size="0.022 0.024 0.018" class="scene_collision" />
+      <geom name="board_rail_0.3_visual" type="box" pos="0 0 0.3" size="0.019 0.53 0.015" material="silver" class="scene_visual" />
+      <geom name="board_rail_0.3_collision" type="box" pos="0 0 0.3" size="0.019 0.53 0.015" class="scene_collision" />
+      <geom name="board_rail_1.9_visual" type="box" pos="0 0 1.9" size="0.019 0.53 0.015" material="silver" class="scene_visual" />
+      <geom name="board_rail_1.9_collision" type="box" pos="0 0 1.9" size="0.019 0.53 0.015" class="scene_collision" />
+    </body>
+    <camera name="overview" pos="1.75 -2.8 1.3" xyaxes="0.810325897 0.585979471 -0 -0.251625931 0.347962716 0.903109262" fovy="44" />
+    <camera name="overview_left" pos="-1.65 -2.6 1.03" xyaxes="0.802595484 -0.59652367 0 0.2255973 0.303530913 0.925729357" fovy="44" />
+    <camera name="side" pos="2.2 -0.6 0.65" xyaxes="0.10844751 0.994102177 -0 -0.330451345 0.0360492376 0.943134328" fovy="44" />
+    <include file="tasks/cups/objects.xml" />
+  </worldbody>
+  <contact>
+    <exclude body1="ur5_base" body2="ur5_shoulder" />
+    <exclude body1="wrist_camera_mount" body2="ur5_wrist_3" />
+    <exclude body1="wrist_camera_mount" body2="tool0" />
+    <exclude body1="wrist_camera_mount" body2="rq_base_mount" />
+    <exclude body1="wrist_camera_mount" body2="rq_base" />
+    <exclude body1="rq_base" body2="rq_left_driver" />
+    <exclude body1="rq_base" body2="rq_right_driver" />
+    <exclude body1="rq_base" body2="rq_left_spring_link" />
+    <exclude body1="rq_base" body2="rq_right_spring_link" />
+    <exclude body1="rq_right_coupler" body2="rq_right_follower" />
+    <exclude body1="rq_left_coupler" body2="rq_left_follower" />
+    <exclude body1="ur5_wrist_3" body2="rq_base_mount" />
+    <exclude body1="ur5_wrist_3" body2="rq_base" />
+    <exclude body1="tool0" body2="rq_base_mount" />
+    <exclude body1="tool0" body2="rq_base" />
+    <exclude body1="robot_stand" body2="ur5_base" />
+  </contact>
+  <actuator>
+    <position name="shoulder_pan_joint_servo" joint="shoulder_pan_joint" kp="1600" kv="100" ctrlrange="-6.28318531 6.28318531" forcerange="-150 150" />
+    <position name="shoulder_lift_joint_servo" joint="shoulder_lift_joint" kp="1600" kv="100" ctrlrange="-6.28318531 6.28318531" forcerange="-150 150" />
+    <position name="elbow_joint_servo" joint="elbow_joint" kp="1600" kv="100" ctrlrange="-3.14159265 3.14159265" forcerange="-150 150" />
+    <position name="wrist_1_joint_servo" joint="wrist_1_joint" kp="350" kv="20" ctrlrange="-6.28318531 6.28318531" forcerange="-28 28" />
+    <position name="wrist_2_joint_servo" joint="wrist_2_joint" kp="350" kv="20" ctrlrange="-6.28318531 6.28318531" forcerange="-28 28" />
+    <position name="wrist_3_joint_servo" joint="wrist_3_joint" kp="350" kv="20" ctrlrange="-6.28318531 6.28318531" forcerange="-28 28" />
+    <general class="rq_2f85" name="rq_fingers_actuator" tendon="rq_split" forcerange="-5 5" ctrlrange="0 255" gainprm="0.3137255 0 0" biasprm="0 -100 -10" />
+  </actuator>
+  <tendon>
+    <fixed name="rq_split">
+      <joint joint="rq_right_driver_joint" coef="0.5" />
+      <joint joint="rq_left_driver_joint" coef="0.5" />
+    </fixed>
+  </tendon>
+  <equality>
+    <connect anchor="0 0 0" body1="rq_right_follower" body2="rq_right_coupler" solimp="0.95 0.99 0.001" solref="0.005 1" />
+    <connect anchor="0 0 0" body1="rq_left_follower" body2="rq_left_coupler" solimp="0.95 0.99 0.001" solref="0.005 1" />
+    <joint joint1="rq_right_driver_joint" joint2="rq_left_driver_joint" polycoef="0 1 0 0 0" solimp="0.95 0.99 0.001" solref="0.005 1" />
+  </equality>
+  <equality>
+    </equality>
+  <keyframe>
+    <key name="capture" ctrl="4.76054 -1.39501 -1.757528 -1.513225 -4.733972 0.06453 0" />
+  </keyframe>
+</mujoco>

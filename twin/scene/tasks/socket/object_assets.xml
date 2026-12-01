@@ -1,0 +1,16 @@
+<mujocoinclude>
+  <material name="socket_plastic" rgba="0.62 0.62 0.6 1" specular="0.18" shininess="0.3" />
+  <material name="socket_charger" rgba="0.68 0.67 0.61 1" specular="0.25" shininess="0.3" />
+  <material name="socket_dark" rgba="0.012 0.014 0.016 1" specular="0.05" shininess="0.3" />
+  <material name="socket_metal" rgba="0.55 0.57 0.56 1" specular="0.8" shininess="0.3" />
+  <material name="socket_brass" rgba="0.4 0.28 0.08 1" specular="0.5" shininess="0.3" />
+  <material name="socket_cord" rgba="0.66 0.65 0.6 1" specular="0.1" shininess="0.3" />
+  <mesh name="socket_strip_shell" file="assets/objects/socket/strip_shell.obj" />
+  <texture name="socket_label" type="2d" file="assets/objects/socket/label.png" />
+  <material name="socket_label" texture="socket_label" specular="0" />
+  <mesh name="socket_label_mesh" file="assets/objects/socket/label.obj" inertia="shell" />
+  <mesh name="socket_charger_body" file="assets/objects/socket/charger_body.obj" />
+  <mesh name="socket_charger_hull" file="assets/objects/socket/charger_hull.obj" />
+  <mesh name="socket_blade_0" file="assets/objects/socket/blade_0.obj" />
+  <mesh name="socket_blade_1" file="assets/objects/socket/blade_1.obj" />
+</mujocoinclude>

@@ -1,0 +1,17 @@
+<mujocoinclude>
+  <body name="small_cube_1" pos="-0.16 -0.44958 -0.163213923" quat="1 0 0 0">
+    <freejoint name="small_cube_1_free" />
+    <inertial mass="0.06181937958679999" pos="0 0 0" diaginertia="2.39965069e-05 2.39965069e-05 2.39965069e-05" />
+    <geom name="small_cube_1_visual" type="mesh" material="pale_wood" class="scene_visual" mesh="small_cube_1" />
+    <geom name="small_cube_1_collision" type="box" size="0.02413 0.02413 0.02413" class="scene_collision" friction="0.65 0.005 0.0001" />
+    <site name="small_cube_1_top" pos="0 0 0.02413" size="0.002" group="5" />
+  </body>
+  <body name="big_cube" pos="0 -0.44958 -0.144163923" quat="1 0 0 0">
+    <freejoint name="big_cube_free" />
+    <inertial mass="0.35424243990079995" pos="0 0 0" diaginertia="0.000440326281 0.000440326281 0.000440326281" />
+    <geom name="big_cube_visual" type="mesh" material="big_wood" class="scene_visual" mesh="big_cube" />
+    <geom name="big_cube_collision" type="box" size="0.04318 0.04318 0.04318" class="scene_collision" friction="0.65 0.005 0.0001" />
+    <site name="big_cube_top" pos="0 0 0.04318" size="0.002" group="5" />
+  </body>
+  <camera name="blocks_detail" pos="0.27 -0.88958 0.152156077" xyaxes="0.8 0.6 -0 -0.287311278 0.383081705 0.877895573" fovy="37" />
+</mujocoinclude>

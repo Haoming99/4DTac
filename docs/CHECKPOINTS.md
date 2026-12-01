@@ -16,6 +16,9 @@ huggingface-cli download <HF_ORG>/4DTac --local-dir flexpi/checkpoints/4dtac
 | `univtac_flexpi/` | flex-π baseline, UniVTAC, step 5000 (same recipe, no tactile stream) | 78.8 % |
 | `libero_renderer/renderer_final.pt` | Stage-1 renderer, LIBERO | – |
 | `libero_4dtac/` | flex-π + 4DTac, LIBERO 4-suite, step 5000 | 98.7 % LIBERO, 92.3 % LIBERO-Plus |
+| `real_renderer/renderer_final.pt` | Stage-1 renderer, UR5 digital twin (three tasks) | – |
+| `real_4dtac/` | flex-π + 4DTac, digital-twin data, step 5000 (also holds `tactile/` for the robot-side builder) | 73.3 % (real UR5 avg.) |
+| `real_flexpi/` | flex-π baseline, digital-twin data, step 5000 (same recipe, no tactile stream) | 63.3 % |
 | `data/univtac_moge_scale.json` | MoGe-3 metric-scale correction measured on UniVTAC renders | – |
 
 Each policy directory is a training-run layout, which the evaluation launchers
@@ -27,6 +30,13 @@ read as-is:
 ├── dataset_stats.json               # action/state normalisation used in training
 └── checkpoints/weights/step_005000.pt
 ```
+
+The real-robot directories additionally hold what the deployment reads
+([REAL_ROBOT.md](REAL_ROBOT.md)): `camera_intrinsics.json` (the 512×512 crops),
+`state_convention.json` (state / action convention), `text_cache/` (the umT5
+encodings of the three prompts) and, for `real_4dtac`, `tactile/`
+(`tactile_kin.npz`, `moge_scale.json`). MoGe-3 (`Ruicheng/moge-3-vitg`) is not
+redistributed; download it from its Hugging Face page.
 
 The policy checkpoints embed their frozen renderer, so evaluation does not need
 the separate `*_renderer` files; those are released for Stage-2 retraining.

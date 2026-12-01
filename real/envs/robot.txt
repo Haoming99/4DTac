@@ -1,0 +1,10 @@
+# Robot-side client (real/run_robot.py). Python 3.10+.
+# The client runs MoGe-3 depth through real/robot/moge_depth.py; install the
+# MoGe environment (moge_worker.txt) on the same machine (GPU).
+numpy
+scipy
+opencv-python
+pyzmq
+msgpack
+pyrealsense2
+ur_rtde
