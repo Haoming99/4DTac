@@ -35,9 +35,6 @@ the frozen renderer run online inside the policy server.
 stream (checkpoints released). LIBERO / LIBERO-Plus: numbers for flex-π's released LIBERO
 checkpoint.
 
-Coming later (not part of this release yet): the VTAM real-data open-loop
-study, Phoenix-MWA + 4DTac, and the Code-as-Policies integration.
-
 ## Repository layout
 
 ```text
