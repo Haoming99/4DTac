@@ -39,10 +39,6 @@ Code, installation and evaluation instructions:
 | `data/univtac_moge_scale.json` | MoGe-3 metric-scale correction for UniVTAC renders | – |
 | `SHA256SUMS.json` | checksums of every file | – |
 
-Available now: `real_renderer`, `real_4dtac` and `real_flexpi`. The UniVTAC
-and LIBERO entries above (with `data/univtac_moge_scale.json` and `SHA256SUMS.json`) will be added to
-the same repository.
-
 Each policy directory contains `config.yaml` (training config),
 `dataset_stats.json` (normalisation statistics) and
 `checkpoints/weights/step_005000.pt`. Policy checkpoints include their frozen

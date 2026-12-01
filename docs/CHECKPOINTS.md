@@ -21,10 +21,6 @@ huggingface-cli download Haoming99/4DTac --local-dir flexpi/checkpoints/4dtac
 | `real_flexpi/` | flex-π baseline, digital-twin data, step 5000 (same recipe, no tactile stream) | 63.3 % |
 | `data/univtac_moge_scale.json` | MoGe-3 metric-scale correction measured on UniVTAC renders | – |
 
-Available now: `real_renderer`, `real_4dtac` and `real_flexpi`. The UniVTAC
-and LIBERO entries above (and `data/univtac_moge_scale.json`) will be added to
-the same repository.
-
 Each policy directory is a training-run layout, which the evaluation launchers
 read as-is:
 
