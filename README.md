@@ -96,7 +96,7 @@ for releasing their work.
 ```bibtex
 @article{li20264dtac,
   title   = {4DTac: Imagining Touch from Visual Geometry for Contact-Rich Manipulation},
-  author  = {TBD},
+  author  = {Li, Haoming and Yang, Yezhou and Shaheen, Taha and Zhang, Xuechao and Zhang, Tingyu and Ben Amor, Heni and Zhang, Yu and Xie, Xu},
   journal = {arXiv preprint arXiv:XXXX.XXXXX},
   year    = {2026}
 }
