@@ -1,0 +1,40 @@
+diff --git a/envs/_base_task.py b/envs/_base_task.py
+index 8fe2a82..bed18df 100644
+--- a/envs/_base_task.py
++++ b/envs/_base_task.py
+@@ -250,6 +250,13 @@ class BaseTask(UipcRLEnv):
+     
+     def load_robot_and_sensors(self, cfg:BaseTaskCfg):
+         data_type = ["camera_depth", "tactile_rgb", "marker_rgb", "marker_motion"]
++        # Optional override for evaluation speed (unset = the standard list above).
++        # e.g. UNIVTAC_TACTILE_DATA_TYPES=camera_depth skips Taxim RGB + marker sims
++        # while keeping the gel-pad IPC physics and the gel depth/height map that
++        # pre_move adaptive grasp and check_early_stop read.
++        import os
++        if os.environ.get("UNIVTAC_TACTILE_DATA_TYPES") is not None:
++            data_type = [d for d in os.environ["UNIVTAC_TACTILE_DATA_TYPES"].split(",") if d]
+         if cfg.tactile_sensor_type == 'gsmini':
+             cfg.robot = create_franka_gsmini_gripper(data_type=data_type)
+         elif cfg.tactile_sensor_type == 'gf225':
+diff --git a/scripts/eval_policy.py b/scripts/eval_policy.py
+index 4f4d906..c2b3956 100644
+--- a/scripts/eval_policy.py
++++ b/scripts/eval_policy.py
+@@ -1,3 +1,4 @@
++import os
+ from shutil import ExecError
+ import sys
+ 
+@@ -228,6 +229,12 @@ def main():
+     env_cfg.save_frequency = task_config.get("save_frequency", env_cfg.save_frequency)
+     env_cfg.video_frequency = task_config.get("video_frequency", env_cfg.video_frequency)
+     env_cfg.random_texture = task_config.get("random_texture", False)
++    # [env-gated, default off] adaptive-grasp depth threshold (mm). The released task cfgs leave insert_hole/tube/HDMI/
++    # pull_out_key at the robot default 27.5 while their demos were grasped at ~27.8 mm (0.4 mm looser), so the
++    # eval-time gel state starts outside the demo distribution. Unset = task cfg as released.
++    if os.environ.get("UNIVTAC_GRASP_THR"):
++        env_cfg.adaptive_grasp_depth_threshold = float(os.environ["UNIVTAC_GRASP_THR"])
++        print(f"[eval_policy] adaptive_grasp_depth_threshold overridden to {env_cfg.adaptive_grasp_depth_threshold}", flush=True)
+ 
+     env_cfg.scene.num_envs = 1
+     env_cfg.sim.device = args_cli.device if args_cli.device is not None \

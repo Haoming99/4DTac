@@ -1,0 +1,173 @@
+_target_: flexpi.runtime.create_flexpi
+model_id: Wan-AI/Wan2.2-TI2V-5B
+tokenizer_model_id: Wan-AI/Wan2.1-T2V-1.3B
+tokenizer_max_len: 128
+load_text_encoder: false
+proprio_dim: ${data.train.processor.proprio_output_dim}
+# false: load the Wan2.2 VAE + T5 from the `.pth` files this workspace already
+# holds under checkpoints/Wan-AI/Wan2.2-TI2V-5B/ (fetched from HuggingFace).
+# true redirects both to DiffSynth's ModelScope-only converted-safetensors repo,
+# which measured between 8 MB/s and 225 MB/s from this machine -- an unreliable
+# dependency when the same tensors are already on disk.
+redirect_common_files: false
+mot_checkpoint_mixed_attn: true
+action_dit_pretrained_path: checkpoints/ActionDiT_linear_interp_Wan22_alphascale_1024hdim.pt
+skip_dit_load_from_pretrain: false
+
+# ── DINO latent stream ───────────────────────────────────────────────────────
+dino_dim: 768
+dino_model_name: vit_base_patch16_dinov3.lvd1689m
+composite_layout: tshape_384x320
+dino_cam_patches: null
+dino_cam_regions: null
+dino_temporal_stride: 1
+dino_stride_keep_far: true
+dino_pred_x0: true
+dino_pool_mode: avg
+freeze_dino_encoder: true
+dino_pixel_unshuffle: 2
+
+# ── 3D pointmap stream ───────────────────────────────────────────────────────
+enable_pointmap: true
+pointmap_max_depth_m: 2.0
+pointmap_norm_bounds:
+  x: [-0.5, 0.5]
+  y: [-0.5, 0.5]
+  z: [ 0.0, 1.5]
+pointmap_depth_vis_mode: turbo
+
+# ── Pseudo-tactile gel stream ────────────────────────────────────────────────
+# Off by default so every stock flex-pi config behaves exactly as before: with
+# enable_tactile=false no TactileEncoder is built, `_tactile_globally_off` is
+# true, and no tactile tokens, mask edits or loss terms exist.
+enable_tactile: false
+tactile_layout: tactile_gel_256x256
+tactile_cond_dim: 14
+tactile_num_gels: 4
+tactile_delta_enabled: true
+tactile_delta_scale_m: 0.005      # 5 mm of authority over the FK gel pose
+tactile_delta_scale_rad: 0.05     # ~3 degrees
+tactile_head_width: 64
+# 4DTac renderer selection. `geom` is the original MoGe-gel-grid renderer, which
+# reads tactile_geom/. `visual` is the stage-1 vision renderer (RGB -> MoGe-3 ->
+# gel-frame geometry), which reads tactile_vis instead. The two have disjoint
+# parameter trees, so a mismatched checkpoint fails loudly at strict load rather
+# than rendering a wrong canvas quietly.
+tactile_renderer_kind: geom
+tactile_vis_views: 2          # head + wrist
+tactile_vis_tokens: 392       # 14x14 per view x 2 gels, folded into the token axis
+tactile_vis_dim: 7            # gel-frame xyz, normal xyz, validity
+tactile_code_dim: 64
+# 4DTac stage 2: pin the renderer trained in stage 1 so the WAM learns to use a
+# FIXED pseudo-tactile canvas. Mirrors freeze_dino_encoder. Note this freezes
+# only the renderer -- tt_patch_embedding / tt_head are separate top-level
+# children and keep training.
+freeze_tactile_encoder: false
+
+# ── Trained defaults used when infer_action gets no runtime overrides. All true
+#    for a flex run; per-sample sampling still randomizes them every step.
+joint_video: true
+joint_dino: true
+joint_pointmap: true
+joint_tactile: false
+
+# ── Flex-joint per-sample randomization ──────────────────────────────────────
+# Per step, each sample draws presence ~ Bernoulli(p_present_*) and joint flags
+# ~ Bernoulli(p_j*), with j_X <- j_X & present_X unless cross_modal_predict_X.
+# Presence-dropped with cross_modal_predict_X=false zeroes the stream's tokens,
+# mask rows/cols and loss; with true, only ff_X is zeroed and rem_X is still
+# denoised from the other present streams. Set p_present_* to 1.0 to disable.
+
+flex_joint:
+  enabled: true
+  p_present_video: 0.5
+  p_present_dino: 0.5
+  p_present_pointmap: 0.5
+  p_present_tactile: 0.5
+  p_jv: 0.5
+  p_jd: 0.5
+  p_jp: 0.5
+  p_jt: 0.5
+  cross_modal_predict_video: true
+  cross_modal_predict_dino: true
+  cross_modal_predict_pointmap: true
+  cross_modal_predict_tactile: true
+
+video_dit_config:
+  has_image_input: false
+  patch_size: [1, 2, 2]
+  in_dim: 48
+  hidden_dim: 3072
+  ffn_dim: 14336
+  freq_dim: 256
+  text_dim: 4096
+  out_dim: 48
+  num_heads: 24
+  attn_head_dim: 128
+  num_layers: 30
+  eps: 1.0e-06
+  seperated_timestep: true
+  require_clip_embedding: false
+  require_vae_embedding: false
+  fuse_vae_embedding_in_latents: true
+  use_gradient_checkpointing: ${model.mot_checkpoint_mixed_attn}
+  video_attention_mask_mode: "first_frame_causal"
+  action_conditioned: false
+  action_dim: ${data.train.processor.action_output_dim}
+  action_group_causal_mask_mode: "group_diagonal"
+
+action_dit_config:
+  action_dim: ${data.train.processor.action_output_dim}
+  hidden_dim: 1024
+  ffn_dim: 4096
+  num_heads: 24
+  attn_head_dim: 128
+  num_layers: 30
+  text_dim: 4096
+  freq_dim: 256
+  eps: 1.0e-06
+  use_gradient_checkpointing: ${model.mot_checkpoint_mixed_attn}
+
+video_scheduler:
+  train_shift: 6.0
+  infer_shift: 6.0
+  num_train_timesteps: 1000
+
+action_scheduler:
+  train_shift: 1.0
+  infer_shift: 1.0
+  num_train_timesteps: 1000
+
+dino_scheduler:
+  train_shift: 6.0
+  infer_shift: 6.0
+  num_train_timesteps: 1000
+
+pointmap_scheduler:
+  train_shift: 6.0
+  infer_shift: 6.0
+  num_train_timesteps: 1000
+
+tactile_scheduler:
+  train_shift: 6.0
+  infer_shift: 6.0
+  num_train_timesteps: 1000
+
+loss:
+  lambda_action: 1.0
+  lambda_dino: 1.0
+  lambda_pointmap: 1.0
+  lambda_tactile: 1.0
+  # Weight on the physics-rendered supervision (UniVTac height map + marker
+  # motion now; TacMap once Isaac Lab is up). Training-only -- never inference.
+  lambda_tactile_sup: 1.0
+
+hbridge:
+  enabled: true
+  bottom_ratio: 0.25
+  top_ratio: 0.25
+
+# [tactile-expert] Route the pseudo-tactile tokens through their own MoT expert
+# (1024 wide, N0-TWAM style) instead of the video expert. null = off (legacy).
+# Example: {enabled: true, init: n0, n0_path: /path/to/n0-twam-base}
+tactile_expert: null

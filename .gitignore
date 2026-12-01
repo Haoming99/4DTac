@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+outputs/
+logs/
+results/
+
+# Training outputs and downloaded weights / datasets (see docs/INSTALL.md).
+/flexpi/runs/
+/flexpi/data/
+/flexpi/checkpoints/
+/data/
+# Per-episode caches produced by scripts/tactile/ -- regenerate, never commit.
+*.npy
+/envs/

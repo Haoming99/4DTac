@@ -1,0 +1,12 @@
+# 4DTac: flex-pi + pseudo-tactile policy under UniVTAC.
+# `policy_name` must match the package dir: eval_policy.py does
+# importlib.import_module(f"policy.{policy_name}") and then Policy(deploy_config).
+policy_name: FlexPiTactile
+seed: 0
+instruction_type: seen
+instuction_file: null
+# The model runs in flexpi_server.py (separate venv); this is just the endpoint.
+# Fallback only -- FLEXPI_SERVER from the launcher takes precedence.
+server: http://127.0.0.1:8730
+# Execute this many steps of each predicted 32-step chunk before re-planning.
+chunk_exec: 8

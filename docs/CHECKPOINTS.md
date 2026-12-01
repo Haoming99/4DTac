@@ -1,0 +1,50 @@
+# Checkpoints
+
+All 4DTac weights are hosted on Hugging Face at
+**`<HF_ORG>/4DTac`** (link will be added at release). Download them into
+`flexpi/checkpoints/4dtac/`, which is where the task configs and evaluation
+launchers look:
+
+```bash
+huggingface-cli download <HF_ORG>/4DTac --local-dir flexpi/checkpoints/4dtac
+```
+
+| Path in the repo | What | Paper result |
+|---|---|---|
+| `univtac_renderer/renderer_final.pt` | Stage-1 renderer, UniVTAC (MoGe-3 tokens + 18-D gel-state condition) | – |
+| `univtac_4dtac/` | flex-π + 4DTac, UniVTAC, step 5000 | 82.8 % (UniVTAC avg.) |
+| `univtac_flexpi/` | flex-π baseline, UniVTAC, step 5000 (same recipe, no tactile stream) | 78.8 % |
+| `libero_renderer/renderer_final.pt` | Stage-1 renderer, LIBERO | – |
+| `libero_4dtac/` | flex-π + 4DTac, LIBERO 4-suite, step 5000 | 98.7 % LIBERO, 92.3 % LIBERO-Plus |
+| `data/univtac_moge_scale.json` | MoGe-3 metric-scale correction measured on UniVTAC renders | – |
+
+Each policy directory is a training-run layout, which the evaluation launchers
+read as-is:
+
+```text
+<run>/
+├── config.yaml                      # the resolved training config
+├── dataset_stats.json               # action/state normalisation used in training
+└── checkpoints/weights/step_005000.pt
+```
+
+The policy checkpoints embed their frozen renderer, so evaluation does not need
+the separate `*_renderer` files; those are released for Stage-2 retraining.
+
+## License
+
+The policy checkpoints contain a tactile expert initialised from
+[N0-TWAM-base](https://huggingface.co/NeoteAI/n0-twam-base) and are released
+under **CC BY-NC-SA 4.0**. The renderers are released under the same license
+for simplicity.
+
+## Uploading (maintainers)
+
+`tools/upload_to_hf.py` uploads a local directory with this layout and its model
+card. It reads the token from `HF_TOKEN` and creates the repository as
+**private** unless `--public` is given:
+
+```bash
+HF_TOKEN=... python tools/upload_to_hf.py --repo <HF_ORG>/4DTac \
+    --src /path/to/release_dir --card tools/model_card.md --dry-run
+```

@@ -1,0 +1,86 @@
+# @package _global_
+#
+# flex-pi + 4DTac on LIBERO (paper Table 1: 98.7%; evaluated zero-shot on LIBERO-Plus, Table 2).
+#
+# Same Stage-2 design as univtac_4dtac.yaml: frozen geometry-only Stage-1 renderer reading MoGe-3
+# pad-frame tokens of the two LIBERO views, tactile MoT expert initialised from N0-TWAM-base, canvas
+# as input and forecast target, no tactile reading anywhere (LIBERO has no tactile sensor; the
+# Stage-0 target comes from replayed demonstrations with virtual gel cameras on the Panda fingers).
+#
+# Recipe (supp. Table "Training settings on LIBERO"): warm start from the released flex-pi LIBERO
+# checkpoint with its released normalisation statistics; 5,000 steps x 384; AdamW (0.9, 0.95), wd 0.01;
+# cosine schedule with two learning-rate groups: 2e-5 for every pretrained parameter and 1e-4 for the
+# newly attached tactile expert, its patch embedding and head. Both groups warm up linearly over 5% of
+# the steps and decay to 1% of their own peak. Every stream is present and jointly predicted.
+#
+# Launch: TASK_CONFIG=libero_4dtac bash scripts/train.sh   (see docs/LIBERO.md)
+#
+# N0-TWAM-base weights are CC BY-NC-SA 4.0, so checkpoints trained with this config are
+# non-commercial derivatives.
+defaults:
+  - override /data: libero_tactile
+  - override /model: flexpi
+  - _self_
+
+batch_size: 6
+gradient_accumulation_steps: 8
+num_workers: 8
+
+lr_schedule: cosine
+learning_rate: 2.0e-05          # default group: every pretrained parameter
+lr_groups:                      # parameters matching a pattern get their own peak LR
+  - name: tactile_new
+    lr: 1.0e-04
+    patterns: ['^mot\.mixtures\.tactile\.', '^tt_patch_embedding\.', '^tt_head\.']
+weight_decay: 0.01
+num_epochs: 20
+max_steps: 5000
+
+log_every: 2
+eval_every: 500
+save_every: 1000
+keep_last_n_states: 1
+keep_last_n_weights: 3
+resume: null
+
+# Frozen Stage-1 renderer trained on LIBERO (scripts/tactile/train_renderer.py --cond-keep geom).
+renderer_ckpt: ./checkpoints/4dtac/libero_renderer/renderer_final.pt
+
+data:
+  train:
+    load_tactile_gt: false
+    tactile_vis_dir: moge_tac
+    # Continue the released checkpoint with its own normalisation statistics.
+    pretrained_norm_stats: ./checkpoints/flexpi-libero/dataset_stats.json
+
+model:
+  redirect_common_files: false
+  mot_checkpoint_mixed_attn: false
+  composite_layout: tshape_libero_2cam_448x512
+  composite_layout_slot_key_map: ${data.train.composite_layout_slot_key_map}
+  dino_temporal_stride: 2
+  # pseudo-tactile stream
+  enable_tactile: true
+  tactile_layout: tactile_gel_256x256
+  tactile_renderer_kind: visual
+  tactile_cond_dim: 26          # 14 pad pose + 12 causal terms; the renderer's saved cond_mask keeps 18
+  tactile_num_gels: 4
+  tactile_delta_enabled: true
+  freeze_tactile_encoder: true
+  joint_tactile: true
+  loss:
+    lambda_tactile_sup: 0.0
+  tactile_expert:
+    enabled: true
+    init: n0
+    n0_path: ./checkpoints/n0-twam-base
+  flex_joint:
+    enabled: true
+    p_present_video: 1.0
+    p_present_dino: 1.0
+    p_present_pointmap: 1.0
+    p_present_tactile: 1.0
+    p_jv: 1.0
+    p_jd: 1.0
+    p_jp: 1.0
+    p_jt: 1.0
