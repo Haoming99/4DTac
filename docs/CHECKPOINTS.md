@@ -1,12 +1,12 @@
 # Checkpoints
 
-All 4DTac weights are hosted on Hugging Face at
-**`<HF_ORG>/4DTac`** (link will be added at release). Download them into
+4DTac weights are hosted on Hugging Face at
+**[`Haoming99/4DTac`](https://huggingface.co/Haoming99/4DTac)**. Download them into
 `flexpi/checkpoints/4dtac/`, which is where the task configs and evaluation
 launchers look:
 
 ```bash
-huggingface-cli download <HF_ORG>/4DTac --local-dir flexpi/checkpoints/4dtac
+huggingface-cli download Haoming99/4DTac --local-dir flexpi/checkpoints/4dtac
 ```
 
 | Path in the repo | What | Paper result |
@@ -20,6 +20,10 @@ huggingface-cli download <HF_ORG>/4DTac --local-dir flexpi/checkpoints/4dtac
 | `real_4dtac/` | flex-π + 4DTac, digital-twin data, step 5000 (also holds `tactile/` for the robot-side builder) | 73.3 % (real UR5 avg.) |
 | `real_flexpi/` | flex-π baseline, digital-twin data, step 5000 (same recipe, no tactile stream) | 63.3 % |
 | `data/univtac_moge_scale.json` | MoGe-3 metric-scale correction measured on UniVTAC renders | – |
+
+Available now: `real_renderer`, `real_4dtac` and `real_flexpi`. The UniVTAC
+and LIBERO entries above (and `data/univtac_moge_scale.json`) will be added to
+the same repository.
 
 Each policy directory is a training-run layout, which the evaluation launchers
 read as-is:
@@ -55,6 +59,6 @@ card. It reads the token from `HF_TOKEN` and creates the repository as
 **private** unless `--public` is given:
 
 ```bash
-HF_TOKEN=... python tools/upload_to_hf.py --repo <HF_ORG>/4DTac \
+HF_TOKEN=... python tools/upload_to_hf.py --repo Haoming99/4DTac \
     --src /path/to/release_dir --card tools/model_card.md --dry-run
 ```
