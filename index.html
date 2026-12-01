@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>4DTac: Imagining Touch from Visual Geometry for Contact-Rich Manipulation</title>
+<meta name="description" content="4DTac lets robot policies perceive and predict contact without tactile hardware by treating touch as 3D geometry.">
+<meta property="og:title" content="4DTac: Imagining Touch from Visual Geometry for Contact-Rich Manipulation">
+<meta property="og:description" content="Touch, imagined from vision alone: pseudo-tactile signals rendered from camera geometry and robot kinematics, predicted by a world action model.">
+<meta property="og:image" content="https://haoming99.github.io/4DTac/static/images/teaser.png">
+<meta property="og:url" content="https://haoming99.github.io/4DTac/">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  :root {
+    --ink: #1d1d1f;
+    --muted: #5b5b66;
+    --line: #e4e4ea;
+    --bg-soft: #f6f6f9;
+    --accent: #b8336a;
+    --accent-2: #2f6fb3;
+    --max: 980px;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0; color: var(--ink); background: #fff;
+    font: 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--accent-2); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .wrap { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
+  header.hero { padding: 64px 0 24px; text-align: center; }
+  h1 { font-size: clamp(30px, 5vw, 46px); line-height: 1.15; margin: 0 0 6px; letter-spacing: -0.02em; }
+  h1 .name { color: var(--accent); }
+  .subtitle { font-size: clamp(18px, 2.4vw, 24px); color: var(--muted); margin: 0 0 26px; font-weight: 500; }
+  .authors { font-size: 19px; margin: 0 0 4px; }
+  .authors { max-width: 640px; margin-left: auto; margin-right: auto; }
+  .authors span { margin: 0 10px; white-space: nowrap; display: inline-block; }
+  .affils { color: var(--muted); font-size: 16px; margin: 0 0 6px; }
+  .affils span { margin: 0 10px; white-space: nowrap; }
+  .buttons { margin: 24px 0 0; display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 9px 18px; border-radius: 999px; background: var(--ink); color: #fff;
+    font-weight: 600; font-size: 15px;
+  }
+  .btn:hover { text-decoration: none; background: #3a3a40; }
+  .btn.disabled { background: #b9b9c2; cursor: default; }
+.release-note { color: var(--muted); font-size: 14px; max-width: 640px; margin: 16px auto 0; line-height: 1.5; }
+  .btn svg { width: 17px; height: 17px; fill: currentColor; }
+  section { padding: 40px 0; }
+  section.soft { background: var(--bg-soft); }
+  h2 { font-size: 28px; margin: 0 0 18px; letter-spacing: -0.01em; text-align: center; }
+  h3 { font-size: 20px; margin: 28px 0 10px; }
+  p { margin: 0 0 14px; }
+  .lead { font-size: 19px; text-align: center; max-width: 820px; margin: 22px auto 0; }
+  .lead b { color: var(--accent); }
+  figure { margin: 0; }
+  video { width: 100%; height: auto; display: block; border-radius: 10px; background: #000; }
+  figure img, figure video { width: 100%; height: auto; display: block; border-radius: 10px; }
+  figcaption { color: var(--muted); font-size: 15px; margin-top: 10px; line-height: 1.5; }
+  .video-main { border-radius: 12px; overflow: hidden; background: #000; box-shadow: 0 8px 30px rgba(0,0,0,.12); }
+  .video-main video { border-radius: 0; }
+  .abstract { text-align: justify; hyphens: auto; }
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin: 8px 0 4px; }
+  .stat { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 16px 14px; text-align: center; }
+  .stat .num { font-size: 28px; font-weight: 700; color: var(--accent); line-height: 1.2; }
+  .stat .num small { font-size: 15px; color: var(--muted); font-weight: 500; }
+  .stat .lbl { font-size: 14px; color: var(--muted); line-height: 1.4; margin-top: 4px; }
+  .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 22px; }
+  .step { border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; background: #fff; }
+  .step .k { font-size: 13px; font-weight: 700; color: var(--accent); text-transform: uppercase; letter-spacing: .06em; }
+  .step h4 { margin: 4px 0 6px; font-size: 17px; }
+  .step p { font-size: 15px; color: var(--muted); margin: 0; line-height: 1.55; }
+  .tbl-wrap { overflow-x: auto; margin: 10px 0 6px; }
+  table { border-collapse: collapse; width: 100%; font-size: 14px; font-variant-numeric: tabular-nums; }
+  th, td { padding: 7px 8px; text-align: center; border-bottom: 1px solid var(--line); white-space: nowrap; }
+  th { font-weight: 600; font-size: 13.5px; color: var(--muted); border-bottom: 2px solid var(--ink); }
+  td:first-child, th:first-child { text-align: left; }
+  tr.group td { font-style: italic; color: var(--muted); font-size: 14px; border-bottom: none; padding-top: 12px; }
+  tr.ours td { font-weight: 700; background: #fbeff4; }
+  .note { font-size: 14px; color: var(--muted); }
+  .clips { display: grid; grid-template-columns: 1fr; gap: 26px; }
+  .clip h3 { margin: 0 0 8px; display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+  .clip h3 .sr { font-size: 15px; font-weight: 500; color: var(--muted); }
+  .clip h3 .sr b { color: var(--accent); }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; align-items: start; }
+  pre.bib {
+    background: var(--bg-soft); border: 1px solid var(--line); border-radius: 10px;
+    padding: 16px 18px; overflow-x: auto; font-size: 13.5px; line-height: 1.5; margin: 0;
+  }
+  .bib-box { position: relative; }
+  .copy { position: absolute; top: 10px; right: 10px; border: 1px solid var(--line); background: #fff;
+    border-radius: 8px; padding: 4px 10px; font-size: 13px; cursor: pointer; color: var(--ink); }
+  footer { padding: 30px 0 50px; color: var(--muted); font-size: 14px; text-align: center; }
+  @media (max-width: 760px) {
+    .two { grid-template-columns: 1fr !important; }
+    .abstract { text-align: left; }
+    body { font-size: 16px; }
+    .stats { grid-template-columns: repeat(2, 1fr); }
+    .steps, .two { grid-template-columns: 1fr; }
+    header.hero { padding-top: 40px; }
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <h1><span class="name">4DTac</span>: Imagining Touch from Visual Geometry for Contact-Rich Manipulation</h1>
+    <p class="subtitle">Touch, imagined from vision alone.</p>
+    <p class="authors">
+      <span>Haoming Li<sup>1</sup></span>
+      <span>Yezhou Yang<sup>1</sup></span>
+      <span>Taha Shaheen<sup>1</sup></span>
+      <span>Xuechao Zhang<sup>1</sup></span>
+      <span>Heni Ben Amor<sup>1</sup></span>
+      <span>Yu Zhang<sup>1</sup></span>
+      <span>Xu Xie<sup>2</sup></span>
+    </p>
+    <p class="affils">
+      <span><sup>1</sup>Arizona State University</span>
+      <span><sup>2</sup>Independent Researcher</span>
+    </p>
+    <div class="buttons">
+      <!-- TODO: replace with the arXiv abs link once the paper is live -->
+      <a class="btn disabled" title="arXiv link coming soon">
+        <svg viewBox="0 0 24 24"><path d="M6 2h9l5 5v15H6zM14 3.5V8h4.5z"/></svg>Paper (coming soon)
+      </a>
+      <a class="btn" href="#video">
+        <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>Video
+      </a>
+      <a class="btn" href="https://github.com/Haoming99/4DTac">
+        <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.4-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.4 1.1 3 .8.1-.6.3-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.7 1a9.4 9.4 0 0 1 5 0c1.9-1.3 2.7-1 2.7-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.3 4.7-4.6 5 .4.3.7.9.7 1.9V21c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/></svg>Code
+      </a>
+      <a class="btn" href="#bibtex">
+        <svg viewBox="0 0 24 24"><path d="M6 17h3l2-4V7H5v6h3zm8 0h3l2-4V7h-6v6h3z"/></svg>BibTeX
+      </a>
+    </div>
+    <p class="release-note">The code release covers UniVTAC and LIBERO / LIBERO-Plus (training and evaluation). The real-robot digital-twin pipeline, the VTAM study, Phoenix-MWA + 4DTac and the Code-as-Policies integration will follow.</p>
+  </div>
+</header>
+
+<section style="padding-top:12px">
+  <div class="wrap">
+    <figure>
+      <img src="static/images/teaser.png" alt="4DTac teaser: touch rendered from 3D geometry and predicted by a world action model">
+    </figure>
+    <p class="lead">
+      4DTac treats touch as <b>3D geometry</b>. It renders a pseudo-tactile signal for each gripper pad from
+      camera geometry and robot kinematics, and a world action model predicts it alongside video, pointmaps, and actions.
+      <b>No tactile sensor is needed at test time.</b>
+    </p>
+  </div>
+</section>
+
+<section id="video" class="soft">
+  <div class="wrap">
+    <h2>Video</h2>
+    <div class="video-main">
+      <video controls preload="metadata" playsinline poster="static/images/video_poster.jpg">
+        <source src="static/videos/4dtac_video.mp4" type="video/mp4">
+      </video>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Abstract</h2>
+    <p class="abstract">
+      Tactile sensing is critical for contact-rich manipulation, yet tactile sensors remain costly, fragile, and absent from most robot datasets.
+      We present 4DTac, which lets robot policies perceive and predict contact without tactile hardware by treating touch as 3D geometry.
+      4DTac introduces three components. (i) A geometry-driven procedure that synthesizes pseudo-tactile signals from object geometry and pose.
+      (ii) A lightweight 3D-aware renderer that infers these signals from camera-derived scene geometry and robot kinematics alone, enabling sensor-free deployment.
+      (iii) A dedicated tactile expert that integrates the rendered signals into a world action model as a 4D tactile modality, jointly predicting tactile dynamics, video, 3D pointmaps, and actions.
+      Without a tactile sensor, adding 4DTac raises the world action model flex-&pi; on the touch-centric UniVTAC benchmark from 78.8% to 82.8%, above the sensor-reading TacDyn-WAM,
+      and a Code-as-Policies pipeline from 64.0% to 97.4%; flex-&pi; + 4DTac reaches 98.7% and 92.3% on LIBERO and LIBERO-Plus.
+      On real tactile data, rendered images keep the open-loop errors of the visuo-tactile policy VTAM far closer to those with its GelSight input than with no contact.
+      Fine-tuned only in a digital twin, flex-&pi; + 4DTac raises zero-shot success over flex-&pi; on a real UR5 arm without tactile sensors from 63.3% to 73.3%.
+    </p>
+    <div class="stats" style="margin-top:26px">
+      <div class="stat"><div class="num">82.8<small>%</small></div><div class="lbl">UniVTAC with flex-&pi;<br>(78.8% without 4DTac)</div></div>
+      <div class="stat"><div class="num">97.4<small>%</small></div><div class="lbl">UniVTAC with Code-as-Policies<br>(64.0% without)</div></div>
+      <div class="stat"><div class="num">98.7 / 92.3</div><div class="lbl">LIBERO / LIBERO-Plus<br>success (%)</div></div>
+      <div class="stat"><div class="num">73.3<small>%</small></div><div class="lbl">Real UR5, zero-shot from a digital twin (63.3% without)</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="soft">
+  <div class="wrap">
+    <h2>Method</h2>
+    <figure>
+      <img src="static/images/fig_method.png" alt="Overview of 4DTac: Stage 0 canvas, Stage 1 renderer, Stage 2 tactile expert">
+    </figure>
+    <div class="steps">
+      <div class="step">
+        <div class="k">Stage 0</div>
+        <h4>Pseudo-tactile canvas</h4>
+        <p>For each finger pad, compute a canvas of contact depth and shear (d, s<sub>x</sub>, s<sub>y</sub>) from privileged simulator meshes and object poses.</p>
+      </div>
+      <div class="step">
+        <div class="k">Stage 1</div>
+        <h4>3D-aware renderer</h4>
+        <p>A 1.9M-parameter renderer learns to reproduce the canvas from what a real robot has: MoGe-3 scene geometry in the pad frame and forward kinematics.</p>
+      </div>
+      <div class="step">
+        <div class="k">Stage 2</div>
+        <h4>Tactile expert</h4>
+        <p>A tactile expert adds rendered touch to a world action model as a 4D modality, jointly predicting touch, video, pointmaps, and actions.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Real-Robot Results</h2>
+    <p>
+      We rebuild the real UR5 cell as a MuJoCo digital twin and train only on 2,500 scripted demonstrations in the twin.
+      The policies then run zero-shot on the real robot, with no tactile sensor and no real-robot demonstration.
+      Each clip shows flex-&pi; + 4DTac (left) and flex-&pi; without 4DTac (right) on the same layout, with the rendered touch canvas of each pad.
+    </p>
+    <div class="clips" style="margin-top:20px">
+      <div class="clip">
+        <h3>Block Stacking <span class="sr">4DTac <b>100%</b> vs. 95% without</span></h3>
+        <video autoplay muted loop playsinline preload="metadata"><source src="static/videos/real_blocks.mp4" type="video/mp4"></video>
+      </div>
+      <div class="clip">
+        <h3>Paper Cup Stacking <span class="sr">4DTac <b>85%</b> vs. 75% without</span></h3>
+        <video autoplay muted loop playsinline preload="metadata"><source src="static/videos/real_cups.mp4" type="video/mp4"></video>
+      </div>
+      <div class="clip">
+        <h3>Socket Plugging <span class="sr">4DTac <b>35%</b> vs. 20% without</span></h3>
+        <video autoplay muted loop playsinline preload="metadata"><source src="static/videos/real_socket.mp4" type="video/mp4"></video>
+      </div>
+    </div>
+
+    <h3>Success rate over 20 trials per task (UR5, no tactile sensor)</h3>
+    <div class="tbl-wrap">
+      <table>
+        <thead><tr><th>Method</th><th>Block Stacking</th><th>Paper Cup Stacking</th><th>Socket Plugging</th><th>Avg.</th></tr></thead>
+        <tbody>
+          <tr><td>RoboAPI</td><td>0</td><td>0</td><td>0</td><td>0.0</td></tr>
+          <tr><td>Astra</td><td>85</td><td>65</td><td>0</td><td>50.0</td></tr>
+          <tr><td>flex-&pi;</td><td>95</td><td>75</td><td>20</td><td>63.3</td></tr>
+          <tr class="ours"><td>flex-&pi; + 4DTac (ours)</td><td>100</td><td>85</td><td>35</td><td>73.3</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <figure style="margin-top:26px">
+      <img src="static/images/real_main.jpg" alt="Real-robot rollouts of 4DTac and flex-pi">
+      <figcaption>Contact moment and final state of a successful 4DTac trial (top) and a failed flex-&pi; trial (bottom) per task. Dashed ellipses mark where flex-&pi; fails.</figcaption>
+    </figure>
+
+    <div class="two" style="margin-top:30px;grid-template-columns:2fr 3fr">
+      <figure>
+        <img src="static/images/real_cell.jpg" alt="The real UR5 cell">
+        <figcaption>The real cell: a UR5 with a Robotiq 2F-85 gripper, a wrist camera, and a third-person RealSense D435i. No tactile sensor.</figcaption>
+      </figure>
+      <figure>
+        <img src="static/images/twin_vs_real.jpg" alt="Digital twin compared with the real cell">
+        <figcaption>The MuJoCo digital twin rendered from a matched viewpoint, next to the real cell. All training data comes from the twin.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="soft">
+  <div class="wrap">
+    <h2>Simulation Benchmarks</h2>
+    <h3>UniVTAC: touch-centric tasks</h3>
+    <p>Success rate (%) over 100 seeds per task. 4DTac rows use no tactile sensor at test time.</p>
+    <div class="tbl-wrap">
+      <table>
+        <thead><tr><th>Method</th><th>Tactile input</th><th>Lift Bottle</th><th>Pull-out Key</th><th>Lift Can</th><th>Bottle in Shelf</th><th>Insert Hole</th><th>Insert HDMI</th><th>Insert Tube</th><th>Grasp Classify</th><th>Avg.</th></tr></thead>
+        <tbody>
+          <tr class="group"><td colspan="11">Trained on UniVTAC demonstrations</td></tr>
+          <tr><td>ACT</td><td>None</td><td>42.0</td><td>28.0</td><td>20.0</td><td>28.0</td><td>19.0</td><td>15.0</td><td>45.0</td><td>50.0</td><td>30.9</td></tr>
+          <tr><td>VITaL</td><td>Sim. sensor</td><td>72.0</td><td>47.0</td><td>8.0</td><td>32.0</td><td>25.0</td><td>6.0</td><td>34.0</td><td>100.0</td><td>40.5</td></tr>
+          <tr><td>ACT + UniVTAC encoder</td><td>Sim. sensor</td><td>71.0</td><td>46.0</td><td>29.0</td><td>31.0</td><td>24.0</td><td>28.0</td><td>56.0</td><td>99.0</td><td>48.0</td></tr>
+          <tr><td>TacForcing</td><td>Sim. sensor</td><td>90.0</td><td>48.0</td><td>63.0</td><td>43.0</td><td>69.0</td><td>&ndash;</td><td>79.0</td><td>&ndash;</td><td>&ndash;</td></tr>
+          <tr><td>TacDyn-WAM</td><td>Sim. sensor</td><td>97.0</td><td>97.0</td><td>87.0</td><td>72.0</td><td>91.0</td><td>12.0</td><td>97.0</td><td>99.0</td><td>81.5</td></tr>
+          <tr class="group"><td colspan="11">Without and with 4DTac (no tactile sensor)</td></tr>
+          <tr><td>flex-&pi;</td><td>None</td><td>83.8</td><td>99.0</td><td>93.0</td><td>11.1</td><td>93.8</td><td>51.0</td><td>100.0</td><td>98.8</td><td>78.8</td></tr>
+          <tr class="ours"><td>flex-&pi; + 4DTac (ours)</td><td>Rendered</td><td>88.0</td><td>99.0</td><td>98.0</td><td>30.0</td><td>99.0</td><td>54.0</td><td>100.0</td><td>94.3</td><td>82.8</td></tr>
+          <tr><td>Code-as-Policies</td><td>None</td><td>100.0</td><td>100.0</td><td>32.7</td><td>94.0</td><td>40.2</td><td>2.0</td><td>100.0</td><td>43.2</td><td>64.0</td></tr>
+          <tr class="ours"><td>Code-as-Policies + 4DTac (ours)</td><td>4DTac contact</td><td>100.0</td><td>100.0</td><td>99.0</td><td>94.0</td><td>98.9</td><td>87.0</td><td>100.0</td><td>100.0</td><td>97.4</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">The full table, including N0-TWAM and the paired statistics, is in the paper.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Rendered Touch on Real Tactile Data</h2>
+    <p>
+      If touch is largely geometry, a policy trained on a real sensor should read rendered touch much as it reads the sensor.
+      We replace the GelSight stream of VTAM, a visuo-tactile world action model trained on real data, with images 4DTac renders from robot state alone.
+      Its open-loop action errors stay far closer to those with the real sensor than with a no-contact frame.
+    </p>
+    <figure>
+      <img src="static/images/vtam_tactile_wrist_h.jpg" alt="Wrist view, recorded GelSight frames, and 4DTac rendered frames on the VTAM chip dataset">
+    </figure>
+    <figure style="margin-top:16px">
+      <img src="static/images/vtam_error_curves.png" alt="Open-loop error curves of VTAM with real, rendered, and no-contact tactile input">
+      <figcaption>Top: wrist view, recorded GelSight frames (Real), and 4DTac's images from robot state alone. Bottom: VTAM's open-loop errors with real, rendered (4DTac), and no-contact tactile input.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="bibtex" class="soft">
+  <div class="wrap">
+    <h2>BibTeX</h2>
+    <!-- TODO: add the arXiv id once available -->
+    <div class="bib-box">
+      <button class="copy" onclick="navigator.clipboard.writeText(document.getElementById('bib').innerText);this.textContent='Copied';setTimeout(()=>this.textContent='Copy',1500)">Copy</button>
+<pre class="bib" id="bib">@article{li20264dtac,
+  title   = {4DTac: Imagining Touch from Visual Geometry for Contact-Rich Manipulation},
+  author  = {Li, Haoming and Yang, Yezhou and Shaheen, Taha and Zhang, Xuechao and Ben Amor, Heni and Zhang, Yu and Xie, Xu},
+  journal = {arXiv preprint arXiv:XXXX.XXXXX},
+  year    = {2026}
+}</pre>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    &copy; 2026 the 4DTac authors.
+  </div>
+</footer>
+
+</body>
+</html>
