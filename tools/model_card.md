@@ -32,7 +32,7 @@ Code, installation and evaluation instructions:
 | `univtac_4dtac/` | flex-π + 4DTac, UniVTAC (8 tasks), step 5000 | 82.8 % avg. success |
 | `univtac_flexpi/` | flex-π baseline, same recipe without the tactile stream | 78.8 % |
 | `libero_renderer/renderer_final.pt` | Stage-1 renderer for LIBERO | – |
-| `libero_4dtac/` | flex-π + 4DTac, LIBERO 4 suites, step 5000 | 98.7 % LIBERO, 92.3 % LIBERO-Plus (zero-shot) |
+| `libero_4dtac/` | flex-π + 4DTac, LIBERO 4 suites, step 5000 | 99.1 % LIBERO, 96.4 % LIBERO-Plus (zero-shot) |
 | `real_renderer/renderer_final.pt` | Stage-1 renderer for the real UR5 tasks (trained in the MuJoCo twin) | – |
 | `real_4dtac/` | flex-π + 4DTac, real UR5 (3 tasks, twin-trained), step 5000 | 73.3 % avg. success |
 | `real_flexpi/` | flex-π baseline, same recipe without the tactile stream | 63.3 % |

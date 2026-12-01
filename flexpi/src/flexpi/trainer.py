@@ -100,6 +100,10 @@ class Wan22Trainer:
         # "cosine" (flex-pi default): 5% linear warmup -> cosine to 1% of peak.
         # "constant": flat at learning_rate from step 0, no warmup, no decay.
         self.lr_schedule = str(getattr(cfg, "lr_schedule", "cosine")).strip().lower()
+        # "cosine_groups" (the name recorded in the released LIBERO run config) is the same
+        # schedule as "cosine" with lr_groups: every group decays to 1% of its own peak.
+        if self.lr_schedule == "cosine_groups":
+            self.lr_schedule = "cosine"
         if self.lr_schedule not in {"cosine", "constant", "wsd"}:
             raise ValueError(
                 f"Unsupported lr_schedule: {cfg.lr_schedule}. Expected one of: ['cosine', 'constant', 'wsd']."

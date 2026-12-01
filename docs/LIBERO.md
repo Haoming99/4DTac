@@ -2,7 +2,7 @@
 
 flex-π + 4DTac fine-tuned on the four LIBERO suites, evaluated on LIBERO
 (40 tasks × 50 initial states) and zero-shot on LIBERO-Plus (10,030 perturbed
-tasks × 1 trial). Paper: 98.7 % on LIBERO, 92.3 % on LIBERO-Plus.
+tasks × 1 trial). Paper: 99.1 % on LIBERO, 96.4 % on LIBERO-Plus.
 
 LIBERO has no tactile sensors, so each Panda finger carries a virtual gel
 mounted the way UniVTAC mounts its GelSight Minis; its pose follows from

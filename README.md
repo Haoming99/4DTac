@@ -27,8 +27,8 @@ the frozen renderer run online inside the policy server.
 | Benchmark | flex-π¹ | flex-π + 4DTac |
 |---|---:|---:|
 | UniVTAC (8 tasks, avg. success %) | 78.8 | **82.8** |
-| LIBERO (4 suites, avg. success %) | 98.5 | **98.7** |
-| LIBERO-Plus (10,030 tasks, total success %) | 88.6 | **92.3** |
+| LIBERO (4 suites, avg. success %) | 98.5 | **99.1** |
+| LIBERO-Plus (10,030 tasks, total success %) | 88.6 | **96.4** |
 | Real UR5, trained only in a digital twin (3 tasks, avg. success %) | 63.3 | **73.3** |
 
 ¹ UniVTAC and real robot: our runs of the same recipe without the tactile
