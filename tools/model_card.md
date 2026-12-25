@@ -10,6 +10,7 @@ tags:
   - libero
   - univtac
   - real-robot
+  - arxiv:2612.36281
 ---
 
 # 4DTac checkpoints
@@ -20,9 +21,9 @@ two virtual gel pads) from camera views and forward kinematics, and adds it to
 the flex-π world action model as a stream that is both input and forecast
 target. No tactile sensor is used at test time.
 
-Code, installation and evaluation instructions:
-[github.com/Haoming99/4DTac](https://github.com/Haoming99/4DTac). Project page:
-[haoming99.github.io/4DTac](https://haoming99.github.io/4DTac/).
+Paper: [arXiv:2612.36281](https://arxiv.org/abs/2612.36281). Code, installation and
+evaluation instructions: [github.com/Haoming99/4DTac](https://github.com/Haoming99/4DTac).
+Project page: [haoming99.github.io/4DTac](https://haoming99.github.io/4DTac/).
 
 ## Contents
 
@@ -78,3 +79,14 @@ only on demonstrations from a MuJoCo digital twin of one UR5 + Robotiq 2F-85
 cell and expect that camera placement, crop and state convention; they are not
 expected to transfer to a different setup without new demonstrations.
 The pseudo-tactile canvas is a learned estimate of contact, not a measurement.
+
+## Citation
+
+```bibtex
+@article{li20264dtac,
+  title   = {4DTac: Imagining Touch from Visual Geometry for Contact-Rich Manipulation},
+  author  = {Li, Haoming and Yang, Yezhou and Shaheen, Taha and Zhang, Xuechao and Zhang, Tingyu and Ben Amor, Heni and Zhang, Yu and Xie, Xu},
+  journal = {arXiv preprint arXiv:2612.36281},
+  year    = {2026}
+}
+```
